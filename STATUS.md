@@ -27,13 +27,15 @@ The website is the deck: [web/](web/), exported to [deck/ACSSpartners-district-d
 - Research by Claude Code (Advik's HUB UPDATE hadn't arrived): competitors, equity, university IP (S30–S41) and soil/hunger (S42–S45). S15–S29 reserved for Advik.
 - Advisor confirmed (2026-12-05): the district deck must be 100% complete.
 - Website deck built in web/ (content.js for words, theme.css for design), PDF export script in tools/, text fixes applied ("your firm", slide 8 headline, slide 12 cells, slide 13 consent, slides 14/16/20 wording, slide 18 story). Fallback .pptx rebuilt with the same text.
+- Advik's research HUB UPDATE saved to outputs/advik/ (S46–S58); priorities re-checked.
 - Wasserman research: S13 verified (hedged "almost two-thirds" quote); the 65% figure (S14) is unverified and stays off slides.
 
 ## In progress (with owner)
 
 | Task | Owner | Notes |
 |---|---|---|
-| Re-paste Advik's HUB UPDATE so it can be saved, logged and folded in (slide 4 and 10 lines, video lines, S15 FreeFlow and S16/S17 MIT checks) | Sheldon | The last prompt had only the placeholder. |
+| Approve or reject proposed slide additions from Advik's research update (S48 on slide 9, S51 on slide 8, S53 and S54 on slide 15) | Sheldon | Verified wording is in research/sources.md. |
+| Find Advik's earlier HUB UPDATE (new slide 4 lines, slide 10 motivation, video lines, S15 FreeFlow, S16/S17 MIT) | Sheldon | The research update saved Dec 5 doesn't contain these. |
 | Connect Vercel (root directory `web`) and add the live URL to ADVIK_NOW.md | Sheldon | |
 | Design direction: palette, fonts, one visual idea each for the pair, the stages and the money roles | Advik | See ADVIK_NOW.md. Claude Code applies it in web/theme.css. |
 | Record video | Both | deck/video-beats.md |

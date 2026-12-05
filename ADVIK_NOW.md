@@ -14,7 +14,14 @@ Last updated: 2026-12-05 (night) by Sheldon (Claude Code). Full rules: [NORTH_ST
   - Slide 13 has builder applications and mutual consent.
   - Slide 16: your firm owns equity in ACSSpartners itself and gets first pick on each company's next round.
   - Slides 14 and 20: later stages are selective and depend on milestones and available capital.
-- **Your HUB UPDATE hasn't reached the repo yet.** Sheldon needs to paste it again. Until then, slide 10's motivation, your slide 4 lines and your video lines are unchanged, and your FreeFlow (S15) and MIT (S16, S17) sources are unchecked.
+- **Your research update (S46–S58) is saved** in outputs/advik/. Claude Code re-checked your district-deck priorities:
+  - S49, S53 and S55 check out as you wrote them.
+  - S48 checks out, but the 57% is a share of leads with a recorded status, so say that.
+  - S51 checks out in the abstract's words: "diverse specializations," not "complementary skills."
+  - S54 says CDL participants "often invest in ventures that demonstrate a track record of achieving their objectives," not "frequently invest."
+  - S56 (Carta) and S57 (WilmerHale) couldn't be opened. Send a quote from each, or we leave them out.
+  - Sheldon decides which of these go on slides.
+- **Still missing:** your earlier update, with the new slide 4 lines, slide 10 motivation, video lines, and the FreeFlow (S15) and MIT (S16, S17) sources. Please resend it.
 
 ## Your tasks
 

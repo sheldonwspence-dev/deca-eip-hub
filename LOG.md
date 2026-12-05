@@ -42,3 +42,8 @@ Format:
 - Asked: Fold in Advik's HUB UPDATE, apply text fixes, rebuild the deck as a static website for Vercel with a PDF export, rebuild the fallback .pptx, update NORTH_STAR/CLAUDE/ADVIK_NOW, run the checklist.
 - Produced: web/ site (index.html, content.js, theme.css, deck.css, deck.js, bundled Source Sans 3), tools/export-pdf.mjs (Playwright; blocks outside requests, runs overflow self-check), deck/ACSSpartners-district-deck.pdf (20 pages, checklist all pass), rebuilt .pptx, web/README.md. Applied the accepted changes described in the prompt. **Advik's HUB UPDATE was not included in the prompt (placeholder only)**, so nothing was saved to outputs/advik/ and his credential lines, slide 10 motivation, video lines and S15–S17 checks are pending.
 - Files: [web/](web/), [deck/ACSSpartners-district-deck.pdf](deck/ACSSpartners-district-deck.pdf), [NORTH_STAR.md](NORTH_STAR.md), [CLAUDE.md](CLAUDE.md), [ADVIK_NOW.md](ADVIK_NOW.md), [deck/checklist.md](deck/checklist.md)
+
+### 2026-12-05 — Advik — ChatGPT (relayed by Sheldon)
+- Asked: Additional research on customer demand, complementary founding teams, VC incentives, venture studio economics and Soilgrowth feasibility.
+- Produced: HUB UPDATE with sources S46–S58, an operating-budget split and pilot metrics. Claude Code re-checked his five district-deck priorities plus S55–S57: S49, S53 and S55 verified as stated; S48, S51 and S54 verified with narrower wording; S56 and S57 could not be opened. None added to slides yet (wording goes through Sheldon).
+- Files: [outputs/advik/2026-12-05-research-demand-coaching-economics.md](outputs/advik/2026-12-05-research-demand-coaching-economics.md), [research/sources.md](research/sources.md)
