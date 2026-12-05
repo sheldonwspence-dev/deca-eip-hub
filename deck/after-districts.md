@@ -22,3 +22,12 @@ We do this only if we qualify for SCDC. Qualifiers are posted by Dec 18, 2026, a
 | Does a university own the idea? | It may: MIT owns IP developed with MIT funds (S39), UC takes title with UC facilities or funds (S40), and under Bayh-Dole universities may retain title to federally funded inventions (S41). We check and clear rights before matching. |
 | Does the story hide weak economics? | Staged funding caps losses; see the slide 20 math and the illustrative return on slide 17. |
 | What if the match breaks up? | Coaching comes first; staged funding limits the loss. |
+
+## Moved here from Advik's update (Dec 5): for state, not districts
+
+- **How first and second pick work in detail:** notice period, how long each group has to decide, and pro-rata versus fixed allocation.
+- **Incentives for coaches who aren't investors:** for example, experienced founders who won't invest. What do they get instead of second pick?
+- **Compatibility criteria for matching:** what we screen expert and builder pairs on, beyond skills.
+
+The details for these three are in Advik's HUB UPDATE. Fold them in once that update is in outputs/advik/.
+- **Animations** for the website deck (deferred until after districts).

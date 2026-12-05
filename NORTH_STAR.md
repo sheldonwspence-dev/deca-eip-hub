@@ -47,7 +47,7 @@ An expert-first venture studio. A domain expert brings the idea. We match them w
 
 ## Locked decisions added 2026-12-05 (second update, agreed by Sheldon and Advik)
 
-1. Investor order: the judge's firm, as the investor in ACSSpartners, gets first pick to invest in the next round of every company we match. Partner VCs and angel investors (including small stakes under 1%) get second pick. The couples therapists come from that second group, so their reward is second pick.
+1. Investor order: the investing firm (addressed on slides as "your firm"), as the investor in ACSSpartners, gets first pick to invest in the next round of every company we match. Partner VCs and angel investors (including small stakes under 1%) get second pick. The couples therapists come from that second group, so their reward is second pick.
 2. Equity: the studio's stake rises with the funding it gives. Running totals: 2-6% after stage 1, 7-9% after stage 2, 12-18% after stage 3, depending on the company, its partners and its stage. These are our terms, not sourced figures.
 3. Stage names in slide text: "Stage 1: Match & sprint (the first date)", "Stage 2: Prototype with real users (going steady)", "Stage 3: First paying customers (moving in)". (Replaces the earlier visuals-only rule for relationship labels.)
 4. Competitive position: we are not an open relationship (self-serve matching platforms), not an arranged marriage (studios that invent the idea and assign the founders), and not speed dating (cohort programs that put strangers together for a short time). We matchmake. A healthy relationship needs the right partner (we curate around the expert's idea), the long haul (both are equity co-founders, and we only earn when the company lasts), and respectful accountability (milestone funding plus coaching). Assign a real program to a category only where verified sources support it.
@@ -67,6 +67,18 @@ V. Solution: 13 How they meet. 14 Falling in love: the three stages with funding
 VI. Conclusion: 17 The impact of their marriage (humanitarian and an illustrative return). 18 Close and the ask.
 VII. Bibliography: 19. VIII. Appendix: 20 How we got to $2.0M.
 
+## Locked decisions added 2026-12-05 (third update, agreed by Sheldon and Advik)
+
+- The website is the deck. The deck is a static site in web/ (plain HTML, CSS and JavaScript, no outside requests), hosted on Vercel with web/ as the root directory. All slide text lives in web/content.js; all colors, fonts and spacing live in web/theme.css. deck/build_deck.py is kept only as a fallback .pptx. The Google Slides plan is dropped.
+- Ownership: Sheldon and Claude Code own the build, words, numbers and sources. Advik and ChatGPT own design direction: ChatGPT reviews the live site and sends notes as a HUB UPDATE, and Claude Code applies them in web/theme.css. Wording changes still go through Sheldon.
+- Slides speak to the judge in role as "your firm," never "the judge's firm."
+- Your firm owns equity in ACSSpartners itself and gets first pick on each matched company's next round. It does not directly own every company.
+- Later stages are selective: Stage 2 and Stage 3 funding depends on hitting milestones and on available capital.
+- Builders apply to our builder pool and are vetted. No one is matched without mutual consent.
+- Competitive claims are never absolute ("nobody else"). Each model solves part of the problem; ours is built around the expert's idea.
+- Team credentials are stated in role on slide 4 and are not labeled as role-play on the slide.
+- Advisor confirmed: the district deck must be 100% complete.
+
 ## Story
 
 Follow one illustrative pair, clearly labeled as illustrative, from separate ambitions to a working founding team. Every section is a chapter of their story and ties back to the studio, so the reader never mistakes the pair's startup for our business. Milestone logic lives inside Solution.
@@ -75,8 +87,8 @@ Matchmaker framing (locked 2026-12-05 by Sheldon and Advik):
 - We are the matchmaker. The domain expert and the AI builder are matched like a couple. The deck uses this matchmaking metaphor in headlines, story beats and visuals.
 - This is framing, not a new business model. We still fund matched pairs in milestone stages and take equity in every company. We are a curated matchmaker, not a self-serve swipe app.
 - Never write "Tinder for co-founders" on a slide. Say matchmaker. The core contrast: a dating app makes money while people keep swiping; we only make money when the match lasts, because our return is equity in the company the pair builds.
-- Couples therapists: partner VCs and experienced founders who coach matched pairs through co-founder conflict and big early decisions. In exchange, they get second pick on investing in the pair's next round (updated 2026-12-05: the judge's firm gets first pick). They are not our studio's investors, and they are not the judge.
-- Three roles of money, kept visibly separate on every slide that mentions money: (1) the judge's firm invests in our studio, (2) our studio funds matched pairs in stages, (3) partner VCs coach pairs and may invest in their next round.
+- Couples therapists: partner VCs and experienced founders who coach matched pairs through co-founder conflict and big early decisions. In exchange, they get second pick on investing in the pair's next round (the investing firm gets first pick). They are not our studio's investors, and they are not the judge.
+- Three roles of money, kept visibly separate on every slide that mentions money: (1) the investing firm ("your firm" on slides) invests in our studio, (2) our studio funds matched pairs in stages, (3) partner VCs coach pairs and may invest in their next round.
 - Milestone stage names: see locked decision 3 above (relationship labels now appear in slide text, in parentheses).
 - Every slide still states the business plainly. The metaphor never replaces the explanation.
 

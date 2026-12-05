@@ -1,0 +1,258 @@
+/*
+ * ALL SLIDE TEXT LIVES HERE. Change wording in this file only.
+ *
+ * Rules (from NORTH_STAR.md):
+ * - Every number must be a verified row in research/sources.md, or our own stated terms.
+ * - Cite in APA in-text form, e.g. (NCSES, 2026). Every source cited here must be in `bibliography`, and nothing else.
+ * - Set illustrative: true on any slide that shows Maya, Daniel or Soilgrowth.
+ * - Speak to the judge in role: "your firm".
+ * - Role-play credentials and recruiting pipelines are stated as fact, never cited.
+ *
+ * Slide `type` picks the layout in deck.js. Body slides need `section` and `headline`.
+ */
+window.DECK = {
+  title: "ACSSpartners — DECA Innovation Plan",
+  slides: [
+    /* 1 */ {
+      type: "cover",
+      name: "ACSSpartners",
+      tagline: "The matchmaker for expert founders and AI builders",
+      line: "The expert brings the idea. We find the builder, fund the match, and stay invested in it."
+    },
+    /* 2 */ {
+      type: "title",
+      kicker: "INNOVATION PLAN",
+      name: "ACSSpartners: The Matchmaker for Expert Founders and AI Builders",
+      school: ["Carmel High School", "520 E Main St", "Carmel, IN 46032"],
+      people: "Sheldon Spence and Advik Chaudhary",
+      date: "December 6, 2026"
+    },
+    /* 3 */ {
+      type: "toc",
+      headline: "Table of Contents",
+      items: [
+        ["I. Overview", 4], ["II. Business Opportunity", 6], ["III. Customer Segments", 9],
+        ["IV. Unique Value Proposition", 11], ["V. Solution", 13], ["VI. Conclusion", 17],
+        ["VII. Bibliography", 19], ["VIII. Appendix", 20]
+      ]
+    },
+    /* 4 */ {
+      type: "team", section: "I. Overview",
+      headline: "Who we are: our founding team is a match, too",
+      founders: [
+        { name: "Sheldon Spence", role: "Co-founder: Investors & Partners", lines: [
+          "Spent three years on the investment team of a seed-stage venture fund, screening early-stage startups.",
+          "Built a network of partner VCs and angel investors who back and coach first-time founders.",
+          "At ACSSpartners, leads investor relations and our network of founder coaches."] },
+        { name: "Advik Chaudhary", role: "Co-founder: AI Builders", lines: [
+          "Spent three years as a machine-learning engineer at an AI startup, shipping products with a five-person team.",
+          "Connected to a community of recent computer science graduates and AI engineers who want to found companies.",
+          "At ACSSpartners, leads builder recruiting, vetting and matching."] }
+      ],
+      footer: "One of us brings the investors and partners; the other brings the AI builders. We are the kind of match we make."
+    },
+    /* 5 */ {
+      type: "summary", section: "I. Overview",
+      headline: "ACSSpartners in one slide",
+      statement: "We are the matchmaker for expert founders and AI builders.",
+      rows: [
+        ["What we do", "A domain expert, such as a new PhD, brings a company idea. We match them with an AI builder who can build it, fund the pair in three milestone stages, and coach them through the hard parts."],
+        ["How we earn", "We take equity in every company we match, so we only win when the match lasts. A dating app makes money while people keep swiping; we make money when the company the pair builds succeeds."],
+        ["The ask", "Your firm invests $2.0M in ACSSpartners to fund a first cohort of 10 matched pairs over 18 months, and gets first pick on each matched company's next round."]
+      ]
+    },
+    /* 6 */ {
+      type: "bigstat", section: "II. Business Opportunity", illustrative: true,
+      headline: "The world Maya graduates into",
+      hero: { value: "40%", text: "of new U.S. doctorate holders with a job lined up were headed to academia in 2024, down from 56% in 2004 (NCSES, 2026)." },
+      side: [
+        { value: "30%", text: "of new science and engineering doctorates had no job or postdoc commitment when surveyed at graduation in 2024 (NCSES, 2026)." },
+        { value: "1 in 8", text: "engineering PhD graduates attains a tenure-track faculty job, on average (Roy et al., 2024)." }
+      ],
+      story: "Maya's lab has three graduating PhDs and one faculty opening. Her fieldwork showed farmers losing yield to soil they don't fully understand. She knows the problem from the inside. What she lacks is a partner who can build software, and the money to start."
+    },
+    /* 7 */ {
+      type: "statrows", section: "II. Business Opportunity", illustrative: true,
+      headline: "Why now: AI changed who can build a company",
+      rows: [
+        { value: "55.8%", title: "Two can do the work of many", text: "Developers using an AI assistant finished a coding task 55.8% faster than a control group in a controlled experiment (Peng et al., 2023)." },
+        { value: "19%", title: "Fewer entry-level seats", text: "Employment of 22- to 25-year-olds in AI-exposed jobs is 19% below where it would be had it kept pace with less-exposed peers (Brynjolfsson et al., 2026). More young engineers have reason to build." },
+        { value: "57%", title: "Experts need a partner", text: "84% of researchers now use AI tools, but 57% cite a lack of guidelines and training as a main barrier to using it more (Research Information, 2025)." }
+      ],
+      story: "Daniel can build fast with AI but has nothing he cares about building. Maya has used AI chat tools but can't turn her idea into software. Each has what the other is missing."
+    },
+    /* 8 */ {
+      type: "gap", section: "II. Business Opportunity",
+      headline: "The gap: matchmaking built around the expert's idea",
+      rows: [
+        ["Self-serve matching", "Y Combinator's Co-Founder Matching is free and open to anyone looking for a co-founder: you create a profile, and a matching engine shows you profiles that fit your preferences (Y Combinator, n.d.)."],
+        ["Cohort programs", "Entrepreneur First backs individuals who don't need a team in place and helps them find a co-founder through its matching process during a three-month residency (Entrepreneur First, n.d.)."],
+        ["Venture studios", "At Pioneer Square Labs, half of studio ideas come from founders and half come from an internal ideation engine (Pioneer Square Labs, n.d.)."]
+      ],
+      banner: "Each model solves part of the problem. ACSSpartners is built around the expert's idea: we recruit the AI builder that idea needs, then fund and coach the pair."
+    },
+    /* 9 */ {
+      type: "persona", section: "III. Customer Segments", illustrative: true,
+      headline: "Meet Maya: side one of the match, domain experts",
+      person: { name: "Dr. Maya Okafor", rows: [
+        ["Who", "New PhD in soil science"],
+        ["Wants", "To build a company instead of taking a postdoc"],
+        ["Has", "A real problem she studied for years: farmers losing yield to their soil"],
+        ["Lacks", "A builder, funding and the AI skills to build software"]] },
+      segment: "Segment 1: domain experts",
+      bullets: [
+        "Fresh PhD holders and recent graduate-school graduates, in any field.",
+        "They want to start a company instead of entering academia, but lack the money, the team and the AI know-how.",
+        "Defined by situation, not field: a soil scientist and a historian can both qualify, as long as the company would be mostly software.",
+        "We recruit our first cohort's experts through our recruiting pipelines at UC Berkeley, the University of Chicago and MIT."
+      ]
+    },
+    /* 10 */ {
+      type: "persona", section: "III. Customer Segments", illustrative: true,
+      headline: "Meet Daniel: side two of the match, AI builders",
+      person: { name: "Daniel Reyes", rows: [
+        ["Who", "Recent computer science graduate, UC Berkeley"],
+        ["Wants", "To found a company, not wait for an entry-level job"],
+        ["Has", "Builds fast with AI tools"],
+        ["Lacks", "A problem worth solving and the field knowledge behind it"]] },
+      segment: "Segment 2: AI builders",
+      bullets: [
+        "Recent computer science graduates from programs like Stanford and Berkeley, plus engineers from AI companies.",
+        "Skilled and ambitious, but without a problem worth solving.",
+        "They apply to join our builder pool and join matches as equity co-founders, not hired contractors.",
+        "Why they need a matchmaker: a screened problem from a real expert, plus funding from day one, is hard to find alone."
+      ]
+    },
+    /* 11 */ {
+      type: "nots", section: "IV. Unique Value Proposition",
+      headline: "Not an open relationship, not an arranged marriage, not speed dating",
+      nots: [
+        ["Not an open relationship", "Self-serve matching platforms, such as Y Combinator's free Co-Founder Matching: you build your own profile and choose who to connect with (Y Combinator, n.d.)."],
+        ["Not an arranged marriage", "Studios that generate many ideas in-house and recruit founders to run them. At Pioneer Square Labs, half of studio ideas come from an internal ideation engine (Pioneer Square Labs, n.d.)."],
+        ["Not speed dating", "Cohort programs that bring individuals together to find co-founders over a few months, such as Entrepreneur First's three-month residency (Entrepreneur First, n.d.)."]
+      ],
+      lead: "We matchmake. A healthy relationship needs three things:",
+      yes: [
+        ["The right partner", "We curate the match around the expert's idea."],
+        ["The long haul", "Both are equity co-founders, and we only earn when the company lasts."],
+        ["Respectful accountability", "Milestone funding plus coaching."]
+      ]
+    },
+    /* 12 */ {
+      type: "table", section: "IV. Unique Value Proposition", illustrative: true,
+      headline: "What if Maya and Daniel had met somewhere else?",
+      columns: ["Where they meet", "Whose idea", "Finding the co-founder", "Money and terms"],
+      rows: [
+        ["Self-serve platform: Y Combinator Co-Founder Matching", "Anyone looking for a co-founder can join.", "Each builds a profile; a matching engine shows profiles that fit.", "Free. No commitment, no equity."],
+        ["Cohort program: Entrepreneur First", "Individuals join; no team needs to be in place.", "Through EF's matching process, during a three-month San Francisco residency.", "$125K for 8% via a post-money SAFE, plus an optional $125K uncapped MFN SAFE (U.S.)."],
+        ["Venture studio: Pioneer Square Labs", { span: 3, text: "Half of studio ideas come from founders; the other half come from the studio's internal ideation engine." }],
+        ["ACSSpartners", "Always the expert's: Maya brings the idea.", "Daniel applies to our builder pool; we introduce him for her idea, and both must say yes.", "Up to $250K in milestone stages; cumulative Stage 3 range of 12–18%, plus coaching."]
+      ],
+      highlightLast: true,
+      note: "Sources: Y Combinator (n.d.); Entrepreneur First (n.d.); Pioneer Square Labs (n.d.)."
+    },
+    /* 13 */ {
+      type: "path", section: "V. Solution", illustrative: true,
+      headline: "How they meet: a curated match, not a search",
+      steps: [
+        ["Apply", "The expert applies with a company idea."],
+        ["Screen", "Our team checks, at a high level, that the problem is real and a mostly-software company can solve it."],
+        ["Rights check", "We check whether a university may own part of the idea and help clear the rights first."],
+        ["Introduce", "We introduce the expert to AI builders who applied to our pool and passed our vetting."],
+        ["Both say yes", "No one is matched without mutual consent. The pair forms a company, and ACSSpartners takes equity."]
+      ],
+      note: "Any field qualifies, as long as the company it becomes is mostly software. Why the rights check matters: at MIT, for example, the university owns IP developed using MIT funds (MIT Technology Licensing Office, n.d.).",
+      story: "Maya applies, passes the screen and clears her university's rights to the idea. Daniel, from our builder pool, is introduced, and both say yes. Soilgrowth is founded."
+    },
+    /* 14 */ {
+      type: "ladder", section: "V. Solution", illustrative: true,
+      headline: "Falling in love: three stages, funded as milestones are hit",
+      stages: [
+        { name: "Stage 1: Match & sprint (the first date)", amount: "$50,000", test: "To unlock Stage 2: a working demo", equity: "Studio equity after Stage 1: 2–6%" },
+        { name: "Stage 2: Prototype with real users (going steady)", amount: "$75,000", test: "To unlock Stage 3: real users who keep using it", equity: "Studio equity after Stage 2: 7–9%" },
+        { name: "Stage 3: First paying customers (moving in)", amount: "$125,000", test: "Goal: paying customers and a next round", equity: "Studio equity after Stage 3: 12–18%" }
+      ],
+      note: "Money here flows from ACSSpartners to the pair (role 2). Later stages are selective: Stage 2 and Stage 3 funding depends on hitting milestones and on available capital. Equity is a running total that depends on the company, its partners and its stage.",
+      story: "Soilgrowth's first demo turns a soil test into yield advice for a field. Next, a group of farms tries the prototype."
+    },
+    /* 15 */ {
+      type: "coaches", section: "V. Solution", illustrative: true,
+      headline: "The couples therapists: coaching the match through hard moments",
+      quote: "Why: Harvard Business School's Noam Wasserman has said research suggests people issues are behind almost two-thirds of startup failures (CKGSB Knowledge, 2013).",
+      items: [
+        ["Who they are", "Partner VCs and experienced founders."],
+        ["What they do", "Coach matched pairs through co-founder conflict and big early decisions: roles, equity splits, when to pivot."],
+        ["What they get", "Second pick to invest in the pair's next round, after your firm."],
+        ["What they are not", "They are not ACSSpartners' investors, and they are not your firm."]
+      ],
+      story: "Maya and Daniel disagree about launching in one county or three. Their coach, an experienced agriculture-software founder, helps them decide."
+    },
+    /* 16 */ {
+      type: "flow", section: "V. Solution",
+      headline: "Three roles of money, kept separate",
+      roles: [
+        { tag: "Role 1", from: "Your firm", to: "ACSSpartners", text: "A $2.0M seed investment in ACSSpartners itself. Your firm owns equity in the studio, not in each company directly, and gets first pick on each matched company's next round." },
+        { tag: "Role 2", from: "ACSSpartners", to: "Matched pairs", text: "Up to $250,000 per pair in three milestone stages, for a cumulative studio stake of 12–18% by Stage 3. Later stages are selective." },
+        { tag: "Role 3", from: "Partner VCs and angels", to: "Next rounds", text: "Second pick on a pair's next round, with their own money and their own decision, including small angel stakes under 1%. Our couples therapists come from this group." }
+      ],
+      note: "ACSSpartners earns its returns when its companies exit, mostly through acquisition. The seed round proves the model with cohort one; a Series A scales it."
+    },
+    /* 17 */ {
+      type: "impact", section: "VI. Conclusion", illustrative: true,
+      headline: "The impact of their marriage: what one match puts at stake",
+      chain: [
+        ["Healthy soil", "Soils produce more than 95% of the food we eat (FAO, 2026a)."],
+        ["Higher yields", "Maize and wheat yields are higher, on average, where soil organic carbon is higher, leveling off near 2%; about two-thirds of that cropland is below 2% (Oldfield et al., 2019)."],
+        ["More food", "About 645 million people faced hunger in 2025, and about 2.1 billion were moderately or severely food insecure (FAO, 2026b)."]
+      ],
+      caveat: "Soilgrowth is one small, illustrative startup. This is what's at stake, not what it will achieve.",
+      profit: "An illustration, not a forecast: if one Stage 3 company is acquired for $50M and ACSSpartners holds 15%, that stake is worth $7.5M before dilution, against $2.0M invested in the whole studio.",
+      closer: "That's one match. A cohort is ten."
+    },
+    /* 18 */ {
+      type: "ask", section: "VI. Conclusion", illustrative: true,
+      headline: "The ask: help us make the first ten matches",
+      story: "Maya had the idea. Daniel had the skills. Neither could start alone. Matched, funded and coached, they took Soilgrowth from a first demo to its first paying customers.",
+      bullets: [
+        "Experts are leaving academia with ideas, and AI now lets a pair of founders build fast.",
+        "ACSSpartners starts with the expert, recruits the AI builder, funds only the pairs that hit milestones, and coaches them through the hard parts.",
+        "We only win when the match lasts."
+      ],
+      ask: "Your firm invests $2.0M in ACSSpartners: a first cohort of 10 matched pairs over 18 months, with first pick on each matched company's next round."
+    },
+    /* 19 */ {
+      type: "bibliography", section: "VII. Bibliography",
+      headline: "Bibliography",
+      // APA 7, alphabetical. *asterisks* mark text set in italics.
+      entries: [
+        "Brynjolfsson, E., Chandar, B., & Chen, R. (2026, August 12). *Canaries in the coal mine? Six facts about the recent employment effects of artificial intelligence* [Working paper]. Stanford Digital Economy Lab. https://digitaleconomy.stanford.edu/publication/canaries-in-the-coal-mine/",
+        "CKGSB Knowledge. (2013, January 31). *The hypergrowth conundrum: Q&A with Noam Wasserman, start-up statistician.* https://english.ckgsb.edu.cn/knowledge/article/the-hypergrowth-conundrum-qa-with-noam-wasserman-start-up-statistician/",
+        "Entrepreneur First. (n.d.). *FAQs: United States.* Retrieved December 5, 2026, from https://www.joinef.com/faqs/us/",
+        "Food and Agriculture Organization of the United Nations. (2026a, August 27). *FAO at COP17: New report warns soil degradation worsening as adoption of proven solutions lags.* https://www.fao.org/global-soil-partnership/resources/news/details/fao-at-cop17--new-report-warns-soil-degradation-worsening-as-adoption-of-proven-solutions-lags/en",
+        "Food and Agriculture Organization of the United Nations. (2026b, July 21). *UN report: Global hunger levels ease for third consecutive year as regional disparities persist.* https://www.fao.org/newsroom/detail/un-report--global-hunger-levels-ease-for-third-consecutive-year-as-regional-disparities-persist/en",
+        "MIT Technology Licensing Office. (n.d.). *Ownership.* Retrieved December 5, 2026, from https://tlo.mit.edu/learn-about-intellectual-property/ownership",
+        "National Center for Science and Engineering Statistics. (2026). *Doctorate recipients from U.S. universities: 2024* (NSF 26-315). National Science Foundation. https://ncses.nsf.gov/pubs/nsf26315/report/postgraduation-trends",
+        "Oldfield, E. E., Bradford, M. A., & Wood, S. A. (2019). Global meta-analysis of the relationship between soil organic matter and crop yields. *SOIL, 5*(1), 15–32. https://doi.org/10.5194/soil-5-15-2019",
+        "Peng, S., Kalliamvakou, E., Cihon, P., & Demirer, M. (2023). *The impact of AI on developer productivity: Evidence from GitHub Copilot* (arXiv:2302.06590). https://arxiv.org/abs/2302.06590",
+        "Pioneer Square Labs. (n.d.). *Studio: For founders.* Retrieved December 5, 2026, from https://www.psl.com/studio/founders",
+        "Research Information. (2025, October 7). Researchers' AI expectations undergo “significant reality check.” *Research Information.* https://www.researchinformation.info/news/researchers-ai-expectations-undergo-significant-reality-check/",
+        "Roy, S., et al. (2024). Competition for engineering tenure-track faculty positions in the United States. *PNAS Nexus.* https://doi.org/10.1093/pnasnexus/pgae169",
+        "Y Combinator. (n.d.). *Co-founder matching.* Retrieved December 5, 2026, from https://www.ycombinator.com/cofounder-matching"
+      ]
+    },
+    /* 20 */ {
+      type: "money", section: "VIII. Appendix",
+      headline: "How we got to $2.0M",
+      rows: [
+        ["Role 1: Your firm → ACSSpartners", "Seed investment in the studio", "$2,000,000", "head"],
+        ["Role 2: Stage 1, Match & sprint", "10 pairs × $50,000", "$500,000"],
+        ["Role 2: Stage 2, Prototype with real users", "6 of 10 pass × $75,000", "$450,000"],
+        ["Role 2: Stage 3, First paying customers", "4 of 6 pass × $125,000", "$500,000"],
+        ["Studio operations, 18 months", "Recruiting, matching, coaches, IP legal review", "$350,000"],
+        ["Reserve", "About 10%, follow-on support for the strongest pairs", "$200,000"],
+        ["Total uses of the $2.0M", "", "$2,000,000", "head"]
+      ],
+      note: "These are planning assumptions for a first cohort, not results; the cohort exists to test them. Later stages are selective and subject to milestones and available capital. If every pair passed every stage, team funding would reach 10 × $250,000 = $2.5M. Role 3 money (partner VC and angel follow-on investment) is not part of the $2.0M."
+    }
+  ]
+};

@@ -1,0 +1,12 @@
+{
+  "name": "deca-deck-tools",
+  "private": true,
+  "description": "Exports the web deck to PDF with headless Chromium. Not part of the website.",
+  "type": "module",
+  "scripts": {
+    "export-pdf": "node export-pdf.mjs"
+  },
+  "devDependencies": {
+    "playwright": "1.49.1"
+  }
+}

@@ -1,6 +1,6 @@
 # Status
 
-Last updated: 2026-12-05 (evening) by Sheldon (Claude Code), after the deck build
+Last updated: 2026-12-05 (night) by Sheldon (Claude Code), after the website build
 
 ## Deadlines
 
@@ -13,7 +13,7 @@ Last updated: 2026-12-05 (evening) by Sheldon (Claude Code), after the deck buil
 
 ## Current phase
 
-Deck v1 built: [deck/ACSSpartners-district-deck.pptx](deck/ACSSpartners-district-deck.pptx) (20 slides, plain design, all checks pass except APA italics). Next: Advik checks slides 8 and 10–16 and his slide 4 lines (see [ADVIK_NOW.md](ADVIK_NOW.md)); move to Google Slides for design; record the video; submit by 8pm Dec 6.
+The website is the deck: [web/](web/), exported to [deck/ACSSpartners-district-deck.pdf](deck/ACSSpartners-district-deck.pdf) (20 pages, checklist all pass). The fallback is [deck/ACSSpartners-district-deck.pptx](deck/ACSSpartners-district-deck.pptx). Next: Sheldon re-pastes Advik's HUB UPDATE (it didn't come through), connects Vercel (root directory `web`), and adds the live URL to ADVIK_NOW.md; Advik sends design direction; record the video; submit by 8pm Dec 6.
 
 ## Done
 
@@ -25,14 +25,17 @@ Deck v1 built: [deck/ACSSpartners-district-deck.pptx](deck/ACSSpartners-district
 - Second lock (2026-12-05): investor order (judge's firm first pick), running equity 2-6% / 7-9% / 12-18%, stage names with relationship labels, competitive position, role-play rules, team roles, recruiting pipelines, segments = two sides of the match, new 20-slide structure. Added to NORTH_STAR.md.
 - Deck v1 built with python-pptx (deck/build_deck.py); outline regenerated from it; video beats reordered; old hard-questions table moved to deck/after-districts.md as state Q&A prep.
 - Research by Claude Code (Advik's HUB UPDATE hadn't arrived): competitors, equity, university IP (S30–S41) and soil/hunger (S42–S45). S15–S29 reserved for Advik.
+- Advisor confirmed (2026-12-05): the district deck must be 100% complete.
+- Website deck built in web/ (content.js for words, theme.css for design), PDF export script in tools/, text fixes applied ("your firm", slide 8 headline, slide 12 cells, slide 13 consent, slides 14/16/20 wording, slide 18 story). Fallback .pptx rebuilt with the same text.
 - Wasserman research: S13 verified (hedged "almost two-thirds" quote); the 65% figure (S14) is unverified and stays off slides.
 
 ## In progress (with owner)
 
 | Task | Owner | Notes |
 |---|---|---|
-| Check slides 8, 10–16 against his research; edit slide 4 credentials; confirm program categories; prep video lines | Advik | See ADVIK_NOW.md. |
-| Move deck to Google Slides, design, italicize APA titles, final check | Sheldon + Advik | Rebuild from build_deck.py first if any text changes. |
+| Re-paste Advik's HUB UPDATE so it can be saved, logged and folded in (slide 4 and 10 lines, video lines, S15 FreeFlow and S16/S17 MIT checks) | Sheldon | The last prompt had only the placeholder. |
+| Connect Vercel (root directory `web`) and add the live URL to ADVIK_NOW.md | Sheldon | |
+| Design direction: palette, fonts, one visual idea each for the pair, the stages and the money roles | Advik | See ADVIK_NOW.md. Claude Code applies it in web/theme.css. |
 | Record video | Both | deck/video-beats.md |
 
 ## Next up
@@ -63,7 +66,6 @@ Deck v1 built: [deck/ACSSpartners-district-deck.pptx](deck/ACSSpartners-district
 ## Open decisions
 
 - [ ] Final studio name. ACSSpartners is a placeholder.
-- [ ] Confirm with our advisor that the deck must be 100% complete.
 
 ## Proposed north-star changes
 

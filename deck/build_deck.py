@@ -127,7 +127,7 @@ def s05(d):
     ])
     card(d, s, 8.8, 2.1, 3.9, 4.6, "The ask", [
         "Your firm invests $2.0M in ACSSpartners to fund a first cohort of 10 matched pairs over 18 months.",
-        "In return: equity in the studio and first pick on every matched company's next round.",
+        "In return: equity in the studio and first pick on each matched company's next round.",
     ], fill=None)
     d.boxes[-1].line = ACCENT
     s.shapes[-1].line.color.rgb = ACCENT
@@ -201,9 +201,8 @@ def s10(d):
         P("Segment 2: AI builders", 20, bold=True, color=ACCENT),
         B("Recent computer science graduates from programs like Stanford and Berkeley, plus engineers from AI companies."),
         B("Skilled and ambitious, but without a problem worth solving."),
-        B("They join as equity co-founders, not hired contractors."),
+        B("They apply to join our builder pool and join matches as equity co-founders, not hired contractors."),
         B("Why they need a matchmaker: a screened problem from a real expert, plus funding from day one, is hard to find alone."),
-        B("Recruited through the same pipelines and Advik's network of AI builders."),
     ])
 
 
@@ -213,8 +212,8 @@ def s13(d):
     steps = [("1. Apply", "The expert applies with a company idea."),
              ("2. Screen", "Our team checks, at a high level, that the problem is real and a mostly-software company can solve it."),
              ("3. Rights check", "We check whether a university may own part of the idea and help clear the rights first."),
-             ("4. Introduce", "We introduce the expert to AI builders from our pool."),
-             ("5. Both say yes", "The pair forms a company. ACSSpartners takes equity.")]
+             ("4. Introduce", "We introduce the expert to AI builders who applied to our pool and passed vetting."),
+             ("5. Both say yes", "Mutual consent only. The pair forms a company; ACSSpartners takes equity.")]
     w, gap = 2.2, 0.275
     for i, (t, b) in enumerate(steps):
         x = 0.6 + i * (w + gap)
@@ -225,8 +224,8 @@ def s13(d):
         P("Any field qualifies, as long as the company it becomes is mostly software. Why the rights check matters: at MIT, for "
           "example, the university owns IP developed using MIT funds (MIT Technology Licensing Office, n.d.).", 15, space_after=0)])
     d.box(s, 0.6, 5.95, 12.1, 0.9, [
-        P("Maya applies, passes the screen and clears her university's rights to the idea. She meets Daniel, and both say yes. "
-          "Soilgrowth is founded.", 17, space_after=0)], line=ACCENT, shape="round")
+        P("Maya applies, passes the screen and clears her university's rights to the idea. Daniel, from our builder pool, is "
+          "introduced, and both say yes. Soilgrowth is founded.", 17, space_after=0)], line=ACCENT, shape="round")
 
 
 def s14(d):
@@ -241,8 +240,8 @@ def s14(d):
                                      P(test, 16), P(eq, 16, bold=True, space_after=0)], fill=TINT, shape="round")
         if i < 2:
             arrow(d, s, x + 3.78, 3.4, 0.34, 0.5)
-    d.box(s, 0.6, 5.3, 12.1, 0.7, [P("Money on this slide flows from ACSSpartners to the pair (role 2). A pair that misses a milestone "
-                                     "stops drawing funds. Equity is a running total that depends on the company, its partners and its stage.", 15, space_after=0)])
+    d.box(s, 0.6, 5.3, 12.1, 0.7, [P("Money flows from ACSSpartners to the pair (role 2). Later stages are selective: Stage 2 and 3 funding depends on "
+                                     "milestones and available capital. Equity is a running total by company, partners and stage.", 15, space_after=0)])
     d.box(s, 0.6, 6.05, 11.2, 0.82, [P("Soilgrowth's first demo turns a soil test into yield advice for a field. Next, a group of "
                                        "farms tries the prototype.", 16, space_after=0)], line=ACCENT, shape="round")
 
@@ -254,8 +253,8 @@ def s15(d):
                                       "behind almost two-thirds of startup failures (CKGSB Knowledge, 2013).", 17, bold=True, space_after=0)])
     quads = [("Who they are", "Partner VCs and experienced founders."),
              ("What they do", "Coach matched pairs through co-founder conflict and big early decisions: roles, equity splits, when to pivot."),
-             ("What they get", "Second pick to invest in the pair's next round, after the judge's firm."),
-             ("What they are not", "They are not ACSSpartners' investors, and they are not the judge's firm.")]
+             ("What they get", "Second pick to invest in the pair's next round, after your firm."),
+             ("What they are not", "They are not ACSSpartners' investors, and they are not your firm.")]
     for i, (t, b) in enumerate(quads):
         x = 0.6 + i * 3.06
         card(d, s, x, 2.95, 2.86, 2.75, t, [P(b, 16)], title_size=17)
@@ -266,8 +265,8 @@ def s15(d):
 def s16(d):
     s = d.new_slide()
     frame(d, s, "V. Solution", "Three roles of money, kept separate")
-    roles = [("Role 1: Your firm → ACSSpartners", "A $2.0M seed investment in the studio. Your return: studio equity across every company we match, plus first pick on every company's next round."),
-             ("Role 2: ACSSpartners → matched pairs", "Up to $250,000 per pair in three milestone stages, for a studio stake of 12–18% by Stage 3."),
+    roles = [("Role 1: Your firm → ACSSpartners", "A $2.0M seed investment in ACSSpartners itself. Your firm owns equity in the studio, not in each company directly, and gets first pick on each matched company's next round."),
+             ("Role 2: ACSSpartners → matched pairs", "Up to $250,000 per pair in three milestone stages, for a cumulative studio stake of 12–18% by Stage 3. Later stages are selective."),
              ("Role 3: Partner VCs and angels → next rounds", "Second pick on a pair's next round, with their own money and their own decision. Includes small angel stakes under 1%. Our couples therapists come from this group.")]
     for i, (t, b) in enumerate(roles):
         y = 2.05 + i * 1.5
@@ -280,8 +279,8 @@ def s16(d):
 def s18(d):
     s = d.new_slide()
     frame(d, s, "VI. Conclusion", "The ask: help us make the first ten matches", illustrative=True)
-    d.box(s, 0.6, 2.05, 12.1, 0.9, [P("Maya had the idea. Daniel had the skills. Neither could start alone. Today they sign their "
-                                      "founding documents, and Soilgrowth is official.", 18, space_after=0)])
+    d.box(s, 0.6, 2.05, 12.1, 0.9, [P("Maya had the idea. Daniel had the skills. Neither could start alone. Matched, funded and coached, they "
+                                      "took Soilgrowth from a first demo to its first paying customers.", 18, space_after=0)])
     d.box(s, 0.6, 3.05, 7.4, 3.8, [
         B("Experts are leaving academia with ideas, and AI now lets a pair of founders build fast.", 17),
         B("ACSSpartners starts with the expert, recruits the AI builder, funds only the pairs that hit milestones, and coaches them through the hard parts.", 17),
@@ -289,7 +288,7 @@ def s18(d):
     ])
     d.box(s, 8.2, 3.05, 4.5, 3.8, [
         P("Our ask", 20, bold=True, color=WHITE),
-        P("Your firm invests $2.0M in ACSSpartners: a first cohort of 10 matched pairs over 18 months, with first pick on every company's next round.", 18, color=WHITE, space_after=0)],
+        P("Your firm invests $2.0M in ACSSpartners: a first cohort of 10 matched pairs over 18 months, with first pick on each matched company's next round.", 18, color=WHITE, space_after=0)],
           fill=ACCENT, shape="round")
 
 
@@ -313,15 +312,15 @@ def s20(d):
         d.box(s, 10.8, y, 1.9, h, [P(c, 15, bold=bold, align="right", space_after=0)], fill=fill, anchor="middle")
         y += h + 0.03
     d.box(s, 0.6, y + 0.05, 11.2, 1.0, [
-        P("These are planning assumptions for a first cohort, not results; the cohort exists to test them. If every pair passed "
-          "every stage, team funding would reach 10 × $250,000 = $2.5M. Role 3 money (partner VC and angel follow-on investment) "
+        P("These are planning assumptions for a first cohort, not results; the cohort exists to test them. Later stages are "
+          "selective and subject to milestones and available capital. If every pair passed every stage, team funding would reach 10 × $250,000 = $2.5M. Role 3 money (partner VC and angel follow-on investment) "
           "is not part of the $2.0M.", 15, space_after=0)])
 
 
 
 def s08(d):
     s = d.new_slide()
-    frame(d, s, "II. Business Opportunity", "The gap: nobody matchmakes around the expert's idea")
+    frame(d, s, "II. Business Opportunity", "The gap: matchmaking built around the expert's idea")
     rows = [("Self-serve matching", "Y Combinator's Co-Founder Matching is free and open to anyone looking for a co-founder: you create a profile, and a matching engine shows you profiles that fit your preferences (Y Combinator, n.d.)."),
             ("Cohort programs", "Entrepreneur First backs individuals who don't need a team in place and helps them find a co-founder through its matching process during a three-month residency (Entrepreneur First, n.d.)."),
             ("Venture studios", "At Pioneer Square Labs, half of studio ideas come from founders and half come from an internal ideation engine (Pioneer Square Labs, n.d.).")]
@@ -329,8 +328,8 @@ def s08(d):
         y = 2.05 + i * 1.22
         d.box(s, 0.6, y, 2.7, 1.1, [P(t, 18, bold=True, color=ACCENT, space_after=0)], fill=TINT, shape="round", anchor="middle")
         d.box(s, 3.45, y, 9.25, 1.1, [P(b, 16, space_after=0)], anchor="middle")
-    d.box(s, 0.6, 5.8, 12.1, 1.05, [P("The gap: none of these is built to start from a domain expert's idea, recruit the AI builder "
-                                      "that idea needs, and then fund and coach the pair. That is what ACSSpartners does.", 18, bold=True,
+    d.box(s, 0.6, 5.8, 12.1, 1.05, [P("Each model solves part of the problem. ACSSpartners is built around the expert's idea: we recruit "
+                                      "the AI builder that idea needs, then fund and coach the pair.", 18, bold=True,
                                       color=WHITE, space_after=0)], fill=ACCENT, shape="round", anchor="middle")
 
 
@@ -358,19 +357,22 @@ def s12(d):
     cols = [(0.6, 2.4, "Where they meet"), (3.05, 3.2, "Whose idea"), (6.3, 3.2, "Finding the co-founder"), (9.55, 3.15, "Money and terms")]
     for x, w, t in cols:
         d.box(s, x, 2.0, w, 0.5, [P(t, 15, bold=True, color=WHITE, space_after=0)], fill=ACCENT, anchor="middle")
-    rows = [("Self-serve platform (Y Combinator Co-Founder Matching)", "Either could join; anyone looking for a co-founder can.",
+    rows = [("Self-serve platform (Y Combinator Co-Founder Matching)", "Anyone looking for a co-founder can join.",
              "Each builds a profile; a matching engine shows profiles that fit.", "Free. No commitment, no equity."),
-            ("Cohort program (Entrepreneur First)", "Individuals join; no team or idea needs to be in place.",
-             "Found through EF's matching process during a three-month residency.", "$125K for 8%, plus an optional $125K."),
-            ("Venture studio (Pioneer Square Labs)", "Half of studio ideas come from founders, half from an internal engine.",
-             "Not described on the pages we checked.", "Not described on the pages we checked."),
+            ("Cohort program (Entrepreneur First)", "Individuals join; no team needs to be in place.",
+             "Through EF's matching process, during a three-month San Francisco residency.", "$125K for 8% via a post-money SAFE, plus an optional $125K uncapped MFN SAFE (U.S.)."),
+            ("Venture studio (Pioneer Square Labs)", "Half of studio ideas come from founders; the other half come from the studio's internal ideation engine.", "", ""),
             ("ACSSpartners", "Always the expert's: Maya brings the idea.",
-             "We recruit Daniel for her idea; both must say yes.", "Up to $250K in stages, for 12–18%, plus coaching.")]
+             "Daniel applies to our builder pool; we introduce him for her idea, and both must say yes.", "Up to $250K in stages; cumulative Stage 3 range 12–18%; coaching.")]
     y = 2.55
     for i, r in enumerate(rows):
         h = 0.98
         fill = TINT if i == 3 else None
-        for (x, w, _), txt in zip(cols, r):
+        cells = list(zip(cols, r))
+        if r[2] == "":   # one statement spanning the last three columns
+            (x2, _, _), (x4, w4, _) = cols[1], cols[3]
+            cells = [(cols[0], r[0]), ((x2, x4 + w4 - x2, ""), r[1])]
+        for (x, w, _), txt in cells:
             d.box(s, x, y, w, h, [P(txt, 14, bold=(i == 3 or x == 0.6), space_after=0)], fill=fill, anchor="middle")
         y += h + 0.04
     d.box(s, 0.6, 6.66, 10.9, 0.4, [P("Sources: Y Combinator (n.d.); Entrepreneur First (n.d.); Pioneer Square Labs (n.d.).", 14, color=GREY, space_after=0)])

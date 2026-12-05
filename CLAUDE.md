@@ -14,5 +14,8 @@ This repo is the shared hub for Sheldon and Advik's DECA 2026-27 Innovation Plan
 Also:
 - Never edit NORTH_STAR.md. Propose changes under "Proposed north-star changes" in STATUS.md.
 - LOG.md is append-only, newest at the bottom.
-- The deck is generated: edit `deck/build_deck.py`, rebuild, run `deck/render_check.py`, then update `deck/outline.md` so its on-slide text matches the .pptx. Don't hand-edit the .pptx.
+- The website is the deck. Words, numbers and sources: edit `web/content.js` only. Colors, fonts, spacing: edit `web/theme.css` only. Layout lives in `web/deck.css` and `web/deck.js`.
+- After any deck change, run `cd tools && npm run export-pdf`: it fails on any outside request or overflow, then writes `deck/ACSSpartners-district-deck.pdf`. Look at the pages before you report.
+- Ownership: Sheldon and Claude Code own the build, words, numbers and sources. Advik and ChatGPT own design direction, sent as a HUB UPDATE; Claude Code applies it in `web/theme.css`. Wording changes go through Sheldon.
+- `deck/build_deck.py` is a fallback .pptx only. If you rebuild it, copy the wording from `web/content.js` first.
 - Save Sheldon's drafts to `outputs/sheldon/`, prompts to `prompts/` with a status line, deck files to `deck/`.

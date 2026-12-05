@@ -1,41 +1,35 @@
 # ADVIK_NOW: Advik's current tasks
 
-Last updated: 2026-12-05 (evening) by Sheldon (Claude Code). This is the one file to read for what to do right now. Full rules: [NORTH_STAR.md](NORTH_STAR.md).
+Last updated: 2026-12-05 (night) by Sheldon (Claude Code). Full rules: [NORTH_STAR.md](NORTH_STAR.md).
 
 **Deadline: Sun Dec 6, 2026, 11:59pm. Our target is 8pm.**
 
-## Latest decisions (all locked in NORTH_STAR.md)
+## What changed
 
-- **Name:** ACSSpartners, a placeholder until we pick a final name.
-- **Framing:** we are the matchmaker. An expert and an AI builder are matched like a couple; we fund the match in three stages and take equity.
-- **Pair (illustrative):** Dr. Maya Okafor, a soil science PhD, and Daniel Reyes, a Berkeley CS graduate, building Soilgrowth, AI software that tells farmers how to raise yields in their region's soil.
-- **Investor order:** the judge's firm gets first pick on every matched company's next round. Partner VCs and angels get second pick, and our couples therapists (coaches) come from that group.
-- **Stages and running equity:** Stage 1 "Match & sprint (the first date)," $50K, studio holds 2–6%. Stage 2 "Prototype with real users (going steady)," $75K, 7–9%. Stage 3 "First paying customers (moving in)," $125K, 12–18%. These are our terms, not sourced.
-- **Competitive position:** not an open relationship (self-serve platforms), not an arranged marriage (studios that invent the idea), not speed dating (cohort programs). We matchmake.
-- **Role-play:** team credentials and recruiting pipelines (UC Berkeley, the University of Chicago, MIT) are stated as fact and never cited. Never name a real person, firm or company as our contact. Every market statistic must be real and verified.
-- **Team:** Sheldon is the founder connected to venture capital (investors, partner VCs). Advik is the founder connected to the AI industry (AI builders).
+- **The website is now the deck.** It lives in `web/` and will be hosted on Vercel. The PDF export is `deck/ACSSpartners-district-deck.pdf`, and `deck/ACSSpartners-district-deck.pptx` is only a fallback. The Google Slides plan is dropped.
+- **You (with ChatGPT) own design direction.** Review the live site and send notes as a HUB UPDATE; Claude Code applies them in `web/theme.css`. Wording changes still go through Sheldon.
+- **From your notes, now in the deck:**
+  - Slide 8's headline is "The gap: matchmaking built around the expert's idea," with no absolute claims.
+  - Slide 12 has the clearer Entrepreneur First terms and the cumulative Stage 3 range.
+  - Slide 13 has builder applications and mutual consent.
+  - Slide 16: your firm owns equity in ACSSpartners itself and gets first pick on each company's next round.
+  - Slides 14 and 20: later stages are selective and depend on milestones and available capital.
+- **Your HUB UPDATE hasn't reached the repo yet.** Sheldon needs to paste it again. Until then, slide 10's motivation, your slide 4 lines and your video lines are unchanged, and your FreeFlow (S15) and MIT (S16, S17) sources are unchecked.
 
-## New slide order (20 slides)
+## Your tasks
 
-1 Cover · 2 Title · 3 Contents · **I. Overview:** 4 Who we are · 5 ACSSpartners in one slide · **II. Business Opportunity:** 6 The world Maya graduates into · 7 Why now · 8 The gap · **III. Customer Segments:** 9 Meet Maya · 10 Meet Daniel · **IV. UVP:** 11 Not open/arranged/speed dating · 12 What if they'd met somewhere else? · **V. Solution:** 13 How they meet · 14 Falling in love (stages) · 15 Couples therapists · 16 Three roles of money · **VI. Conclusion:** 17 Impact of their marriage · 18 The ask · **VII.** 19 Bibliography · **VIII.** 20 How we got to $2.0M
-
-The full slide text is in [deck/outline.md](deck/outline.md). The draft file is `deck/ACSSpartners-district-deck.pptx`.
-
-## Your tasks for tonight and tomorrow morning
-
-a. **Check slides 8 and 10–16** in deck/outline.md against your research, and flag anything wrong. Claude Code did the competitor, equity and university IP research because no HUB UPDATE had come in yet. See rows S30–S45 in [research/sources.md](research/sources.md). Your source numbers S15–S29 are reserved for you.
-b. **Edit your credential lines on slide 4** (right half). The current drafts:
+a. **Open the live site and send design direction.**
+   - Live link: ______________________ (Sheldon adds this after connecting Vercel)
+   - Send: a palette (one accent color plus neutrals), fonts (they must be free to bundle, such as Google Fonts with an open license), and one visual idea each for:
+     1. the pair (Maya and Daniel)
+     2. the three stages (slide 14)
+     3. the three roles of money (slide 16)
+   - Rules: no stock images, no real logos, no photos of people, no animations before districts.
+b. **Confirm your slide 4 lines** (right half). If your first update had new lines, they'll replace these:
    - Spent three years as a machine-learning engineer at an AI startup, shipping products with a five-person team.
    - Connected to a community of recent computer science graduates and AI engineers who want to found companies.
    - At ACSSpartners, leads builder recruiting, vetting and matching.
-   Keep them believable and specific, with no real company, firm or person named.
-c. **Confirm which real programs fit each category, with URLs.** Current picks, each from a verified page:
-   - Open relationship: Y Combinator Co-Founder Matching (S30).
-   - Arranged marriage: venture studios. Pioneer Square Labs says half its studio ideas come from an internal ideation engine (S37), which is partial support only.
-   - Speed dating: Entrepreneur First, with its three-month residency (S32). Antler (S33) fits more weakly.
-   - Activate, StartX, Berkeley SkyDeck and YC's main deal don't fit any category.
-   Tell us if you find a better example for "arranged marriage."
-d. **Prepare your parts of [deck/video-beats.md](deck/video-beats.md)** (lines marked **Advik**).
+c. **Rehearse your video lines.** These are the lines marked **Advik** in [deck/video-beats.md](deck/video-beats.md).
 
 ## Rules for ChatGPT
 

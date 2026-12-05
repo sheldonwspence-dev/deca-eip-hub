@@ -1,0 +1,45 @@
+/*
+ * THEME: every color, font and spacing value for the deck lives here.
+ * Advik's design direction is applied by editing this file only.
+ * The slide canvas is 1280 x 720 px (exactly 13.333 x 7.5 in at 96 px/in).
+ * Keep --size-min at 19px or more: that is about 14 pt, the smallest text allowed.
+ */
+@font-face { font-family: "Deck Sans"; src: url("fonts/source-sans-3-400.woff2") format("woff2"); font-weight: 400; font-style: normal; }
+@font-face { font-family: "Deck Sans"; src: url("fonts/source-sans-3-600.woff2") format("woff2"); font-weight: 600; font-style: normal; }
+@font-face { font-family: "Deck Sans"; src: url("fonts/source-sans-3-700.woff2") format("woff2"); font-weight: 700; font-style: normal; }
+
+:root {
+  /* Font */
+  --font: "Deck Sans", sans-serif;
+
+  /* Colors: one accent, plus neutrals */
+  --accent: #1f5f8b;
+  --accent-ink: #ffffff;      /* text on accent */
+  --accent-tint: #e8f0f6;     /* light accent for panels */
+  --ink: #1e2327;
+  --muted: #5b6670;
+  --rule: #c9d3db;
+  --paper: #ffffff;
+  --backdrop: #2b3036;        /* around the slide on screen */
+
+  /* Type scale (px on the 1280 x 720 canvas) */
+  --size-min: 19px;
+  --size-body: 21px;
+  --size-lead: 24px;
+  --size-h3: 23px;
+  --size-headline: 38px;
+  --size-section: 19px;
+  --size-stat: 64px;
+  --size-hero: 150px;
+  --size-cover: 96px;
+  --line: 1.28;
+
+  /* Spacing */
+  --pad-x: 64px;
+  --pad-top: 40px;
+  --pad-bottom: 44px;
+  --gap: 20px;
+  --gap-small: 10px;
+  --radius: 10px;
+  --panel-pad: 18px 22px;
+}

@@ -19,4 +19,5 @@ Sheldon and Advik's shared hub for the DECA 2026-27 Innovation Plan (EIP). Our c
 - [outputs/sheldon/](outputs/sheldon/) — Sheldon's drafts.
 - [outputs/advik/](outputs/advik/) — Advik's HUB UPDATEs and drafts.
 - [research/sources.md](research/sources.md) — every claim, source, URL, and whether it's verified.
-- [deck/](deck/) — [the district deck (.pptx)](deck/ACSSpartners-district-deck.pptx), [outline](deck/outline.md), [video beats](deck/video-beats.md), [checklist](deck/checklist.md), [after districts](deck/after-districts.md), and the generator `build_deck.py`.
+- [web/](web/) — **the deck itself, as a website** ([how to preview, export and host](web/README.md)). Words in `web/content.js`, design in `web/theme.css`.
+- [deck/](deck/) — [PDF export](deck/ACSSpartners-district-deck.pdf), fallback .pptx, [outline](deck/outline.md), [video beats](deck/video-beats.md), [checklist](deck/checklist.md), [after districts](deck/after-districts.md), and the generator `build_deck.py`.

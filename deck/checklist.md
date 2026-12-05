@@ -53,3 +53,15 @@ Everything passes except two partial items. Checked by script (text scan, slide 
 - PASS: Arial only; smallest font 14 pt; no overflow or off-slide boxes in the preview check.
 - PARTIAL: APA formatting. Titles aren't italicized (the generator uses one plain style). Italicize report and journal titles when the deck moves to Google Slides.
 - PARTIAL: the overflow check is an Arial-metrics approximation, not PowerPoint itself. Open the file once in PowerPoint or Google Slides and look at slide 19 (the tightest slide).
+
+## Run on 2026-12-05 (night) against deck/ACSSpartners-district-deck.pdf, exported from the website (Claude Code)
+
+All items pass. Checked by script (page count, page size, text scan) and by looking at all 20 rendered pages.
+
+- PASS: exactly 20 pages, all 13.333 × 7.5 in (16:9); one slide per page.
+- PASS: cover; title slide with INNOVATION PLAN, school, address, city/state/ZIP, both names and the date; one-slide TOC; body from slide 4; sections I–VIII titled and in order; appendix last; every slide after the cover numbered; TOC page numbers match.
+- PASS: no "TBD", "PROVISIONAL", "waiting on Advik", "Not described", "the judge's firm" or "Tinder".
+- PASS: "Illustrative example" on every page that mentions Maya, Daniel or Soilgrowth, and on no others.
+- PASS: the site's overflow self-check found nothing past its slide, nothing clipped and no text under 14 pt. No outside requests (all were blocked during export, and none were attempted).
+- PASS: bibliography is APA with italics, alphabetical, 13 entries, exactly the sources cited on slides.
+- PASS: every number is a verified row in research/sources.md or our own stated terms.
