@@ -22,3 +22,13 @@ Format:
 - Asked: Prompt 02. Open-decision options, research for Sheldon's sections, full slide-by-slide outline, video beats, rules checklist, after-districts list.
 - Produced: Options and PROVISIONAL picks (Fieldbuild Studio; Maya/Daniel soil-science pair; hardware rule wording; $2.0M ask with math). 8 verified sources (S1–S8), 4 unverified (S9–S12, kept off slides). 20-slide outline with Advik's slides 9–16 structured and evidence marked waiting on Advik.
 - Files: [prompts/02-outline.md](prompts/02-outline.md), [deck/outline.md](deck/outline.md), [research/sources.md](research/sources.md), [deck/video-beats.md](deck/video-beats.md), [deck/checklist.md](deck/checklist.md), [deck/after-districts.md](deck/after-districts.md)
+
+### 2026-12-05 — Sheldon — ChatGPT (relay to Advik)
+- Asked: Sheldon sent Advik the restructure update in ChatGPT: locked decisions and the matchmaker framing, with his slides 9–16 to update.
+- Produced: No file from Advik yet; his next HUB UPDATE will be saved to outputs/advik/.
+- Files: [NORTH_STAR.md](NORTH_STAR.md), [deck/outline.md](deck/outline.md)
+
+### 2026-12-05 — Sheldon — Claude Code
+- Asked: Lock the agreed decisions (one-time NORTH_STAR.md edit approved by both partners), thread the matchmaker framing through the outline and video beats, add couples therapists to Solution, research Wasserman co-founder conflict figure.
+- Produced: NORTH_STAR.md locked decisions and framing added. Outline slides 1, 2, 4–17, 19, 20 reworked; couples therapists on slide 15, three roles of money on slide 16, university IP moved to slide 13 + appendix. Video sections 2–5 updated. S13 verified (Wasserman, "almost two-thirds," hedged); S14 (65%) unverified.
+- Files: [NORTH_STAR.md](NORTH_STAR.md), [deck/outline.md](deck/outline.md), [deck/video-beats.md](deck/video-beats.md), [research/sources.md](research/sources.md), [STATUS.md](STATUS.md)

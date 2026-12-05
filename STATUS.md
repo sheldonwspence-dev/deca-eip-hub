@@ -1,6 +1,6 @@
 # Status
 
-Last updated: 2026-12-05 by Sheldon (Claude Code), after prompt 02
+Last updated: 2026-12-05 by Sheldon (Claude Code), after the locked-decisions and matchmaker update
 
 ## Deadlines
 
@@ -13,20 +13,23 @@ Last updated: 2026-12-05 by Sheldon (Claude Code), after prompt 02
 
 ## Current phase
 
-Outline done ([deck/outline.md](deck/outline.md)) on PROVISIONAL picks. Next: call to lock decisions, Advik drafts slides 9–16, then build in Google Slides and record the video.
+Decisions locked and matchmaker framing applied to [deck/outline.md](deck/outline.md). Next: Advik drafts slides 9–16 with his research, Sheldon builds 1–8 and 17–20 in Google Slides, then rules check, video, submit by 8pm Dec 6.
 
 ## Done
 
 - Plan of action (prompt 01): three story options produced; we chose following one expert-builder pair, with milestone logic inside Solution.
 - Hub repo set up (prompt 03). Advik invited as collaborator.
 - Outline (prompt 02): [deck/outline.md](deck/outline.md), [deck/video-beats.md](deck/video-beats.md), [deck/checklist.md](deck/checklist.md), [deck/after-districts.md](deck/after-districts.md). Sources S1–S8 verified in research/sources.md; S9–S12 unverified and kept off slides.
+- Open decisions locked by Sheldon and Advik (2026-12-05) and added to NORTH_STAR.md: studio name ACSSpartners (placeholder), pair Maya Okafor + Daniel Reyes building Soilgrowth, $2.0M ask as in outline, hardware rule (any field, mostly software), title slide school and names.
+- Matchmaker framing locked and threaded through deck/outline.md and deck/video-beats.md. Couples therapists on slide 15; three roles of money on slide 16; university IP moved to slide 13 + appendix.
+- Wasserman research: S13 verified (hedged "almost two-thirds" quote); the 65% figure (S14) is unverified and stays off slides.
 
 ## In progress (with owner)
 
 | Task | Owner | Notes |
 |---|---|---|
-| Draft slides 4–8, 17–20 in Google Slides from outline | Sheldon | Content written; needs PROVISIONAL picks locked. |
-| Slides 9–16 (Customer Segments, UVP, Solution) | Advik | Structure and claims in deck/outline.md; evidence waiting on his research. |
+| Build slides 1–8, 17–20 in Google Slides from outline | Sheldon | Content final except slide 8 competitor facts (waiting on Advik). |
+| Slides 9–16 (Customer Segments, UVP, Solution), matchmaker framing | Advik | Restructure sent to him in ChatGPT 2026-12-05. Evidence waiting on his research; YC co-founder matching is the key comparison for 11–12. |
 | Competitor research: Entrepreneur First, Antler, YC co-founder matching, Activate, StartX, Berkeley SkyDeck, venture studios | Advik | First task in ADVIK_START.md. |
 
 ## Next up
@@ -56,11 +59,7 @@ Outline done ([deck/outline.md](deck/outline.md)) on PROVISIONAL picks. Next: ca
 
 ## Open decisions
 
-- [ ] Name of the studio. PROVISIONAL: Fieldbuild Studio (alts: Pairwise Ventures, Second Founder Studio). Name/trademark check not done.
-- [ ] The example pair. PROVISIONAL: Dr. Maya Okafor (soil science PhD) + Daniel Reyes (Berkeley CS grad), building FieldNote (soil tests + satellite data → fertilizer plan). Alt: speech-therapy pair.
-- [ ] The dollar ask. PROVISIONAL: $2.0M seed, 18 months, 10 pairs, staged $50k/$75k/$125k; math in deck/outline.md.
-- [ ] Hardware rule. Proposed: any field, as long as the company it becomes is mostly software. Not locked until both partners agree. PROVISIONAL wording in deck/outline.md Step 1.
-- [ ] School name, address and both full names for the title slide (Sheldon fills in).
+- [ ] Final studio name. ACSSpartners is a placeholder.
 - [ ] Confirm with our advisor that the deck must be 100% complete.
 
 ## Proposed north-star changes

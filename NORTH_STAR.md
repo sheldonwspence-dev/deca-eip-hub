@@ -39,10 +39,24 @@ An expert-first venture studio. A domain expert brings the idea. We match them w
 - Idea feasibility is assessed by our team. Keep it high-level.
 - Studio funding: a seed round funds a first cohort to prove the model, and a Series A scales it. The studio earns returns when its companies exit, mostly through acquisition.
 - Target: brand-new founders only, not established businesses.
+- Studio name: ACSSpartners (placeholder; the final name is still open in STATUS.md). Locked 2026-12-05 by Sheldon and Advik.
+- Illustrative pair: Dr. Maya Okafor, a new soil science PhD (the expert), and Daniel Reyes, a Berkeley CS graduate (the builder). Their startup is Soilgrowth: AI software that tells farmers how to raise crop yields in their region's specific soil. Labeled illustrative everywhere. Locked 2026-12-05.
+- Ask: $2.0M over 18 months for a first cohort of 10 pairs, released per pair at $50k, $75k and $125k as milestones are hit (math in deck/outline.md). Locked 2026-12-05.
+- Hardware rule: any field, as long as the company it becomes is mostly software. Locked 2026-12-05.
+- Title slide: Carmel High School, 520 E Main St, Carmel, IN 46032. Participants: Sheldon Spence and Advik Chaudhary. Locked 2026-12-05.
 
 ## Story
 
 Follow one illustrative pair, clearly labeled as illustrative, from separate ambitions to a working founding team. Every section is a chapter of their story and ties back to the studio, so the reader never mistakes the pair's startup for our business. Milestone logic lives inside Solution.
+
+Matchmaker framing (locked 2026-12-05 by Sheldon and Advik):
+- We are the matchmaker. The domain expert and the AI builder are matched like a couple. The deck uses this matchmaking metaphor in headlines, story beats and visuals.
+- This is framing, not a new business model. We still fund matched pairs in milestone stages and take equity in every company. We are a curated matchmaker, not a self-serve swipe app.
+- Never write "Tinder for co-founders" on a slide. Say matchmaker. The core contrast: a dating app makes money while people keep swiping; we only make money when the match lasts, because our return is equity in the company the pair builds.
+- Couples therapists: partner VCs and experienced founders who coach matched pairs through co-founder conflict and big early decisions. In exchange, they get the first look at investing in the pair's next round. They are not our studio's investors, and they are not the judge.
+- Three roles of money, kept visibly separate on every slide that mentions money: (1) the judge's firm invests in our studio, (2) our studio funds matched pairs in stages, (3) partner VCs coach pairs and may invest in their next round.
+- Milestone stages keep plain names in slide text. Relationship-stage labels (first date, going steady, moving in) may appear in visuals only.
+- Every slide still states the business plainly. The metaphor never replaces the explanation.
 
 ## Risks every draft must handle
 
