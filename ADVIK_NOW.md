@@ -20,7 +20,7 @@ Last updated: 2026-12-05 (night) by Sheldon (Claude Code). Full rules: [NORTH_ST
   - S51 checks out in the abstract's words: "diverse specializations," not "complementary skills."
   - S54 says CDL participants "often invest in ventures that demonstrate a track record of achieving their objectives," not "frequently invest."
   - S56 (Carta) and S57 (WilmerHale) couldn't be opened. Send a quote from each, or we leave them out.
-  - Sheldon decides which of these go on slides.
+  - Now on slides: S51 on slide 8 and S54 on slide 15. S53 fit on slide 15, but its bibliography entry overflowed slide 19, so it's saved for state Q&A. S48 was skipped.
 - **Still missing:** your earlier update, with the new slide 4 lines, slide 10 motivation, video lines, and the FreeFlow (S15) and MIT (S16, S17) sources. Please resend it.
 
 ## Your tasks
