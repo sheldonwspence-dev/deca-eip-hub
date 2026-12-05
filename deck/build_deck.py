@@ -1,0 +1,431 @@
+"""Build deck/ACSSpartners-district-deck.pptx (DECA EIP district deck).
+
+Usage (from the deck/ folder):
+    pip install python-pptx pillow
+    python build_deck.py               # writes ACSSpartners-district-deck.pptx
+    python render_check.py preview     # overflow check + PNG previews
+
+All slide text lives in this file. Content source: deck/outline.md.
+Every number on a slide must be in research/sources.md with verified = yes.
+"""
+from pptx_kit import Deck, Para, ACCENT, INK, GREY, TINT, WHITE, W_IN
+
+OUT = "ACSSpartners-district-deck.pptx"
+BODY = 17          # default body size (pt); never below 14
+
+
+def P(text, size=BODY, **kw):
+    return Para(text, size, **kw)
+
+
+def B(text, size=BODY, **kw):
+    return Para(text, size, bullet=True, **kw)
+
+
+def frame(d, s, section, headline, illustrative=False):
+    """Standard body-slide frame: section title, headline, rule, number, tag."""
+    d.box(s, 0.6, 0.3, 8.5, 0.45, [P(section, 15, bold=True, color=ACCENT)])
+    if illustrative:
+        d.box(s, 10.45, 0.28, 2.3, 0.48, [P("Illustrative example", 14, bold=True,
+              color=ACCENT, align="center", space_after=0)], fill=TINT, shape="round",
+              anchor="middle")
+    d.box(s, 0.6, 0.75, 12.1, 1.0, [P(headline, 27, bold=True, space_after=0)])
+    d.box(s, 0.7, 1.78, 1.3, 0.07, [], fill=ACCENT)
+    number(d, s)
+
+
+def number(d, s):
+    d.box(s, 11.9, 6.95, 1.0, 0.42, [P(str(d.n), 14, color=GREY, align="right", space_after=0)])
+
+
+def card(d, s, x, y, w, h, title, body, size=16, fill=TINT, title_size=18):
+    paras = [P(title, title_size, bold=True, color=ACCENT)]
+    paras += [p if isinstance(p, Para) else P(p, size) for p in body]
+    d.box(s, x, y, w, h, paras, fill=fill, shape="round")
+
+
+def arrow(d, s, x, y, w=0.45, h=0.5):
+    d.box(s, x, y, w, h, [], fill=ACCENT, shape="arrow")
+
+
+def build():
+    d = Deck()
+
+    # 1 Cover (no number)
+    s = d.new_slide()
+    d.box(s, 0, 0, W_IN, 0.35, [], fill=ACCENT)
+    d.box(s, 1.0, 2.2, 11.3, 1.2, [P("ACSSpartners", 60, bold=True, color=ACCENT, align="center", space_after=0)])
+    d.box(s, 1.0, 3.5, 11.3, 0.7, [P("The matchmaker for expert founders and AI builders", 28, align="center", space_after=0)])
+    d.box(s, 1.5, 4.4, 10.3, 0.9, [P("The expert brings the idea. We find the builder, fund the match, and stay invested in it.",
+                                     20, color=GREY, align="center", space_after=0)])
+    # two figures meeting: two circles and a joining bar, drawn with shapes
+    d.box(s, 5.55, 5.7, 0.7, 0.7, [], fill=ACCENT, shape="round")
+    d.box(s, 6.25, 5.98, 0.85, 0.14, [], fill=ACCENT)
+    d.box(s, 7.1, 5.7, 0.7, 0.7, [], fill=ACCENT, shape="round")
+
+    # 2 Title
+    s = d.new_slide()
+    d.box(s, 0, 0, W_IN, 0.35, [], fill=ACCENT)
+    d.box(s, 1.0, 1.1, 11.3, 1.0, [P("INNOVATION PLAN", 44, bold=True, color=ACCENT, align="center", space_after=0)])
+    d.box(s, 1.0, 2.2, 11.3, 1.0, [P("ACSSpartners: The Matchmaker for Expert Founders and AI Builders", 24, bold=True, align="center", space_after=0)])
+    d.box(s, 2.0, 3.4, 9.3, 3.0, [
+        P("Carmel High School", 22, align="center", space_after=2),
+        P("520 E Main St", 22, align="center", space_after=2),
+        P("Carmel, IN 46032", 22, align="center", space_after=18),
+        P("Sheldon Spence and Advik Chaudhary", 22, bold=True, align="center", space_after=2),
+        P("December 6, 2026", 22, align="center", space_after=0),
+    ])
+    number(d, s)
+
+    # 3 Table of contents
+    s = d.new_slide()
+    d.box(s, 0.6, 0.75, 12.1, 1.0, [P("Table of Contents", 30, bold=True, space_after=0)])
+    d.box(s, 0.7, 1.78, 1.3, 0.07, [], fill=ACCENT)
+    toc = [("I. Overview", 4), ("II. Business Opportunity", 6), ("III. Customer Segments", 9),
+           ("IV. Unique Value Proposition", 11), ("V. Solution", 13), ("VI. Conclusion", 17),
+           ("VII. Bibliography", 19), ("VIII. Appendix", 20)]
+    for i, (name, pg) in enumerate(toc):
+        y = 2.15 + i * 0.58
+        d.box(s, 2.5, y, 6.8, 0.5, [P(name, 22, space_after=0)])
+        d.box(s, 9.3, y, 1.5, 0.5, [P(str(pg), 22, bold=True, color=ACCENT, align="right", space_after=0)])
+    number(d, s)
+
+    for fn in SLIDES:
+        fn(d)
+    return d
+
+
+# ---------- body slides (4-20) ----------
+
+def s04(d):
+    s = d.new_slide()
+    frame(d, s, "I. Overview", "Who we are: our founding team is a match, too")
+    card(d, s, 0.6, 2.1, 5.95, 3.9, "Sheldon Spence, Co-founder: Investors & Partners", [
+        B("Spent three years on the investment team of a seed-stage venture fund, screening early-stage startups.", 17),
+        B("Built a network of partner VCs and angel investors who back and coach first-time founders.", 17),
+        B("At ACSSpartners, leads investor relations and our network of founder coaches.", 17),
+    ])
+    card(d, s, 6.75, 2.1, 5.95, 3.9, "Advik Chaudhary, Co-founder: AI Builders", [
+        B("Spent three years as a machine-learning engineer at an AI startup, shipping products with a five-person team.", 17),
+        B("Connected to a community of recent computer science graduates and AI engineers who want to found companies.", 17),
+        B("At ACSSpartners, leads builder recruiting, vetting and matching.", 17),
+    ])
+    d.box(s, 0.6, 6.15, 11.2, 0.75, [P("One of us brings the investors and partners; the other brings the AI builders. "
+                                       "We are the kind of match we make.", 18, bold=True, color=ACCENT, space_after=0)])
+
+
+def s05(d):
+    s = d.new_slide()
+    frame(d, s, "I. Overview", "ACSSpartners in one slide: the matchmaker for expert founders and AI builders")
+    card(d, s, 0.6, 2.1, 3.9, 4.6, "What we do", [
+        "A domain expert, such as a new PhD, brings a company idea.",
+        "We match them with an AI builder who can build it, fund the pair in three milestone stages, and coach them through the hard parts.",
+    ])
+    card(d, s, 4.7, 2.1, 3.9, 4.6, "How we earn", [
+        "We take equity in every company we match, so we only win when the match lasts.",
+        "A dating app makes money while people keep swiping. We make money when the company the pair builds succeeds.",
+    ])
+    card(d, s, 8.8, 2.1, 3.9, 4.6, "The ask", [
+        "Your firm invests $2.0M in ACSSpartners to fund a first cohort of 10 matched pairs over 18 months.",
+        "In return: equity in the studio and first pick on every matched company's next round.",
+    ], fill=None)
+    d.boxes[-1].line = ACCENT
+    s.shapes[-1].line.color.rgb = ACCENT
+
+
+def s06(d):
+    s = d.new_slide()
+    frame(d, s, "II. Business Opportunity", "The world Maya graduates into", illustrative=True)
+    stats = [("40%", "of new U.S. doctorate holders with a job lined up were headed to academia in 2024, down from 56% in 2004 (NCSES, 2026)."),
+             ("30%", "of new science and engineering doctorates had no job or postdoc commitment when surveyed at graduation in 2024 (NCSES, 2026)."),
+             ("1 in 8", "engineering PhD graduates attains a tenure-track faculty job, on average (Roy et al., 2024).")]
+    for i, (big, cap) in enumerate(stats):
+        x = 0.6 + i * 4.1
+        d.box(s, x, 2.1, 3.9, 2.75, [P(big, 40, bold=True, color=ACCENT, space_after=4), P(cap, 16)], fill=TINT, shape="round")
+    d.box(s, 0.6, 5.05, 12.1, 1.8, [
+        P("Maya's story: her lab has three graduating PhDs and one faculty opening. Her fieldwork showed farmers losing yield "
+          "to soil they don't fully understand. She knows the problem from the inside. What she lacks is a partner who can "
+          "build software, and the money to start.", 17, space_after=0)], line=ACCENT, shape="round")
+
+
+def s07(d):
+    s = d.new_slide()
+    frame(d, s, "II. Business Opportunity", "Why now: AI changed who can build a company", illustrative=True)
+    card(d, s, 0.6, 2.1, 3.9, 3.35, "Two can do the work of many", [
+        "Developers using an AI assistant finished a coding task 55.8% faster than a control group in a controlled experiment (Peng et al., 2023)."])
+    card(d, s, 4.7, 2.1, 3.9, 3.35, "Fewer entry-level seats", [
+        "Employment of 22- to 25-year-olds in AI-exposed jobs is 19% below where it would be had it kept pace with less-exposed peers (Brynjolfsson et al., 2026). More young engineers have reason to build."])
+    card(d, s, 8.8, 2.1, 3.9, 3.35, "Experts need a partner", [
+        "84% of researchers now use AI tools, but 57% cite a lack of guidelines and training as a main barrier to using it more (Research Information, 2025)."])
+    d.box(s, 0.6, 5.65, 12.1, 1.2, [
+        P("Daniel can build fast with AI but has nothing he cares about building. Maya has used AI chat tools but can't turn "
+          "her idea into software. Each has what the other is missing.", 17, space_after=0)], line=ACCENT, shape="round")
+
+
+def persona(d, s, x, y, w, h, name, rows):
+    paras = [P(name, 22, bold=True, color=ACCENT, space_after=8)]
+    for k, v in rows:
+        paras.append(P(k, 15, bold=True, color=GREY, space_after=0))
+        paras.append(P(v, 17, space_after=8))
+    d.box(s, x, y, w, h, paras, fill=TINT, shape="round")
+
+
+def s09(d):
+    s = d.new_slide()
+    frame(d, s, "III. Customer Segments", "Meet Maya: side one of the match, domain experts", illustrative=True)
+    persona(d, s, 0.6, 2.1, 4.6, 4.75, "Dr. Maya Okafor", [
+        ("Who", "New PhD in soil science"),
+        ("Wants", "To build a company instead of taking a postdoc"),
+        ("Has", "A real problem she studied for years: farmers losing yield to their soil"),
+        ("Lacks", "A builder, funding and the AI skills to build software"),
+    ])
+    d.box(s, 5.5, 2.1, 7.2, 4.75, [
+        P("Segment 1: domain experts", 20, bold=True, color=ACCENT),
+        B("Fresh PhD holders and recent graduate-school graduates, in any field."),
+        B("They want to start a company instead of entering academia, but lack the money, the team and the AI know-how."),
+        B("Defined by situation, not field: a soil scientist and a historian can both qualify, as long as the company would be mostly software."),
+        B("We recruit our first cohort's experts through our recruiting pipelines at UC Berkeley, the University of Chicago and MIT."),
+    ])
+
+
+def s10(d):
+    s = d.new_slide()
+    frame(d, s, "III. Customer Segments", "Meet Daniel: side two of the match, AI builders", illustrative=True)
+    persona(d, s, 0.6, 2.1, 4.6, 4.75, "Daniel Reyes", [
+        ("Who", "Recent computer science graduate, UC Berkeley"),
+        ("Wants", "To found a company, not wait for an entry-level job"),
+        ("Has", "Builds fast with AI tools"),
+        ("Lacks", "A problem worth solving and the field knowledge behind it"),
+    ])
+    d.box(s, 5.5, 2.1, 7.2, 4.75, [
+        P("Segment 2: AI builders", 20, bold=True, color=ACCENT),
+        B("Recent computer science graduates from programs like Stanford and Berkeley, plus engineers from AI companies."),
+        B("Skilled and ambitious, but without a problem worth solving."),
+        B("They join as equity co-founders, not hired contractors."),
+        B("Why they need a matchmaker: a screened problem from a real expert, plus funding from day one, is hard to find alone."),
+        B("Recruited through the same pipelines and Advik's network of AI builders."),
+    ])
+
+
+def s13(d):
+    s = d.new_slide()
+    frame(d, s, "V. Solution", "How they meet: a curated match, not a search", illustrative=True)
+    steps = [("1. Apply", "The expert applies with a company idea."),
+             ("2. Screen", "Our team checks, at a high level, that the problem is real and a mostly-software company can solve it."),
+             ("3. Rights check", "We check whether a university may own part of the idea and help clear the rights first."),
+             ("4. Introduce", "We introduce the expert to AI builders from our pool."),
+             ("5. Both say yes", "The pair forms a company. ACSSpartners takes equity.")]
+    w, gap = 2.2, 0.275
+    for i, (t, b) in enumerate(steps):
+        x = 0.6 + i * (w + gap)
+        card(d, s, x, 2.1, w, 2.9, t, [P(b, 15)], title_size=17)
+        if i < 4:
+            arrow(d, s, x + w + 0.01, 3.3, 0.26, 0.4)
+    d.box(s, 0.6, 5.15, 12.1, 0.75, [
+        P("Any field qualifies, as long as the company it becomes is mostly software. Why the rights check matters: at MIT, for "
+          "example, the university owns IP developed using MIT funds (MIT Technology Licensing Office, n.d.).", 15, space_after=0)])
+    d.box(s, 0.6, 5.95, 12.1, 0.9, [
+        P("Maya applies, passes the screen and clears her university's rights to the idea. She meets Daniel, and both say yes. "
+          "Soilgrowth is founded.", 17, space_after=0)], line=ACCENT, shape="round")
+
+
+def s14(d):
+    s = d.new_slide()
+    frame(d, s, "V. Solution", "Falling in love: three stages, funded as milestones are hit", illustrative=True)
+    stages = [("Stage 1: Match & sprint (the first date)", "$50,000", "To unlock Stage 2: a working demo", "Studio equity after Stage 1: 2–6%"),
+              ("Stage 2: Prototype with real users (going steady)", "$75,000", "To unlock Stage 3: real users who keep using it", "Studio equity after Stage 2: 7–9%"),
+              ("Stage 3: First paying customers (moving in)", "$125,000", "Goal: paying customers and a next round", "Studio equity after Stage 3: 12–18%")]
+    for i, (t, amt, test, eq) in enumerate(stages):
+        x = 0.6 + i * 4.15
+        d.box(s, x, 2.1, 3.75, 3.1, [P(t, 17, bold=True, color=ACCENT), P(amt, 30, bold=True, space_after=4),
+                                     P(test, 16), P(eq, 16, bold=True, space_after=0)], fill=TINT, shape="round")
+        if i < 2:
+            arrow(d, s, x + 3.78, 3.4, 0.34, 0.5)
+    d.box(s, 0.6, 5.3, 12.1, 0.7, [P("Money on this slide flows from ACSSpartners to the pair (role 2). A pair that misses a milestone "
+                                     "stops drawing funds. Equity is a running total that depends on the company, its partners and its stage.", 15, space_after=0)])
+    d.box(s, 0.6, 6.05, 11.2, 0.82, [P("Soilgrowth's first demo turns a soil test into yield advice for a field. Next, a group of "
+                                       "farms tries the prototype.", 16, space_after=0)], line=ACCENT, shape="round")
+
+
+def s15(d):
+    s = d.new_slide()
+    frame(d, s, "V. Solution", "The couples therapists: coaching the match through hard moments", illustrative=True)
+    d.box(s, 0.6, 2.0, 12.1, 0.85, [P("Why: Harvard Business School's Noam Wasserman has said research suggests people issues are "
+                                      "behind almost two-thirds of startup failures (CKGSB Knowledge, 2013).", 17, bold=True, space_after=0)])
+    quads = [("Who they are", "Partner VCs and experienced founders."),
+             ("What they do", "Coach matched pairs through co-founder conflict and big early decisions: roles, equity splits, when to pivot."),
+             ("What they get", "Second pick to invest in the pair's next round, after the judge's firm."),
+             ("What they are not", "They are not ACSSpartners' investors, and they are not the judge's firm.")]
+    for i, (t, b) in enumerate(quads):
+        x = 0.6 + i * 3.06
+        card(d, s, x, 2.95, 2.86, 2.75, t, [P(b, 16)], title_size=17)
+    d.box(s, 0.6, 5.85, 11.2, 1.0, [P("Maya and Daniel disagree about launching in one county or three. Their coach, an experienced "
+                                      "agriculture-software founder, helps them decide.", 16, space_after=0)], line=ACCENT, shape="round")
+
+
+def s16(d):
+    s = d.new_slide()
+    frame(d, s, "V. Solution", "Three roles of money, kept separate")
+    roles = [("Role 1: Your firm → ACSSpartners", "A $2.0M seed investment in the studio. Your return: studio equity across every company we match, plus first pick on every company's next round."),
+             ("Role 2: ACSSpartners → matched pairs", "Up to $250,000 per pair in three milestone stages, for a studio stake of 12–18% by Stage 3."),
+             ("Role 3: Partner VCs and angels → next rounds", "Second pick on a pair's next round, with their own money and their own decision. Includes small angel stakes under 1%. Our couples therapists come from this group.")]
+    for i, (t, b) in enumerate(roles):
+        y = 2.05 + i * 1.5
+        card(d, s, 0.6, y, 9.2, 1.35, t, [P(b, 16)], title_size=17)
+    d.box(s, 10.05, 2.05, 2.65, 4.35, [P("ACSSpartners earns its returns when companies exit, mostly through acquisition.", 16, space_after=10),
+                                      P("The seed round proves the model with cohort one. A Series A scales it.", 16, space_after=0)],
+          line=ACCENT, shape="round")
+
+
+def s18(d):
+    s = d.new_slide()
+    frame(d, s, "VI. Conclusion", "The ask: help us make the first ten matches", illustrative=True)
+    d.box(s, 0.6, 2.05, 12.1, 0.9, [P("Maya had the idea. Daniel had the skills. Neither could start alone. Today they sign their "
+                                      "founding documents, and Soilgrowth is official.", 18, space_after=0)])
+    d.box(s, 0.6, 3.05, 7.4, 3.8, [
+        B("Experts are leaving academia with ideas, and AI now lets a pair of founders build fast.", 17),
+        B("ACSSpartners starts with the expert, recruits the AI builder, funds only the pairs that hit milestones, and coaches them through the hard parts.", 17),
+        B("We only win when the match lasts.", 17),
+    ])
+    d.box(s, 8.2, 3.05, 4.5, 3.8, [
+        P("Our ask", 20, bold=True, color=WHITE),
+        P("Your firm invests $2.0M in ACSSpartners: a first cohort of 10 matched pairs over 18 months, with first pick on every company's next round.", 18, color=WHITE, space_after=0)],
+          fill=ACCENT, shape="round")
+
+
+def s20(d):
+    s = d.new_slide()
+    frame(d, s, "VIII. Appendix", "How we got to $2.0M")
+    rows = [("Role 1: Your firm → ACSSpartners", "", "$2,000,000"),
+            ("Role 2: Stage 1, Match & sprint", "10 pairs × $50,000", "$500,000"),
+            ("Role 2: Stage 2, Prototype with real users", "6 of 10 pass × $75,000", "$450,000"),
+            ("Role 2: Stage 3, First paying customers", "4 of 6 pass × $125,000", "$500,000"),
+            ("Studio operations, 18 months", "Recruiting, matching, coaches, IP legal review", "$350,000"),
+            ("Reserve", "About 10%, follow-on support for strongest pairs", "$200,000"),
+            ("Total uses of the $2.0M", "", "$2,000,000")]
+    y = 2.05
+    for i, (a, b, c) in enumerate(rows):
+        bold = i in (0, 6)
+        fill = TINT if bold else None
+        h = 0.58
+        d.box(s, 0.6, y, 4.6, h, [P(a, 15, bold=bold, space_after=0)], fill=fill, anchor="middle")
+        d.box(s, 5.2, y, 5.6, h, [P(b, 15, space_after=0)], fill=fill, anchor="middle")
+        d.box(s, 10.8, y, 1.9, h, [P(c, 15, bold=bold, align="right", space_after=0)], fill=fill, anchor="middle")
+        y += h + 0.03
+    d.box(s, 0.6, y + 0.05, 11.2, 1.0, [
+        P("These are planning assumptions for a first cohort, not results; the cohort exists to test them. If every pair passed "
+          "every stage, team funding would reach 10 × $250,000 = $2.5M. Role 3 money (partner VC and angel follow-on investment) "
+          "is not part of the $2.0M.", 15, space_after=0)])
+
+
+
+def s08(d):
+    s = d.new_slide()
+    frame(d, s, "II. Business Opportunity", "The gap: nobody matchmakes around the expert's idea")
+    rows = [("Self-serve matching", "Y Combinator's Co-Founder Matching is free and open to anyone looking for a co-founder: you create a profile, and a matching engine shows you profiles that fit your preferences (Y Combinator, n.d.)."),
+            ("Cohort programs", "Entrepreneur First backs individuals who don't need a team in place and helps them find a co-founder through its matching process during a three-month residency (Entrepreneur First, n.d.)."),
+            ("Venture studios", "At Pioneer Square Labs, half of studio ideas come from founders and half come from an internal ideation engine (Pioneer Square Labs, n.d.).")]
+    for i, (t, b) in enumerate(rows):
+        y = 2.05 + i * 1.22
+        d.box(s, 0.6, y, 2.7, 1.1, [P(t, 18, bold=True, color=ACCENT, space_after=0)], fill=TINT, shape="round", anchor="middle")
+        d.box(s, 3.45, y, 9.25, 1.1, [P(b, 16, space_after=0)], anchor="middle")
+    d.box(s, 0.6, 5.8, 12.1, 1.05, [P("The gap: none of these is built to start from a domain expert's idea, recruit the AI builder "
+                                      "that idea needs, and then fund and coach the pair. That is what ACSSpartners does.", 18, bold=True,
+                                      color=WHITE, space_after=0)], fill=ACCENT, shape="round", anchor="middle")
+
+
+def s11(d):
+    s = d.new_slide()
+    frame(d, s, "IV. Unique Value Proposition", "Not an open relationship, not an arranged marriage, not speed dating")
+    nots = [("Not an open relationship", "Self-serve matching platforms, such as Y Combinator's free Co-Founder Matching: you build your own profile and choose who to connect with (Y Combinator, n.d.)."),
+            ("Not an arranged marriage", "Studios that generate many ideas in-house and recruit founders to run them. At Pioneer Square Labs, half of studio ideas come from an internal ideation engine (Pioneer Square Labs, n.d.)."),
+            ("Not speed dating", "Cohort programs that bring individuals together to find co-founders over a few months, such as Entrepreneur First's three-month residency (Entrepreneur First, n.d.).")]
+    for i, (t, b) in enumerate(nots):
+        card(d, s, 0.6 + i * 4.1, 2.05, 3.9, 2.55, t, [P(b, 15)], fill=None, title_size=17)
+        d.boxes[-1].line = GREY
+        s.shapes[-1].line.color.rgb = GREY
+    d.box(s, 0.6, 4.72, 12.1, 0.5, [P("We matchmake. A healthy relationship needs three things:", 18, bold=True, color=ACCENT, space_after=0)])
+    yes = [("The right partner", "We curate the match around the expert's idea."),
+           ("The long haul", "Both are equity co-founders, and we only earn when the company lasts."),
+           ("Respectful accountability", "Milestone funding plus coaching.")]
+    for i, (t, b) in enumerate(yes):
+        card(d, s, 0.6 + i * 4.1, 5.25, 3.9, 1.6, t, [P(b, 15)], title_size=17)
+
+
+def s12(d):
+    s = d.new_slide()
+    frame(d, s, "IV. Unique Value Proposition", "What if Maya and Daniel had met somewhere else?", illustrative=True)
+    cols = [(0.6, 2.4, "Where they meet"), (3.05, 3.2, "Whose idea"), (6.3, 3.2, "Finding the co-founder"), (9.55, 3.15, "Money and terms")]
+    for x, w, t in cols:
+        d.box(s, x, 2.0, w, 0.5, [P(t, 15, bold=True, color=WHITE, space_after=0)], fill=ACCENT, anchor="middle")
+    rows = [("Self-serve platform (Y Combinator Co-Founder Matching)", "Either could join; anyone looking for a co-founder can.",
+             "Each builds a profile; a matching engine shows profiles that fit.", "Free. No commitment, no equity."),
+            ("Cohort program (Entrepreneur First)", "Individuals join; no team or idea needs to be in place.",
+             "Found through EF's matching process during a three-month residency.", "$125K for 8%, plus an optional $125K."),
+            ("Venture studio (Pioneer Square Labs)", "Half of studio ideas come from founders, half from an internal engine.",
+             "Not described on the pages we checked.", "Not described on the pages we checked."),
+            ("ACSSpartners", "Always the expert's: Maya brings the idea.",
+             "We recruit Daniel for her idea; both must say yes.", "Up to $250K in stages, for 12–18%, plus coaching.")]
+    y = 2.55
+    for i, r in enumerate(rows):
+        h = 0.98
+        fill = TINT if i == 3 else None
+        for (x, w, _), txt in zip(cols, r):
+            d.box(s, x, y, w, h, [P(txt, 14, bold=(i == 3 or x == 0.6), space_after=0)], fill=fill, anchor="middle")
+        y += h + 0.04
+    d.box(s, 0.6, 6.66, 10.9, 0.4, [P("Sources: Y Combinator (n.d.); Entrepreneur First (n.d.); Pioneer Square Labs (n.d.).", 14, color=GREY, space_after=0)])
+
+
+def s17(d):
+    s = d.new_slide()
+    frame(d, s, "VI. Conclusion", "The impact of their marriage: what one match puts at stake", illustrative=True)
+    chain = [("Healthy soil", "Soils produce more than 95% of the food we eat (FAO, 2026a)."),
+             ("Higher yields", "Maize and wheat yields are higher, on average, where soil organic carbon is higher, leveling off near 2%; about two-thirds of that cropland is below 2% (Oldfield et al., 2019)."),
+             ("More food", "About 645 million people faced hunger in 2025, and about 2.1 billion were moderately or severely food insecure (FAO, 2026b).")]
+    for i, (t, b) in enumerate(chain):
+        x = 0.6 + i * 2.75
+        card(d, s, x, 2.05, 2.4, 3.6, t, [P(b, 14)], title_size=17)
+        if i < 2:
+            arrow(d, s, x + 2.42, 3.6, 0.3, 0.45)
+    d.box(s, 0.6, 5.75, 7.9, 1.1, [P("Soilgrowth is one small, illustrative startup. This is what's at stake, not what it will achieve.", 15, color=GREY, space_after=0)])
+    d.box(s, 8.95, 2.05, 3.75, 3.6, [
+        P("The profit side", 17, bold=True, color=ACCENT),
+        P("An illustration, not a forecast: if one Stage 3 company is acquired for $50M and ACSSpartners holds 15%, that stake is worth $7.5M before dilution, against $2.0M invested in the whole studio.", 15, space_after=0)],
+          line=ACCENT, shape="round")
+    d.box(s, 8.95, 5.75, 3.75, 1.1, [P("That's one match. A cohort is ten.", 20, bold=True, color=ACCENT, space_after=0)], anchor="middle")
+
+
+BIB = [
+    "Brynjolfsson, E., Chandar, B., & Chen, R. (2026, August 12). Canaries in the coal mine? Six facts about the recent employment effects of artificial intelligence [Working paper]. Stanford Digital Economy Lab. https://digitaleconomy.stanford.edu/publication/canaries-in-the-coal-mine/",
+    "CKGSB Knowledge. (2013, January 31). The hypergrowth conundrum: Q&A with Noam Wasserman, start-up statistician. https://english.ckgsb.edu.cn/knowledge/article/the-hypergrowth-conundrum-qa-with-noam-wasserman-start-up-statistician/",
+    "Entrepreneur First. (n.d.). FAQs: United States. Retrieved December 5, 2026, from https://www.joinef.com/faqs/us/",
+    "Food and Agriculture Organization of the United Nations. (2026a, August 27). FAO at COP17: New report warns soil degradation worsening as adoption of proven solutions lags. https://www.fao.org/global-soil-partnership/resources/news/details/fao-at-cop17--new-report-warns-soil-degradation-worsening-as-adoption-of-proven-solutions-lags/en",
+    "Food and Agriculture Organization of the United Nations. (2026b, July 21). UN report: Global hunger levels ease for third consecutive year as regional disparities persist. https://www.fao.org/newsroom/detail/un-report--global-hunger-levels-ease-for-third-consecutive-year-as-regional-disparities-persist/en",
+    "MIT Technology Licensing Office. (n.d.). Ownership. Retrieved December 5, 2026, from https://tlo.mit.edu/learn-about-intellectual-property/ownership",
+    "National Center for Science and Engineering Statistics. (2026). Doctorate recipients from U.S. universities: 2024 (NSF 26-315). National Science Foundation. https://ncses.nsf.gov/pubs/nsf26315/report/postgraduation-trends",
+    "Oldfield, E. E., Bradford, M. A., & Wood, S. A. (2019). Global meta-analysis of the relationship between soil organic matter and crop yields. SOIL, 5(1), 15–32. https://doi.org/10.5194/soil-5-15-2019",
+    "Peng, S., Kalliamvakou, E., Cihon, P., & Demirer, M. (2023). The impact of AI on developer productivity: Evidence from GitHub Copilot (arXiv:2302.06590). https://arxiv.org/abs/2302.06590",
+    "Pioneer Square Labs. (n.d.). Studio: For founders. Retrieved December 5, 2026, from https://www.psl.com/studio/founders",
+    "Research Information. (2025, October 7). Researchers' AI expectations undergo “significant reality check.” https://www.researchinformation.info/news/researchers-ai-expectations-undergo-significant-reality-check/",
+    "Roy, S., et al. (2024). Competition for engineering tenure-track faculty positions in the United States. PNAS Nexus. https://doi.org/10.1093/pnasnexus/pgae169",
+    "Y Combinator. (n.d.). Co-founder matching. Retrieved December 5, 2026, from https://www.ycombinator.com/cofounder-matching",
+]
+
+
+def s19(d):
+    s = d.new_slide()
+    d.box(s, 0.6, 0.3, 8.5, 0.45, [P("VII. Bibliography", 15, bold=True, color=ACCENT)])
+    d.box(s, 0.6, 0.7, 8.0, 0.65, [P("Bibliography", 26, bold=True, space_after=0)])
+    number(d, s)
+    assert BIB == sorted(BIB, key=str.lower), "bibliography must be alphabetical"
+    half = 5
+    for col, items in enumerate((BIB[:half], BIB[half:])):
+        d.box(s, 0.45 + col * 6.25, 1.35, 6.15, 5.6, [P(t, 14, space_after=4, line=1.05) for t in items])
+
+
+SLIDES = [s04, s05, s06, s07, s08, s09, s10, s11, s12, s13, s14, s15, s16, s17, s18, s19, s20]
+
+if __name__ == "__main__":
+    deck = build()
+    deck.save(OUT)
+    print(f"Wrote {OUT} with {deck.n} slides")

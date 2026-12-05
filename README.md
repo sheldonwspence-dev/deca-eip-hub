@@ -10,7 +10,8 @@ Sheldon and Advik's shared hub for the DECA 2026-27 Innovation Plan (EIP). Our c
 - [STATUS.md](STATUS.md) — deadlines, current phase, done, in progress, next up, open decisions, proposed north-star changes.
 - [LOG.md](LOG.md) — append-only record of every AI session.
 - [CLAUDE.md](CLAUDE.md) — rules for AI agents. [AGENTS.md](AGENTS.md) points to it.
-- [ADVIK_START.md](ADVIK_START.md) — paste-ready starter block for Advik's ChatGPT.
+- [ADVIK_NOW.md](ADVIK_NOW.md) — Advik's current tasks (the one file his ChatGPT reads).
+- [ADVIK_START.md](ADVIK_START.md) — original starter block for Advik's ChatGPT.
 - [prompts/](prompts/)
   - [01-plan-of-action.md](prompts/01-plan-of-action.md) — run
   - [02-outline.md](prompts/02-outline.md) — run
@@ -18,4 +19,4 @@ Sheldon and Advik's shared hub for the DECA 2026-27 Innovation Plan (EIP). Our c
 - [outputs/sheldon/](outputs/sheldon/) — Sheldon's drafts.
 - [outputs/advik/](outputs/advik/) — Advik's HUB UPDATEs and drafts.
 - [research/sources.md](research/sources.md) — every claim, source, URL, and whether it's verified.
-- [deck/](deck/) — deck files and exports.
+- [deck/](deck/) — [the district deck (.pptx)](deck/ACSSpartners-district-deck.pptx), [outline](deck/outline.md), [video beats](deck/video-beats.md), [checklist](deck/checklist.md), [after districts](deck/after-districts.md), and the generator `build_deck.py`.

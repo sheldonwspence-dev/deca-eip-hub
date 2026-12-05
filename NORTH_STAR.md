@@ -35,7 +35,7 @@ An expert-first venture studio. A domain expert brings the idea. We match them w
 - Any field, on purpose. Venture returns follow a power law, where a few big winners return the whole fund, so we want many good shots.
 - Why now: (1) AI lets two people build what used to take a large team. (2) AI is automating entry-level software work, pushing builders toward starting companies. (3) Domain experts often don't know how to use AI to build their ideas, and the builder closes that gap.
 - The studio provides milestone-based funding (money released as teams hit milestones), mentorship and network access.
-- Our team mirrors the model: one of us connects to industry, the other to the AI world.
+- Our team mirrors the model: one of us connects to the venture capital world, the other to the AI world (updated 2026-12-05; see Team below).
 - Idea feasibility is assessed by our team. Keep it high-level.
 - Studio funding: a seed round funds a first cohort to prove the model, and a Series A scales it. The studio earns returns when its companies exit, mostly through acquisition.
 - Target: brand-new founders only, not established businesses.
@@ -45,6 +45,28 @@ An expert-first venture studio. A domain expert brings the idea. We match them w
 - Hardware rule: any field, as long as the company it becomes is mostly software. Locked 2026-12-05.
 - Title slide: Carmel High School, 520 E Main St, Carmel, IN 46032. Participants: Sheldon Spence and Advik Chaudhary. Locked 2026-12-05.
 
+## Locked decisions added 2026-12-05 (second update, agreed by Sheldon and Advik)
+
+1. Investor order: the judge's firm, as the investor in ACSSpartners, gets first pick to invest in the next round of every company we match. Partner VCs and angel investors (including small stakes under 1%) get second pick. The couples therapists come from that second group, so their reward is second pick.
+2. Equity: the studio's stake rises with the funding it gives. Running totals: 2-6% after stage 1, 7-9% after stage 2, 12-18% after stage 3, depending on the company, its partners and its stage. These are our terms, not sourced figures.
+3. Stage names in slide text: "Stage 1: Match & sprint (the first date)", "Stage 2: Prototype with real users (going steady)", "Stage 3: First paying customers (moving in)". (Replaces the earlier visuals-only rule for relationship labels.)
+4. Competitive position: we are not an open relationship (self-serve matching platforms), not an arranged marriage (studios that invent the idea and assign the founders), and not speed dating (cohort programs that put strangers together for a short time). We matchmake. A healthy relationship needs the right partner (we curate around the expert's idea), the long haul (both are equity co-founders, and we only earn when the company lasts), and respectful accountability (milestone funding plus coaching). Assign a real program to a category only where verified sources support it.
+5. Role-play claims vs. evidence: DECA has us play entrepreneurs, so our team credentials and recruiting pipelines are part of the role-play and are stated as fact on the slides. Market facts are never invented: every statistic and every bibliography entry must be real and verified. Never cite a source for a role-play claim, never name a real person as a contact, and never claim a tie to a named real company or VC firm.
+6. Team (role-play): Sheldon is the founder connected in the venture capital space and brings the investors and partner VCs. Advik is the founder connected in the AI industry and brings the AI builders. Our team is itself a match.
+7. Recruiting (role-play): we have recruiting pipelines at UC Berkeley, the University of Chicago and MIT for the first cohort. Say "recruiting pipelines," not "partnerships."
+8. Customer segments are the two sides of the match (experts and builders). VCs are investors and partners and appear only in Solution.
+
+## Slide structure (locked 2026-12-05; replaces the old slide plan)
+
+1 Cover. 2 Title. 3 Table of contents.
+I. Overview: 4 Who we are: a match ourselves. 5 ACSSpartners in one slide.
+II. Business Opportunity: 6 The world Maya graduates into. 7 Why now. 8 The gap: nobody matchmakes around the expert's idea.
+III. Customer Segments: 9 Meet Maya (domain experts; recruiting pipelines). 10 Meet Daniel (AI builders).
+IV. Unique Value Proposition: 11 Not an open relationship, not an arranged marriage, not speed dating. 12 What if they'd met somewhere else?
+V. Solution: 13 How they meet. 14 Falling in love: the three stages with funding and running equity. 15 The couples therapists. 16 Three roles of money.
+VI. Conclusion: 17 The impact of their marriage (humanitarian and an illustrative return). 18 Close and the ask.
+VII. Bibliography: 19. VIII. Appendix: 20 How we got to $2.0M.
+
 ## Story
 
 Follow one illustrative pair, clearly labeled as illustrative, from separate ambitions to a working founding team. Every section is a chapter of their story and ties back to the studio, so the reader never mistakes the pair's startup for our business. Milestone logic lives inside Solution.
@@ -53,9 +75,9 @@ Matchmaker framing (locked 2026-12-05 by Sheldon and Advik):
 - We are the matchmaker. The domain expert and the AI builder are matched like a couple. The deck uses this matchmaking metaphor in headlines, story beats and visuals.
 - This is framing, not a new business model. We still fund matched pairs in milestone stages and take equity in every company. We are a curated matchmaker, not a self-serve swipe app.
 - Never write "Tinder for co-founders" on a slide. Say matchmaker. The core contrast: a dating app makes money while people keep swiping; we only make money when the match lasts, because our return is equity in the company the pair builds.
-- Couples therapists: partner VCs and experienced founders who coach matched pairs through co-founder conflict and big early decisions. In exchange, they get the first look at investing in the pair's next round. They are not our studio's investors, and they are not the judge.
+- Couples therapists: partner VCs and experienced founders who coach matched pairs through co-founder conflict and big early decisions. In exchange, they get second pick on investing in the pair's next round (updated 2026-12-05: the judge's firm gets first pick). They are not our studio's investors, and they are not the judge.
 - Three roles of money, kept visibly separate on every slide that mentions money: (1) the judge's firm invests in our studio, (2) our studio funds matched pairs in stages, (3) partner VCs coach pairs and may invest in their next round.
-- Milestone stages keep plain names in slide text. Relationship-stage labels (first date, going steady, moving in) may appear in visuals only.
+- Milestone stage names: see locked decision 3 above (relationship labels now appear in slide text, in parentheses).
 - Every slide still states the business plainly. The metaphor never replaces the explanation.
 
 ## Risks every draft must handle

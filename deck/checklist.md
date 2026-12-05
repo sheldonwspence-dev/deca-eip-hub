@@ -33,7 +33,23 @@ Run this before submission. Every rule comes from the Deck rules in [NORTH_STAR.
 - [ ] Slides use full sentences, so they read without a presenter
 
 ## Our rules
+- [ ] Body slides show their section title (e.g., "II. Business Opportunity")
+- [ ] Minimum 14-point font, nothing running off a slide
+- [ ] Bibliography is APA, alphabetical, and lists only sources cited on slides
+- [ ] No slide contains "TBD", "PROVISIONAL" or "waiting on Advik"
 - [ ] No unverified numbers: every number appears in research/sources.md with verified = yes
 - [ ] The pair is labeled "Illustrative example" on every slide where they appear
 - [ ] Table of contents page numbers match the final slides
 - [ ] Every source used appears on the Bibliography slide
+
+## Run on 2026-12-05 against deck/ACSSpartners-district-deck.pptx (Claude Code)
+
+Everything passes except two partial items. Checked by script (text scan, slide count, numbers, fonts) plus a PNG preview of every slide from deck/render_check.py.
+
+- PASS: 20 slides; cover; title slide with INNOVATION PLAN, school, address, city/state/ZIP, both names and the date; one-slide TOC; body starts on slide 4; sections I–VIII in order and titled; appendix last; every slide after the cover numbered; TOC page numbers match.
+- PASS: no placeholders, brackets, "TBD", "PROVISIONAL", "waiting on Advik" or "Tinder"; full sentences throughout.
+- PASS: pair tagged "Illustrative example" on all 10 slides that show Maya, Daniel or Soilgrowth (6, 7, 9, 10, 12–15, 17, 18).
+- PASS: every number on a slide is a verified source row or our own stated terms; 13 bibliography entries, alphabetical, exactly the 13 sources cited in-text.
+- PASS: Arial only; smallest font 14 pt; no overflow or off-slide boxes in the preview check.
+- PARTIAL: APA formatting. Titles aren't italicized (the generator uses one plain style). Italicize report and journal titles when the deck moves to Google Slides.
+- PARTIAL: the overflow check is an Arial-metrics approximation, not PowerPoint itself. Open the file once in PowerPoint or Google Slides and look at slide 19 (the tightest slide).
