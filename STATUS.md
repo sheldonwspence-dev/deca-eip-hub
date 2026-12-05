@@ -1,6 +1,6 @@
 # Status
 
-Last updated: 2026-12-05, 6pm, by Sheldon (Claude chat): added Advik's task list and saved his first HUB UPDATE
+Last updated: 2026-12-05, evening, by Claude Code: red-and-cream restyle, founder-role swap, Advik's first update folded in (FreeFlow and MIT verified)
 
 ## Deadlines
 
@@ -13,7 +13,7 @@ Last updated: 2026-12-05, 6pm, by Sheldon (Claude chat): added Advik's task list
 
 ## Current phase
 
-The website is the deck: [web/](web/), exported to [deck/ACSSpartners-district-deck.pdf](deck/ACSSpartners-district-deck.pdf) (20 pages, checklist all pass). The fallback is [deck/ACSSpartners-district-deck.pptx](deck/ACSSpartners-district-deck.pptx). Live site (once it redeploys): https://deca-eip-hub.vercel.app. Next: the red-and-cream restyle and the founder-role swap, then design notes, video and submission. Sunday plan below.
+The website is the deck: [web/](web/), exported to [deck/ACSSpartners-district-deck.pdf](deck/ACSSpartners-district-deck.pdf) (20 pages, checklist all pass). The fallback is [deck/ACSSpartners-district-deck.pptx](deck/ACSSpartners-district-deck.pptx). **Live site: https://deca-eip-hub.vercel.app** (redeploys on each push). The red-and-cream restyle and the founder-role swap are done. Next: Advik's design notes and cold read, the video, and submission. Sunday plan below.
 
 ## Sunday, Dec 6
 
@@ -29,21 +29,14 @@ The website is the deck: [web/](web/), exported to [deck/ACSSpartners-district-d
 Advik: this is your list. Do them in order and end each session with a HUB UPDATE for Sheldon.
 
 **Tonight**
-1. **Check the submission form.** Open it and report three things: does it take a file upload, a link, or either? Does it ask for the signed Statement of Assurances? What does it say about using AI?
-2. **Approve your new slide 4 lines.** Roles are now: Sheldon brings the AI builders, you bring the PhD experts, both of you bring investors. Your draft lines (edit freely; no real company, firm or person named):
-   - Advik Chaudhary, Co-founder: Research & Experts
-   - Spent three years at a university innovation office, helping doctoral researchers turn their findings into ventures.
-   - Built a network of PhD candidates and recent doctoral graduates across fields.
-   - Leads expert recruiting and research opportunity assessment.
-3. **Plan the video.** Have ChatGPT turn [deck/video-beats.md](deck/video-beats.md) into a 4-minute run-of-show: each beat, who says it, and how many seconds. Pick a quiet, well-lit place to record at 1pm Sunday, and confirm professional dress.
-
-**Once the red-and-cream version is live** (Sheldon will text you)
-
-4. **Send design notes.** Open https://deca-eip-hub.vercel.app, compare it with the red-and-cream template we picked, and send up to 10 notes by slide number. Design only: colors, fonts, spacing, visuals. Wording changes go to Sheldon.
+1. **Check the submission form:** file, link or both; whether it wants the Statement of Assurances; what it says about AI use.
+2. **Approve your slide 4 lines** (now live on slide 4; see ADVIK_NOW.md).
+3. **Video run-of-show:** turn [deck/video-beats.md](deck/video-beats.md) into a 4-minute run-of-show with times, and pick the recording spot for 1pm Sunday.
+4. **Design notes:** open https://deca-eip-hub.vercel.app, compare it with the look we picked, and send up to 10 notes by slide number.
 
 **Sunday morning**
 
-5. **Cold read.** Read [deck/ACSSpartners-district-deck.pdf](deck/ACSSpartners-district-deck.pdf) as if you were a judge who has never heard of us. List every typo, confusing line and anything that looks unfinished, by slide number.
+5. **Cold read.** Read [deck/ACSSpartners-district-deck.pdf](deck/ACSSpartners-district-deck.pdf) cold and list typos and confusing lines by slide number.
 
 **After districts (state prep, not now)**
 - Quotes for S56 (Carta) and S57 (WilmerHale), which couldn't be opened, or we drop them.
@@ -63,7 +56,10 @@ Advik: this is your list. Do them in order and end each session with a HUB UPDAT
 - Website deck built in web/ (content.js for words, theme.css for design), PDF export script in tools/, text fixes applied ("your firm", slide 8 headline, slide 12 cells, slide 13 consent, slides 14/16/20 wording, slide 18 story). Fallback .pptx rebuilt with the same text.
 - Slide additions (in web/content.js; not yet rebuilt or exported, per Sheldon): S51 on slide 8, S54 on slide 15, both with bibliography entries. S53 tried and dropped because slide 19 overflowed. S48 skipped.
 - Advik's research HUB UPDATE saved to outputs/advik/ (S46–S58); priorities re-checked.
-- Advik's first HUB UPDATE (slide audit, FreeFlow S15, MIT S16–S17, slide 10 motivation, video lines) and his role-correction update saved to [outputs/advik/2026-12-05-slide-audit-and-roles.md](outputs/advik/2026-12-05-slide-audit-and-roles.md). Not yet applied to the deck.
+- Advik's first HUB UPDATE (slide audit, FreeFlow S15, MIT S16–S17, slide 10 motivation, video lines) and his role-correction update saved to [outputs/advik/2026-12-05-slide-audit-and-roles.md](outputs/advik/2026-12-05-slide-audit-and-roles.md).
+- Advik's first update folded in (Dec 5, evening): FreeFlow (S15) verified and replaces Pioneer Square Labs on slides 8, 11, 12 and in the bibliography; MIT S16 and S17 verified, S16 replaces S39 on slide 13; Daniel's new motivation on slide 10; his video lines in deck/video-beats.md; the three state questions filled in deck/after-districts.md. Not taken: role-play labels on the slide, his old-role slide 4 lines.
+- Founder roles swapped (Dec 5): Sheldon, Co-founder: AI Builders; Advik, Co-founder: Research & Experts; both bring investors. Slides 4, 9, 10, the video beats, the fallback .pptx and NORTH_STAR.md updated.
+- Red-and-cream restyle (Dec 5): Playfair Display italic headlines (OFL, bundled), original SVG art (hearts, stamps, heart loop, oval, Maya and Daniel figures) in web/art/ from tools/make_art.py. Self-check now also fails on art behind text, red body text and small cream text. PDF exported: 20 pages, 0.6 MB, all checks pass. Fallback .pptx rebuilt with the new text (no overflow).
 - Vercel connected, root directory `web`. The first deployments ran before that setting, so they show a 404 until the next deploy.
 - Wasserman research: S13 verified (hedged "almost two-thirds" quote); the 65% figure (S14) is unverified and stays off slides.
 
@@ -71,14 +67,12 @@ Advik: this is your list. Do them in order and end each session with a HUB UPDAT
 
 | Task | Owner | Notes |
 |---|---|---|
-| Restyle the site red-and-cream, swap founder roles, fold in Advik's first update (verify FreeFlow and MIT) | Sheldon (Claude Code) | One prompt; its push redeploys Vercel. |
-| Advik's tasks 1–3 (form, slide 4 lines, video plan) | Advik | See "Advik's tasks" above. |
+| Advik's tasks 1–5 (form, slide 4 lines, run-of-show, design notes, cold read) | Advik | See "Advik's tasks" above and ADVIK_NOW.md. |
 | Record video | Both | 1pm Sunday. |
 
 ## Next up
 
 **Sheldon (Claude Code)**
-- Restyle and role swap
 - Apply Advik's design notes and cold-read fixes
 - Final checklist on the PDF
 - Submit by 8pm Sunday

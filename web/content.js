@@ -40,16 +40,16 @@ window.DECK = {
       type: "team", section: "I. Overview",
       headline: "Who we are: our founding team is a match, too",
       founders: [
-        { name: "Sheldon Spence", role: "Co-founder: Investors & Partners", lines: [
-          "Spent three years on the investment team of a seed-stage venture fund, screening early-stage startups.",
-          "Built a network of partner VCs and angel investors who back and coach first-time founders.",
-          "At ACSSpartners, leads investor relations and our network of founder coaches."] },
-        { name: "Advik Chaudhary", role: "Co-founder: AI Builders", lines: [
-          "Spent three years as a machine-learning engineer at an AI startup, shipping products with a five-person team.",
-          "Connected to a community of recent computer science graduates and AI engineers who want to found companies.",
-          "At ACSSpartners, leads builder recruiting, vetting and matching."] }
+        { name: "Sheldon Spence", role: "Co-founder: AI Builders", lines: [
+          "Former machine-learning engineer at an early-stage AI company, taking products from prototype to production.",
+          "Built a network of software engineers, AI researchers and aspiring technical founders.",
+          "Leads builder recruiting, vetting and technical feasibility."] },
+        { name: "Advik Chaudhary", role: "Co-founder: Research & Experts", lines: [
+          "Spent three years at a university innovation office, helping doctoral researchers turn their findings into ventures.",
+          "Built a network of PhD candidates and recent doctoral graduates across fields.",
+          "Leads expert recruiting and research opportunity assessment."] }
       ],
-      footer: "One of us brings the investors and partners; the other brings the AI builders. We are the kind of match we make."
+      footer: "One of us brings the builders, the other brings the experts, and both of us bring the investors. We are the kind of match we make."
     },
     /* 5 */ {
       type: "summary", section: "I. Overview",
@@ -87,7 +87,7 @@ window.DECK = {
       rows: [
         ["Self-serve matching", "Y Combinator's Co-Founder Matching is free and open to anyone looking for a co-founder: you create a profile, and a matching engine shows you profiles that fit your preferences (Y Combinator, n.d.)."],
         ["Cohort programs", "Entrepreneur First backs individuals who don't need a team in place and helps them find a co-founder through its matching process during a three-month residency (Entrepreneur First, n.d.)."],
-        ["Venture studios", "At Pioneer Square Labs, half of studio ideas come from founders and half come from an internal ideation engine (Pioneer Square Labs, n.d.)."]
+        ["Venture studios", "FreeFlow's Venture Studio owns the initial IP: it mines ideas, runs a validation sprint, then recruits an entrepreneur-in-residence or co-founding team to take the helm (FreeFlow Ventures, n.d.)."]
       ],
       evidence: "Why a matchmaker: teams combining similar talent with diverse specializations create larger, more productive and longer-lived firms, yet founders with dissimilar skills are less likely to start firms together (Acabbi et al., 2026).",
       banner: "Each model solves part of the problem. ACSSpartners is built around the expert's idea: we recruit the AI builder that idea needs, then fund and coach the pair."
@@ -105,7 +105,7 @@ window.DECK = {
         "Fresh PhD holders and recent graduate-school graduates, in any field.",
         "They want to start a company instead of entering academia, but lack the money, the team and the AI know-how.",
         "Defined by situation, not field: a soil scientist and a historian can both qualify, as long as the company would be mostly software.",
-        "We recruit our first cohort's experts through our recruiting pipelines at UC Berkeley, the University of Chicago and MIT."
+        "We recruit experts through Advik's research network and our recruiting pipelines at UC Berkeley, the University of Chicago and MIT."
       ]
     },
     /* 10 */ {
@@ -113,7 +113,7 @@ window.DECK = {
       headline: "Meet Daniel: side two of the match, AI builders",
       person: { name: "Daniel Reyes", rows: [
         ["Who", "Recent computer science graduate, UC Berkeley"],
-        ["Wants", "To found a company, not wait for an entry-level job"],
+        ["Wants", "To build and own a company that solves a meaningful problem, rather than spending his career executing someone else's ideas"],
         ["Has", "Builds fast with AI tools"],
         ["Lacks", "A problem worth solving and the field knowledge behind it"]] },
       segment: "Segment 2: AI builders",
@@ -121,7 +121,8 @@ window.DECK = {
         "Recent computer science graduates from programs like Stanford and Berkeley, plus engineers from AI companies.",
         "Skilled and ambitious, but without a problem worth solving.",
         "They apply to join our builder pool and join matches as equity co-founders, not hired contractors.",
-        "Why they need a matchmaker: a screened problem from a real expert, plus funding from day one, is hard to find alone."
+        "Why they need a matchmaker: a screened problem from a real expert, plus funding from day one, is hard to find alone.",
+        "We recruit builders through Sheldon's network of software engineers, AI researchers and aspiring technical founders."
       ]
     },
     /* 11 */ {
@@ -129,7 +130,7 @@ window.DECK = {
       headline: "Not an open relationship, not an arranged marriage, not speed dating",
       nots: [
         ["Not an open relationship", "Self-serve matching platforms, such as Y Combinator's free Co-Founder Matching: you build your own profile and choose who to connect with (Y Combinator, n.d.)."],
-        ["Not an arranged marriage", "Studios that generate many ideas in-house and recruit founders to run them. At Pioneer Square Labs, half of studio ideas come from an internal ideation engine (Pioneer Square Labs, n.d.)."],
+        ["Not an arranged marriage", "Studios that develop the idea in-house, then recruit founders. FreeFlow's Venture Studio owns the initial IP, validates it, then recruits an entrepreneur-in-residence or co-founding team (FreeFlow Ventures, n.d.)."],
         ["Not speed dating", "Cohort programs that bring individuals together to find co-founders over a few months, such as Entrepreneur First's three-month residency (Entrepreneur First, n.d.)."]
       ],
       lead: "We matchmake. A healthy relationship needs three things:",
@@ -146,11 +147,11 @@ window.DECK = {
       rows: [
         ["Self-serve platform: Y Combinator Co-Founder Matching", "Anyone looking for a co-founder can join.", "Each builds a profile; a matching engine shows profiles that fit.", "Free. No commitment, no equity."],
         ["Cohort program: Entrepreneur First", "Individuals join; no team needs to be in place.", "Through EF's matching process, during a three-month San Francisco residency.", "$125K for 8% via a post-money SAFE, plus an optional $125K uncapped MFN SAFE (U.S.)."],
-        ["Venture studio: Pioneer Square Labs", { span: 3, text: "Half of studio ideas come from founders; the other half come from the studio's internal ideation engine." }],
+        ["Venture studio: FreeFlow Venture Studio", "The studio's own or co-created IP.", "Recruits an entrepreneur-in-residence or co-founding team after a validation sprint.", "High-equity co-founding: the studio invests and builds."],
         ["ACSSpartners", "Always the expert's: Maya brings the idea.", "Daniel applies to our builder pool; we introduce him for her idea, and both must say yes.", "Up to $250K in milestone stages; cumulative Stage 3 range of 12–18%, plus coaching."]
       ],
       highlightLast: true,
-      note: "Sources: Y Combinator (n.d.); Entrepreneur First (n.d.); Pioneer Square Labs (n.d.)."
+      note: "Sources: Y Combinator (n.d.); Entrepreneur First (n.d.); FreeFlow Ventures (n.d.)."
     },
     /* 13 */ {
       type: "path", section: "V. Solution", illustrative: true,
@@ -162,7 +163,7 @@ window.DECK = {
         ["Introduce", "We introduce the expert to AI builders who applied to our pool and passed our vetting."],
         ["Both say yes", "No one is matched without mutual consent. The pair forms a company, and ACSSpartners takes equity."]
       ],
-      note: "Any field qualifies, as long as the company it becomes is mostly software. Why the rights check matters: at MIT, for example, the university owns IP developed using MIT funds (MIT Technology Licensing Office, n.d.).",
+      note: "Any field qualifies, as long as the company it becomes is mostly software. Why the rights check matters: at MIT, for example, the university owns IP developed using MIT funds, with some exceptions (MIT Technology Licensing Office, n.d.).",
       story: "Maya applies, passes the screen and clears her university's rights to the idea. Daniel, from our builder pool, is introduced, and both say yes. Soilgrowth is founded."
     },
     /* 14 */ {
@@ -236,11 +237,11 @@ window.DECK = {
         "Entrepreneur First. (n.d.). *FAQs: United States.* Retrieved December 5, 2026, from https://www.joinef.com/faqs/us/",
         "Food and Agriculture Organization of the United Nations. (2026a, August 27). *FAO at COP17: New report warns soil degradation worsening as adoption of proven solutions lags.* https://www.fao.org/global-soil-partnership/resources/news/details/fao-at-cop17--new-report-warns-soil-degradation-worsening-as-adoption-of-proven-solutions-lags/en",
         "Food and Agriculture Organization of the United Nations. (2026b, July 21). *UN report: Global hunger levels ease for third consecutive year as regional disparities persist.* https://www.fao.org/newsroom/detail/un-report--global-hunger-levels-ease-for-third-consecutive-year-as-regional-disparities-persist/en",
-        "MIT Technology Licensing Office. (n.d.). *Ownership.* Retrieved December 5, 2026, from https://tlo.mit.edu/learn-about-intellectual-property/ownership",
+        "FreeFlow Ventures. (n.d.). *Venture studio.* Retrieved December 5, 2026, from https://freeflow.zone/venture-studio",
+        "MIT Technology Licensing Office. (n.d.). *IPIA & ownership.* Retrieved December 5, 2026, from https://tlo.mit.edu/researchers-mit-community/protect/ipia-ownership",
         "National Center for Science and Engineering Statistics. (2026). *Doctorate recipients from U.S. universities: 2024* (NSF 26-315). National Science Foundation. https://ncses.nsf.gov/pubs/nsf26315/report/postgraduation-trends",
         "Oldfield, E. E., Bradford, M. A., & Wood, S. A. (2019). Global meta-analysis of the relationship between soil organic matter and crop yields. *SOIL, 5*(1), 15–32. https://doi.org/10.5194/soil-5-15-2019",
         "Peng, S., Kalliamvakou, E., Cihon, P., & Demirer, M. (2023). *The impact of AI on developer productivity: Evidence from GitHub Copilot* (arXiv:2302.06590). https://arxiv.org/abs/2302.06590",
-        "Pioneer Square Labs. (n.d.). *Studio: For founders.* Retrieved December 5, 2026, from https://www.psl.com/studio/founders",
         "Research Information. (2025, October 7). Researchers' AI expectations undergo “significant reality check.” *Research Information.* https://www.researchinformation.info/news/researchers-ai-expectations-undergo-significant-reality-check/",
         "Roy, S., et al. (2024). Competition for engineering tenure-track faculty positions in the United States. *PNAS Nexus.* https://doi.org/10.1093/pnasnexus/pgae169",
         "Y Combinator. (n.d.). *Co-founder matching.* Retrieved December 5, 2026, from https://www.ycombinator.com/cofounder-matching"

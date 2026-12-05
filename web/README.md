@@ -1,5 +1,7 @@
 # The deck website
 
+Live site: https://deca-eip-hub.vercel.app
+
 This folder is the DECA district deck. It's plain HTML, CSS and JavaScript, with no framework, no build step and no outside requests, so it runs from a laptop with no internet.
 
 | File | What it holds | Who edits |

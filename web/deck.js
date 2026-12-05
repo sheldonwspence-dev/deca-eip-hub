@@ -19,10 +19,9 @@
 
   const L = {
     cover: (s) => `
-      <div class="name">${rich(s.name)}</div>
+      <div class="oval-wrap"><img src="art/oval.svg" alt=""><div class="name">${rich(s.name)}</div></div>
       <div class="tagline">${rich(s.tagline)}</div>
-      <div class="line">${rich(s.line)}</div>
-      <div class="pair" aria-hidden="true"><i></i><b></b><i></i></div>`,
+      <div class="line">${rich(s.line)}</div>`,
     title: (s) => `
       <div class="kicker">${rich(s.kicker)}</div>
       <div class="name">${rich(s.name)}</div>
@@ -97,6 +96,28 @@
       ${P(s.note, "note")}`
   };
 
+  // ---------- artwork (original SVGs in art/, made by tools/make_art.py) ----------
+  // Loud slides get hearts in the margins plus stamps, the oval or the flourish.
+  // Calm slides get at most one small corner flourish. The bibliography gets none.
+  const LOUD = [1, 4, 9, 10, 11, 13, 14, 15, 18];
+  const CALM_NO_ART = [19];
+  const img = (file, style, cls) => `<img class="deco${cls ? " " + cls : ""}" src="art/${file}" alt="" aria-hidden="true" style="${style}">`;
+  const margins = img("hearts-strip.svg", "left:9px;top:170px;width:46px") + img("hearts-strip.svg", "right:9px;top:300px;width:46px;transform:scaleX(-1)");
+  const ART = {
+    1: img("stamp-pair.svg", "left:900px;top:170px;width:250px", "stamp right") + img("hearts-a.svg", "right:70px;top:30px;width:170px") +
+       img("hearts-b.svg", "left:760px;bottom:36px;width:120px") + img("heart-loop.svg", "left:640px;top:84px;width:200px"),
+    4: img("heart-loop.svg", "right:110px;bottom:6px;width:170px"),
+    9: img("stamp-maya.svg", "right:74px;bottom:58px;width:160px", "stamp"),
+    10: img("stamp-daniel.svg", "right:74px;bottom:58px;width:160px", "stamp right"),
+    11: img("heart-loop.svg", "right:110px;bottom:6px;width:170px"),
+    13: img("stamp-handshake.svg", "right:80px;bottom:52px;width:170px", "stamp right"),
+    14: img("stamp-laptop.svg", "left:200px;top:158px;width:122px", "stamp"),
+    15: img("heart-loop.svg", "right:66px;bottom:44px;width:200px"),
+    18: img("stamp-pair.svg", "right:80px;bottom:52px;width:150px", "stamp right")
+  };
+  const artFor = (n) => LOUD.includes(n) ? margins + (ART[n] || "")
+    : CALM_NO_ART.includes(n) ? "" : img("heart-loop.svg", "left:64px;bottom:10px;width:90px;opacity:.9");
+
   const deck = document.getElementById("deck");
   deck.innerHTML = D.slides.map((s, i) => {
     const n = i + 1;
@@ -106,7 +127,7 @@
       : s.type === "toc"
         ? `<div class="section"></div><h2 class="headline">${rich(s.headline)}</h2><div class="rule"></div><div class="body">${L.toc(s)}</div>`
         : L[s.type](s);
-    return `<section class="slide ${s.type}" id="s${n}" aria-label="Slide ${n}">${body}${n > 1 ? `<div class="num">${n}</div>` : ""}</section>`;
+    return `<section class="slide ${s.type}" id="s${n}" aria-label="Slide ${n}">${artFor(n)}${body}${n > 1 ? `<div class="num">${n}</div>` : ""}</section>`;
   }).join("");
   document.title = D.title;
 
@@ -170,6 +191,28 @@
           if (px < 18.66) problems.push(`slide ${i + 1}: text at ${px}px is under 14pt`);
         }
       });
+    });
+    // artwork must not sit behind text; color rules from theme.css
+    const rgb = (v) => getComputedStyle(document.documentElement).getPropertyValue(v).trim().toLowerCase();
+    const hex2rgb = (h) => { const x = parseInt(h.slice(1), 16); return `rgb(${x >> 16}, ${(x >> 8) & 255}, ${x & 255})`; };
+    const RED = hex2rgb(rgb("--red")), CREAM = hex2rgb(rgb("--cream"));
+    slides.forEach((sl, i) => {
+      const decos = [...sl.querySelectorAll(".deco")].map((d) => d.getBoundingClientRect());
+      const walker = document.createTreeWalker(sl, NodeFilter.SHOW_TEXT);
+      let t;
+      while ((t = walker.nextNode())) {
+        if (!t.textContent.trim()) continue;
+        const el = t.parentElement;
+        const cs = getComputedStyle(el), px = parseFloat(cs.fontSize);
+        if (cs.color === RED && px < 26 && !el.closest(".section")) problems.push(`slide ${i + 1}: red body text "${t.textContent.trim().slice(0, 30)}"`);
+        if (cs.color === CREAM && px < 36) problems.push(`slide ${i + 1}: cream text under headline size "${t.textContent.trim().slice(0, 30)}"`);
+        const rg = document.createRange(); rg.selectNodeContents(t);
+        for (const b of rg.getClientRects()) for (const d of decos) {
+          if (b.left < d.right && b.right > d.left && b.top < d.bottom && b.bottom > d.top) {
+            problems.push(`slide ${i + 1}: artwork overlaps text "${t.textContent.trim().slice(0, 30)}"`); break;
+          }
+        }
+      }
     });
     const out = document.createElement("pre");
     out.id = "check";

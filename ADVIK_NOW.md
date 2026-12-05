@@ -1,44 +1,34 @@
 # ADVIK_NOW: Advik's current tasks
 
-Last updated: 2026-12-05 (night) by Sheldon (Claude Code). Full rules: [NORTH_STAR.md](NORTH_STAR.md).
+Last updated: 2026-12-05 (evening) by Sheldon (Claude Code). Full rules: [NORTH_STAR.md](NORTH_STAR.md).
 
 **Deadline: Sun Dec 6, 2026, 11:59pm. Our target is 8pm.**
 
-> **Your current task list is in [STATUS.md](STATUS.md), under "Advik's tasks."** It replaces the "Your tasks" section below. (Updated 2026-12-05, 6pm.)
+**Live site (the deck): https://deca-eip-hub.vercel.app.** The PDF is [deck/ACSSpartners-district-deck.pdf](deck/ACSSpartners-district-deck.pdf).
 
 ## What changed
 
-- **The website is now the deck.** It lives in `web/` and will be hosted on Vercel. The PDF export is `deck/ACSSpartners-district-deck.pdf`, and `deck/ACSSpartners-district-deck.pptx` is only a fallback. The Google Slides plan is dropped.
-- **You (with ChatGPT) own design direction.** Review the live site and send notes as a HUB UPDATE; Claude Code applies them in `web/theme.css`. Wording changes still go through Sheldon.
-- **From your notes, now in the deck:**
-  - Slide 8's headline is "The gap: matchmaking built around the expert's idea," with no absolute claims.
-  - Slide 12 has the clearer Entrepreneur First terms and the cumulative Stage 3 range.
-  - Slide 13 has builder applications and mutual consent.
-  - Slide 16: your firm owns equity in ACSSpartners itself and gets first pick on each company's next round.
-  - Slides 14 and 20: later stages are selective and depend on milestones and available capital.
-- **Your research update (S46–S58) is saved** in outputs/advik/. Claude Code re-checked your district-deck priorities:
-  - S49, S53 and S55 check out as you wrote them.
-  - S48 checks out, but the 57% is a share of leads with a recorded status, so say that.
-  - S51 checks out in the abstract's words: "diverse specializations," not "complementary skills."
-  - S54 says CDL participants "often invest in ventures that demonstrate a track record of achieving their objectives," not "frequently invest."
-  - S56 (Carta) and S57 (WilmerHale) couldn't be opened. Send a quote from each, or we leave them out.
-  - Now on slides: S51 on slide 8 and S54 on slide 15. S53 fit on slide 15, but its bibliography entry overflowed slide 19, so it's saved for state Q&A. S48 was skipped.
-- **Your earlier update is saved** in outputs/advik/2026-12-05-slide-audit-and-roles.md. No need to resend. Your role correction is accepted: Sheldon brings the AI builders, you bring the PhD experts, both bring investors.
+- **The red-and-cream restyle is live:** cream background, red Playfair Display italic headlines, original hearts, stamps, heart loop and oval drawn in the repo, and Maya and Daniel as flat figures in stamp frames. Loud slides: 1, 4, 9, 10, 11, 13, 14, 15, 18. Calm slides: the rest.
+- **Roles swapped:** Sheldon is "Co-founder: AI Builders," you are "Co-founder: Research & Experts," and both of you bring investors. Slide 9 says experts come through your research network; slide 10 says builders come through Sheldon's network.
+- **From your earlier update, now in the deck:** FreeFlow (S15) replaces Pioneer Square Labs on slides 8, 11 and 12 and in the bibliography (Claude Code opened the page and it says what you wrote). The MIT IPIA page (S16) is now the MIT source on slide 13, with "with some exceptions." Daniel's new motivation is on slide 10. Your video lines are in [deck/video-beats.md](deck/video-beats.md), adjusted for the new roles.
+- **Not taken:** labeling the credentials as role-play on the slide (they're stated in role). S17 verified but isn't on the deck because the bibliography slide is full; S18 (First Domino) is a backup only.
+- **Bibliography rule:** slide 19 is full. A new source can only replace an old one.
 
-## Your tasks
+## Your tasks (in order)
 
-a. **Open the live site and send design direction.**
-   - Live link: ______________________ (Sheldon adds this after connecting Vercel)
-   - Send: a palette (one accent color plus neutrals), fonts (they must be free to bundle, such as Google Fonts with an open license), and one visual idea each for:
-     1. the pair (Maya and Daniel)
-     2. the three stages (slide 14)
-     3. the three roles of money (slide 16)
-   - Rules: no stock images, no real logos, no photos of people, no animations before districts.
-b. **Confirm your slide 4 lines** (right half). If your first update had new lines, they'll replace these:
-   - Spent three years as a machine-learning engineer at an AI startup, shipping products with a five-person team.
-   - Connected to a community of recent computer science graduates and AI engineers who want to found companies.
-   - At ACSSpartners, leads builder recruiting, vetting and matching.
-c. **Rehearse your video lines.** These are the lines marked **Advik** in [deck/video-beats.md](deck/video-beats.md).
+a. **Check the submission form.** Report: does it take a file upload, a link, or both? Does it ask for the signed Statement of Assurances? What does it say about using AI?
+
+b. **Approve your slide 4 lines** (now live). Edit freely, but name no real company, firm or person:
+   - Advik Chaudhary, Co-founder: Research & Experts
+   - Spent three years at a university innovation office, helping doctoral researchers turn their findings into ventures.
+   - Built a network of PhD candidates and recent doctoral graduates across fields.
+   - Leads expert recruiting and research opportunity assessment.
+
+c. **Video run-of-show.** Turn [deck/video-beats.md](deck/video-beats.md) into a 4-minute run-of-show: each beat, who says it, and its start and end time. Pick the recording spot for 1pm Sunday (quiet, well lit, plain background) and confirm professional dress.
+
+d. **Design notes.** Open https://deca-eip-hub.vercel.app, compare it with the red-and-cream "dating" template we picked, and send up to 10 design notes by slide number. Design only (colors, fonts, spacing, art); wording goes to Sheldon. Colors and fonts live in `web/theme.css`, so notes like "make the red darker" or "headlines smaller" are easy to apply.
+
+e. **Sunday morning cold read.** Read the PDF as a judge who has never heard of us. List every typo and confusing line by slide number.
 
 ## Rules for ChatGPT
 

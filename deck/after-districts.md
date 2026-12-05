@@ -15,19 +15,20 @@ We do this only if we qualify for SCDC. Qualifiers are posted by Dec 18, 2026, a
 | How is money kept separate? | There are three roles: your firm → ACSSpartners (first pick); ACSSpartners → pairs in stages; partner VCs and angels → next rounds (second pick). Slide 16. |
 | What about lab or hardware ideas? | Any field, as long as the company it becomes is mostly software. |
 | Who judges ideas across every field? | Our team screens at a high level; partner coaches add depth in each field. |
-| How are you different from YC Co-Founder Matching, Entrepreneur First, Antler and studios? | Slides 11–12. YC's matching is free and self-serve (S30); EF backs individuals in a three-month residency, $125K for 8% (S32); Antler invests $500K–$1M in residency teams (S33); PSL generates half its studio ideas internally (S37). |
+| How are you different from YC Co-Founder Matching, Entrepreneur First, Antler and studios? | Slides 11–12. YC's matching is free and self-serve (S30); EF backs individuals in a three-month residency, $125K for 8% (S32); Antler invests $500K–$1M in residency teams (S33); FreeFlow's Venture Studio owns the initial IP and recruits an entrepreneur-in-residence or co-founding team after a validation sprint (S15). |
 | Isn't Activate already expert-first? | Activate is the closest on the expert side: a 2-year fellowship for scientists on their own project, $100K in research funding, no equity (S34). We differ by recruiting an AI builder co-founder and investing for equity. Check Activate's full program before claiming more. |
 | How does your equity compare? | Ours: 12–18% after Stage 3 for up to $250K. YC: $500K for 7% (S31). EF: $125K for 8% (S32). SkyDeck: $210K for 7.25% (S36). Studios: about 34% on average, per High Alpha citing GSSN (S38). Know these cold. |
 | Why would a top CS grad need you? | A screened real problem, co-founder equity and funding from day one. |
-| Does a university own the idea? | It may: MIT owns IP developed with MIT funds (S39), UC takes title with UC facilities or funds (S40), and under Bayh-Dole universities may retain title to federally funded inventions (S41). We check and clear rights before matching. |
+| Does a university own the idea? | It may: MIT owns IP developed with MIT funds, with some exceptions (S16); MIT students can seek a license to university-owned IP (S17), UC takes title with UC facilities or funds (S40), and under Bayh-Dole universities may retain title to federally funded inventions (S41). We check and clear rights before matching. |
 | Does the story hide weak economics? | Staged funding caps losses; see the slide 20 math and the illustrative return on slide 17. |
 | What if the match breaks up? | Coaching comes first; staged funding limits the loss. |
 
 ## Moved here from Advik's update (Dec 5): for state, not districts
 
-- **How first and second pick work in detail:** notice period, how long each group has to decide, and pro-rata versus fixed allocation.
-- **Incentives for coaches who aren't investors:** for example, experienced founders who won't invest. What do they get instead of second pick?
-- **Compatibility criteria for matching:** what we screen expert and builder pairs on, beyond skills.
+Advik's update (outputs/advik/2026-12-05-slide-audit-and-roles.md) raises these as open questions; it does not answer them. Each needs a decision from both of us before state.
 
-The details for these three are in Advik's HUB UPDATE. Fold them in once that update is in outputs/advik/.
+- **How first and second pick work in detail.** Advik asks us to define first-pick and second-pick investment priority, "including evaluation windows and protection of founders' fundraising freedom": how long your firm, then the coaches, have to decide before the founders can raise from anyone else.
+- **Incentives for coaches who aren't investors.** Advik asks what experienced founder coaches who are not themselves investors get, since second pick only rewards coaches who invest.
+- **Compatibility and milestone criteria.** Advik notes that "exact founder compatibility and milestone evaluation criteria remain operational decisions." His suggestions: add compatibility screening and an initial collaboration period to the slide 13 steps (with builder applications and mutual consent, which are already there), and add customer validation and an investment review to the slide 14 milestone tests.
+
 - **Animations** for the website deck (deferred until after districts).

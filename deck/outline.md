@@ -72,7 +72,7 @@ Role-play claims (team credentials on slide 4, recruiting pipelines on slides 9â
 - **Story beat:** none
 - **Rubric row:** Business Opportunity (15)
 - **Owner:** Sheldon (facts for Advik to check)
-- **Sources:** S30, S32, S37
+- **Sources:** S30, S32, S15
 
 ## Slide 9 Â· III. Customer Segments
 - **Headline:** Meet Maya: side one of the match, domain experts
@@ -98,7 +98,7 @@ Role-play claims (team credentials on slide 4, recruiting pipelines on slides 9â
 - **Story beat:** none
 - **Rubric row:** Unique Value Proposition (15)
 - **Owner:** Advik
-- **Sources:** S30, S32, S37
+- **Sources:** S30, S32, S15
 
 ## Slide 12 Â· IV. Unique Value Proposition
 - **Headline:** What if Maya and Daniel had met somewhere else?
@@ -107,7 +107,7 @@ Role-play claims (team credentials on slide 4, recruiting pipelines on slides 9â
 - **Story beat:** Maya and Daniel on each kind of program.
 - **Rubric row:** Unique Value Proposition (15)
 - **Owner:** Advik
-- **Sources:** S30, S32, S37
+- **Sources:** S30, S32, S15
 
 ## Slide 13 Â· V. Solution
 - **Headline:** How they meet: a curated match, not a search
@@ -116,7 +116,7 @@ Role-play claims (team credentials on slide 4, recruiting pipelines on slides 9â
 - **Story beat:** Maya applies, clears rights, meets Daniel; Soilgrowth is founded.
 - **Rubric row:** Solution (15)
 - **Owner:** Advik
-- **Sources:** S39
+- **Sources:** S16
 
 ## Slide 14 Â· V. Solution
 - **Headline:** Falling in love: three stages, funded as milestones are hit
