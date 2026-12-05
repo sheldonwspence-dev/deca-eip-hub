@@ -13,7 +13,7 @@ Sheldon and Advik's shared hub for the DECA 2026-27 Innovation Plan (EIP). Our c
 - [ADVIK_START.md](ADVIK_START.md) — paste-ready starter block for Advik's ChatGPT.
 - [prompts/](prompts/)
   - [01-plan-of-action.md](prompts/01-plan-of-action.md) — run
-  - 02-outline.md — coming next
+  - [02-outline.md](prompts/02-outline.md) — run
   - [03-hub-setup.md](prompts/03-hub-setup.md) — run
 - [outputs/sheldon/](outputs/sheldon/) — Sheldon's drafts.
 - [outputs/advik/](outputs/advik/) — Advik's HUB UPDATEs and drafts.

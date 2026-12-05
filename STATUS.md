@@ -1,6 +1,6 @@
 # Status
 
-Last updated: 2026-12-05 by Sheldon (Claude Code)
+Last updated: 2026-12-05 by Sheldon (Claude Code), after prompt 02
 
 ## Deadlines
 
@@ -13,18 +13,20 @@ Last updated: 2026-12-05 by Sheldon (Claude Code)
 
 ## Current phase
 
-Setup done. Next: outline (prompt 02), then lock open decisions, then drafting sections in parallel.
+Outline done ([deck/outline.md](deck/outline.md)) on PROVISIONAL picks. Next: call to lock decisions, Advik drafts slides 9–16, then build in Google Slides and record the video.
 
 ## Done
 
 - Plan of action (prompt 01): three story options produced; we chose following one expert-builder pair, with milestone logic inside Solution.
 - Hub repo set up (prompt 03). Advik invited as collaborator.
+- Outline (prompt 02): [deck/outline.md](deck/outline.md), [deck/video-beats.md](deck/video-beats.md), [deck/checklist.md](deck/checklist.md), [deck/after-districts.md](deck/after-districts.md). Sources S1–S8 verified in research/sources.md; S9–S12 unverified and kept off slides.
 
 ## In progress (with owner)
 
 | Task | Owner | Notes |
 |---|---|---|
-| Outline (prompt 02) | Sheldon | Prompt to be pasted next. |
+| Draft slides 4–8, 17–20 in Google Slides from outline | Sheldon | Content written; needs PROVISIONAL picks locked. |
+| Slides 9–16 (Customer Segments, UVP, Solution) | Advik | Structure and claims in deck/outline.md; evidence waiting on his research. |
 | Competitor research: Entrepreneur First, Antler, YC co-founder matching, Activate, StartX, Berkeley SkyDeck, venture studios | Advik | First task in ADVIK_START.md. |
 
 ## Next up
@@ -54,13 +56,13 @@ Setup done. Next: outline (prompt 02), then lock open decisions, then drafting s
 
 ## Open decisions
 
-- [ ] Name of the studio.
-- [ ] The example pair (names, fields, their idea).
-- [ ] The dollar ask to the judge and what it funds.
-- [ ] Hardware rule. Proposed: any field, as long as the company it becomes is mostly software. Not locked until both partners agree.
-- [ ] School address for the title slide (Sheldon fills in).
+- [ ] Name of the studio. PROVISIONAL: Fieldbuild Studio (alts: Pairwise Ventures, Second Founder Studio). Name/trademark check not done.
+- [ ] The example pair. PROVISIONAL: Dr. Maya Okafor (soil science PhD) + Daniel Reyes (Berkeley CS grad), building FieldNote (soil tests + satellite data → fertilizer plan). Alt: speech-therapy pair.
+- [ ] The dollar ask. PROVISIONAL: $2.0M seed, 18 months, 10 pairs, staged $50k/$75k/$125k; math in deck/outline.md.
+- [ ] Hardware rule. Proposed: any field, as long as the company it becomes is mostly software. Not locked until both partners agree. PROVISIONAL wording in deck/outline.md Step 1.
+- [ ] School name, address and both full names for the title slide (Sheldon fills in).
 - [ ] Confirm with our advisor that the deck must be 100% complete.
 
 ## Proposed north-star changes
 
-_None yet. Agents add proposals here; only Sheldon and Advik together apply them to NORTH_STAR.md._
+- (Claude Code, 2026-12-05) Why-now point 2 rests on descriptive, not causal, evidence (S4) and can make builders sound like people who couldn't get jobs. Proposal: reword to "fewer entry-level seats, more reason to build." Not applied.
