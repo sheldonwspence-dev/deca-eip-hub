@@ -52,3 +52,13 @@ Format:
 - Asked: Add S51 to slide 8 and S54 to slide 15; add S53 to slide 15 only if the deck still passes the overflow check and reads cleanly; skip S48; don't rebuild or export yet.
 - Produced: S51 and S54 lines plus their bibliography entries in web/content.js. Bibliography spacing tightened to fit 15 entries (still 14 pt). S53 fit on slide 15, but its bibliography entry overflowed slide 19, so it was removed. No PDF export and no .pptx rebuild.
 - Files: [web/content.js](web/content.js), [web/deck.css](web/deck.css), [research/sources.md](research/sources.md)
+
+### 2026-12-05 — Advik — ChatGPT (relayed by Sheldon, saved from Claude chat)
+- Asked: Slide audit (8, 10–16), slide 4 lines, competitor categories, video lines; then a role correction.
+- Produced: Two HUB UPDATEs: FreeFlow (S15), MIT (S16, S17), First Domino (S18), slide 10 motivation, video lines, and the role swap (Sheldon: AI builders; Advik: PhD experts; both: investors). Not yet applied to the deck; FreeFlow and MIT still need verifying.
+- Files: [outputs/advik/2026-12-05-slide-audit-and-roles.md](outputs/advik/2026-12-05-slide-audit-and-roles.md)
+
+### 2026-12-05 — Sheldon — Claude (chat)
+- Asked: Put everything Advik should do into STATUS.md.
+- Produced: "Advik's tasks" and a Sunday schedule in STATUS.md; replaced the stale Next up lists; ADVIK_NOW.md now points to the STATUS list.
+- Files: [STATUS.md](STATUS.md), [ADVIK_NOW.md](ADVIK_NOW.md)

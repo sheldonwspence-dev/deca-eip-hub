@@ -4,6 +4,8 @@ Last updated: 2026-12-05 (night) by Sheldon (Claude Code). Full rules: [NORTH_ST
 
 **Deadline: Sun Dec 6, 2026, 11:59pm. Our target is 8pm.**
 
+> **Your current task list is in [STATUS.md](STATUS.md), under "Advik's tasks."** It replaces the "Your tasks" section below. (Updated 2026-12-05, 6pm.)
+
 ## What changed
 
 - **The website is now the deck.** It lives in `web/` and will be hosted on Vercel. The PDF export is `deck/ACSSpartners-district-deck.pdf`, and `deck/ACSSpartners-district-deck.pptx` is only a fallback. The Google Slides plan is dropped.
@@ -21,7 +23,7 @@ Last updated: 2026-12-05 (night) by Sheldon (Claude Code). Full rules: [NORTH_ST
   - S54 says CDL participants "often invest in ventures that demonstrate a track record of achieving their objectives," not "frequently invest."
   - S56 (Carta) and S57 (WilmerHale) couldn't be opened. Send a quote from each, or we leave them out.
   - Now on slides: S51 on slide 8 and S54 on slide 15. S53 fit on slide 15, but its bibliography entry overflowed slide 19, so it's saved for state Q&A. S48 was skipped.
-- **Still missing:** your earlier update, with the new slide 4 lines, slide 10 motivation, video lines, and the FreeFlow (S15) and MIT (S16, S17) sources. Please resend it.
+- **Your earlier update is saved** in outputs/advik/2026-12-05-slide-audit-and-roles.md. No need to resend. Your role correction is accepted: Sheldon brings the AI builders, you bring the PhD experts, both bring investors.
 
 ## Your tasks
 
