@@ -1,0 +1,21 @@
+# DECA EIP Hub — Expert-First Venture Studio
+
+Sheldon and Advik's shared hub for the DECA 2026-27 Innovation Plan (EIP). Our concept is an expert-first venture studio: a domain expert, such as a fresh PhD, brings the idea; we pair them with an AI builder who can build it, fund the team in stages as it hits milestones, and take equity in the company. The deck follows one illustrative expert-builder pair from separate ambitions to a working founding team, and every section ties back to the studio. The judge plays a venture capitalist deciding whether the concept is worth further exploration. Sheldon works in Claude Code; Advik works in ChatGPT and his updates are relayed here.
+
+**Next deadline: Sun Dec 6, 2026, 11:59pm (our target: 8pm). Slide deck and 3-5 minute video, the whole district round.**
+
+## Files
+
+- [NORTH_STAR.md](NORTH_STAR.md) — event rules, scoring, concept, locked decisions, risks. Agents never edit it.
+- [STATUS.md](STATUS.md) — deadlines, current phase, done, in progress, next up, open decisions, proposed north-star changes.
+- [LOG.md](LOG.md) — append-only record of every AI session.
+- [CLAUDE.md](CLAUDE.md) — rules for AI agents. [AGENTS.md](AGENTS.md) points to it.
+- [ADVIK_START.md](ADVIK_START.md) — paste-ready starter block for Advik's ChatGPT.
+- [prompts/](prompts/)
+  - [01-plan-of-action.md](prompts/01-plan-of-action.md) — run
+  - 02-outline.md — coming next
+  - [03-hub-setup.md](prompts/03-hub-setup.md) — run
+- [outputs/sheldon/](outputs/sheldon/) — Sheldon's drafts.
+- [outputs/advik/](outputs/advik/) — Advik's HUB UPDATEs and drafts.
+- [research/sources.md](research/sources.md) — every claim, source, URL, and whether it's verified.
+- [deck/](deck/) — deck files and exports.
