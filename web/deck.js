@@ -48,6 +48,7 @@
       ${story(s.story)}`,
     gap: (s) => `
       <div class="grow-rows">${s.rows.map(([l, t]) => `<div class="g"><div class="label">${rich(l)}</div><div>${rich(t)}</div></div>`).join("")}</div>
+      ${s.evidence ? `<div class="evidence">${rich(s.evidence)}</div>` : ""}
       <div class="banner">${rich(s.banner)}</div>`,
     persona: (s) => `
       <div class="row">
@@ -74,6 +75,7 @@
     coaches: (s) => `
       <div class="quote">${rich(s.quote)}</div>
       <div class="four">${s.items.map(([h, t]) => `<div class="panel"><h3>${rich(h)}</h3>${P(t)}</div>`).join("")}</div>
+      ${(s.evidence || []).map((t) => `<div class="evidence">${rich(t)}</div>`).join("")}
       ${story(s.story)}`,
     flow: (s) => `
       <div class="lanes">${s.roles.map((r, i) => `<div class="lane"><div class="rtag">${rich(r.tag)}</div>

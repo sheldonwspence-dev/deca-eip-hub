@@ -90,6 +90,8 @@ em { font-style: italic; }
 .gap .label { font-weight: 700; color: var(--accent); font-size: var(--size-h3); }
 .banner { background: var(--accent); color: var(--accent-ink); border-radius: var(--radius); padding: 16px 22px; font-size: var(--size-lead); font-weight: 600; }
 
+.evidence { font-size: var(--size-min); color: var(--ink); padding-left: 18px; border-left: 4px solid var(--rule); }
+
 /* ---------- 9-10 persona ---------- */
 .persona .row { flex: 1; }
 .persona .card { width: 450px; flex: none; }
@@ -155,10 +157,11 @@ table.cmp tr.mine td { background: var(--accent-tint); font-weight: 700; border-
 .ask .askbox h3 { color: var(--accent-ink); font-size: 30px; }
 
 /* ---------- 19 bibliography ---------- */
-.bibliography .headline { font-size: 30px; margin-top: 0; }
-.bibliography .rule { margin: 6px 0 10px; }
-.bib { columns: 2; column-gap: 32px; font-size: var(--size-min); line-height: 1.12; }
-.bib p { break-inside: avoid; margin-bottom: 6px; padding-left: 22px; text-indent: -22px; overflow-wrap: anywhere; }
+.slide.bibliography { padding-top: 26px; }
+.bibliography .headline { font-size: 28px; margin: 0; }
+.bibliography .rule { margin: 2px 0 6px; height: 4px; }
+.bib { columns: 2; column-gap: 28px; font-size: var(--size-min); line-height: 1.06; }
+.bib p { break-inside: auto; margin-bottom: 3px; padding-left: 20px; text-indent: -20px; overflow-wrap: anywhere; }
 
 /* ---------- 20 money table ---------- */
 table.money { width: 100%; border-collapse: collapse; font-size: var(--size-body); }

@@ -89,6 +89,7 @@ window.DECK = {
         ["Cohort programs", "Entrepreneur First backs individuals who don't need a team in place and helps them find a co-founder through its matching process during a three-month residency (Entrepreneur First, n.d.)."],
         ["Venture studios", "At Pioneer Square Labs, half of studio ideas come from founders and half come from an internal ideation engine (Pioneer Square Labs, n.d.)."]
       ],
+      evidence: "Why a matchmaker: teams combining similar talent with diverse specializations create larger, more productive and longer-lived firms, yet founders with dissimilar skills are less likely to start firms together (Acabbi et al., 2026).",
       banner: "Each model solves part of the problem. ACSSpartners is built around the expert's idea: we recruit the AI builder that idea needs, then fund and coach the pair."
     },
     /* 9 */ {
@@ -185,6 +186,9 @@ window.DECK = {
         ["What they get", "Second pick to invest in the pair's next round, after your firm."],
         ["What they are not", "They are not ACSSpartners' investors, and they are not your firm."]
       ],
+      evidence: [
+        "Precedent: at Creative Destruction Lab, participants often invest in ventures that demonstrate a track record of achieving their objectives (Creative Destruction Lab, n.d.)."
+      ],
       story: "Maya and Daniel disagree about launching in one county or three. Their coach, an experienced agriculture-software founder, helps them decide."
     },
     /* 16 */ {
@@ -225,8 +229,10 @@ window.DECK = {
       headline: "Bibliography",
       // APA 7, alphabetical. *asterisks* mark text set in italics.
       entries: [
+        "Acabbi, E. M., Alati, A., Mazzone, L., & Morazzoni, M. (2026, October 9). *Sorting into entrepreneurial teams* (Staff Working Paper No. 1,209). Bank of England. https://www.bankofengland.co.uk/working-paper/2026/sorting-into-entrepreneurial-teams",
         "Brynjolfsson, E., Chandar, B., & Chen, R. (2026, August 12). *Canaries in the coal mine? Six facts about the recent employment effects of artificial intelligence* [Working paper]. Stanford Digital Economy Lab. https://digitaleconomy.stanford.edu/publication/canaries-in-the-coal-mine/",
         "CKGSB Knowledge. (2013, January 31). *The hypergrowth conundrum: Q&A with Noam Wasserman, start-up statistician.* https://english.ckgsb.edu.cn/knowledge/article/the-hypergrowth-conundrum-qa-with-noam-wasserman-start-up-statistician/",
+        "Creative Destruction Lab. (n.d.). *Program.* Retrieved December 5, 2026, from https://creativedestructionlab.com/program/",
         "Entrepreneur First. (n.d.). *FAQs: United States.* Retrieved December 5, 2026, from https://www.joinef.com/faqs/us/",
         "Food and Agriculture Organization of the United Nations. (2026a, August 27). *FAO at COP17: New report warns soil degradation worsening as adoption of proven solutions lags.* https://www.fao.org/global-soil-partnership/resources/news/details/fao-at-cop17--new-report-warns-soil-degradation-worsening-as-adoption-of-proven-solutions-lags/en",
         "Food and Agriculture Organization of the United Nations. (2026b, July 21). *UN report: Global hunger levels ease for third consecutive year as regional disparities persist.* https://www.fao.org/newsroom/detail/un-report--global-hunger-levels-ease-for-third-consecutive-year-as-regional-disparities-persist/en",

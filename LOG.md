@@ -47,3 +47,8 @@ Format:
 - Asked: Additional research on customer demand, complementary founding teams, VC incentives, venture studio economics and Soilgrowth feasibility.
 - Produced: HUB UPDATE with sources S46–S58, an operating-budget split and pilot metrics. Claude Code re-checked his five district-deck priorities plus S55–S57: S49, S53 and S55 verified as stated; S48, S51 and S54 verified with narrower wording; S56 and S57 could not be opened. None added to slides yet (wording goes through Sheldon).
 - Files: [outputs/advik/2026-12-05-research-demand-coaching-economics.md](outputs/advik/2026-12-05-research-demand-coaching-economics.md), [research/sources.md](research/sources.md)
+
+### 2026-12-05 — Sheldon — Claude Code
+- Asked: Add S51 to slide 8 and S54 to slide 15; add S53 to slide 15 only if the deck still passes the overflow check and reads cleanly; skip S48; don't rebuild or export yet.
+- Produced: S51 and S54 lines plus their bibliography entries in web/content.js. Bibliography spacing tightened to fit 15 entries (still 14 pt). S53 fit on slide 15, but its bibliography entry overflowed slide 19, so it was removed. No PDF export and no .pptx rebuild.
+- Files: [web/content.js](web/content.js), [web/deck.css](web/deck.css), [research/sources.md](research/sources.md)
