@@ -2,3 +2,5 @@ __pycache__/
 *.pyc
 .DS_Store
 tools/node_modules/
+# full-size originals, too big for the repo; the stamps in web/art are built from them
+tools/art-originals/*.png

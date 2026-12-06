@@ -156,12 +156,38 @@ def scenes():
     stamp_scene("stamp-laptop", wk + desk)
 
 
+def heart_band():
+    """A soft border band of small hand-drawn hearts, 1280 x 30, for the top edge of loud slides."""
+    rnd = random.Random(21)
+    parts, x = [], 14
+    while x < 1280 - 10:
+        s_ = rnd.uniform(7, 11)
+        y = 15 + rnd.uniform(-4, 4)
+        rot = rnd.uniform(-22, 22)
+        d = heart_path(0, 0, s_, wobble=0.06, rnd=rnd)
+        style = (f'fill="{B}" fill-opacity=".55"' if rnd.random() < .5
+                 else f'fill="none" stroke="{R}" stroke-opacity=".7" stroke-width="2" stroke-linejoin="round"')
+        parts.append(f'<path transform="translate({x:.1f},{y:.1f}) rotate({rot:.1f})" d="{d}" {style}/>')
+        x += rnd.uniform(24, 36)
+    (OUT / "hearts-band.svg").write_text(svg(1280, 30, "".join(parts)))
+
+
+def heart_underline():
+    """The heart-loop flourish as a short underline for headlines, 300 x 36."""
+    d = ("M4,28 C50,29 82,30 104,29 C94,24 80,19 77,12 C74,5 83,1 91,4 C96,6 98,9 98,12 "
+         "C98,9 101,6 106,4 C114,1 123,5 120,12 C117,19 108,24 104,29 C140,28 200,26 296,27")
+    body = f'<path d="{d}" fill="none" stroke="{R}" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>'
+    (OUT / "heart-underline.svg").write_text(svg(300, 36, body))
+
+
 if __name__ == "__main__":
     OUT.mkdir(parents=True, exist_ok=True)
     hearts_cluster("hearts-a", 220, 150, 9, seed=4)
     hearts_cluster("hearts-b", 180, 120, 7, seed=11)
     hearts_cluster("hearts-strip", 120, 520, 14, seed=7)
     heart_loop()
+    heart_band()
+    heart_underline()
     oval()
     scenes()
     print("wrote", sorted(p.name for p in OUT.glob("*.svg")))

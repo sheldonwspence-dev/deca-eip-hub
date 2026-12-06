@@ -27,6 +27,7 @@ body { overflow: hidden; }
 .headline { font-family: var(--font-display); font-style: italic; font-weight: var(--display-weight); font-size: var(--size-headline);
   color: var(--accent); line-height: 1.12; margin: 4px 0 2px; max-width: 1060px; }
 .rule { width: 96px; height: 5px; background: var(--accent); border-radius: 3px; margin: 8px 0 20px; flex: none; }
+.flourish { display: block; width: 200px; height: 24px; margin: 8px 0 6px; flex: none; }
 .num { position: absolute; right: var(--pad-x); bottom: 14px; font-size: var(--size-min); color: var(--muted); font-weight: 600; }
 .body { flex: 1; min-height: 0; display: flex; flex-direction: column; gap: var(--gap); }
 .panel { background: var(--panel); border-radius: var(--radius); padding: var(--panel-pad); }
@@ -214,7 +215,7 @@ body.all .slide { display: flex; position: relative; margin-bottom: 20px; }
 .statrows .srow h3 { font-size: 28px; }
 .statrows .v { font-size: 76px; }
 .statrows .story { font-size: 24px; }
-.gap .grow-rows { gap: 22px; font-size: 24px; }
+.gap .grow-rows { gap: 14px; font-size: 24px; }
 .gap .grow-rows .g { grid-template-columns: 270px 1fr; }
 .gap .label { font-size: 28px; }
 .gap .evidence { font-size: 21px; }
@@ -233,3 +234,35 @@ table.cmp td { padding: 13px 14px; }
 .flow .ltext { font-size: 21px; line-height: 1.25; }
 .flow .rtag { font-size: 30px; }
 .flow .outline { font-size: 24px; padding: 20px 24px; }
+
+/* ---------- added Dec 6: picture stamps ---------- */
+.deco.in { position: static; }
+.stamp { transform: rotate(var(--stamp-tilt)); }
+.stamp.tiltr { transform: rotate(calc(-1 * var(--stamp-tilt))); }
+/* persona slides: the picture floats right and the text wraps around it */
+.persona .grow { padding-right: 0; }
+.persona .grow.wrap ul.bullets { display: block; }
+.persona .grow.wrap ul.bullets li { margin-bottom: 9px; }
+.persona .grow.wrap .stamp.float { float: right; width: 400px; margin: 6px 6px 18px 26px; }
+/* 13 */
+.path .row.lower { align-items: flex-start; gap: 36px; flex: 1; min-height: 0; }
+.path .row.lower .grow { max-width: 640px; display: flex; flex-direction: column; gap: 16px; }
+.path .row.lower .stamp { width: 350px; flex: none; margin: 10px 14px 0 auto; }
+.path .body > .note, .path .story { max-width: none; }
+/* 14: equal cards, a picture on top of each stage */
+.ladder .rungs { align-items: end; }
+.ladder .rung { min-height: 0 !important; border-radius: var(--radius) var(--radius) 0 0; }
+.ladder .rung .stamp { display: block; margin: 4px auto 20px; }
+/* 15 */
+.coaches .row.top { gap: 24px; align-items: center; }
+.coaches .row.top .grow { display: flex; flex-direction: column; gap: 14px; }
+.coaches .row.top .stamp { width: 280px; flex: none; margin: 4px 10px 4px 0; }
+.coaches .evidence, .coaches .story { max-width: none; }
+
+/* 18 */
+.ask .row.three { align-items: center; gap: 28px; flex: 1; min-height: 0; }
+.ask .row.three .stamp { width: 330px; flex: none; margin-left: 6px; }
+.ask .row.three .askbox { width: 410px; padding: 16px 22px; }
+.ask .row.three .askbox h3 { font-size: 34px; }
+.deco[src$="hearts-band.svg"] { opacity: .8; }
+.bigstat .hero .v { margin-top: 36px; }

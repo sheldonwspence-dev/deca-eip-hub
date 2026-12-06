@@ -17,6 +17,9 @@
   const bullets = (a) => `<ul class="bullets">${a.map((t) => `<li>${rich(t)}</li>`).join("")}</ul>`;
   const story = (s) => (s ? `<div class="story">${rich(s)}</div>` : "");
 
+  // in-flow stamp picture (art/stamp-<name>.webp, made by tools/make_photos.py)
+  const stamp = (name, cls, style) => `<img class="deco in stamp ${cls || ""}" src="art/stamp-${name}.webp" alt="" aria-hidden="true"${style ? ` style="${style}"` : ""}>`;
+
   const L = {
     cover: (s) => `
       <div class="oval-wrap"><img src="art/oval.svg" alt=""><div class="name">${rich(s.name)}</div></div>
@@ -54,7 +57,7 @@
       <div class="row">
         <div class="card panel"><div class="pname">${rich(s.person.name)}</div>
           <dl>${s.person.rows.map(([k, v]) => `<dt>${rich(k)}</dt><dd>${rich(v)}</dd>`).join("")}</dl></div>
-        <div class="grow"><h3>${rich(s.segment)}</h3>${bullets(s.bullets)}</div>
+        <div class="grow wrap">${stamp(s.stamp, "float", "")}<h3>${rich(s.segment)}</h3>${bullets(s.bullets)}</div>
       </div>`,
     nots: (s) => `
       <div class="three">${s.nots.map(([h, t]) => `<div class="not"><h3>${rich(h)}</h3>${P(t)}</div>`).join("")}</div>
@@ -67,15 +70,15 @@
       </tbody></table>${P(s.note, "note")}`,
     path: (s) => `
       <div class="steps">${s.steps.map(([h, t], i) => `<div class="step"><div class="dot">${i + 1}</div><h3>${rich(h)}</h3>${P(t)}</div>`).join("")}</div>
-      ${P(s.note, "note")}${story(s.story)}`,
+      <div class="row lower"><div class="grow">${P(s.note, "note")}${story(s.story)}</div>${stamp("handshake", "tiltr")}</div>`,
     ladder: (s) => `
-      <div class="rungs">${s.stages.map((g) => `<div class="rung"><h3>${rich(g.name)}</h3><div class="amt">${rich(g.amount)}</div>
+      <div class="rungs">${s.stages.map((g, i) => `<div class="rung">${stamp(["whiteboard", "farmer", "party"][i], i % 2 ? "tiltr" : "", `width:${272 + 16 * i}px`)}<h3>${rich(g.name)}</h3><div class="amt">${rich(g.amount)}</div>
         <div class="test">${rich(g.test)}</div><div class="eq">${rich(g.equity)}</div></div>`).join("")}</div>
       ${P(s.note, "note")}${story(s.story)}`,
     coaches: (s) => `
-      <div class="quote">${rich(s.quote)}</div>
+      <div class="row top"><div class="grow"><div class="quote">${rich(s.quote)}</div>
+        ${(s.evidence || []).map((t) => `<div class="evidence">${rich(t)}</div>`).join("")}</div>${stamp("mentor", "")}</div>
       <div class="four">${s.items.map(([h, t]) => `<div class="panel"><h3>${rich(h)}</h3>${P(t)}</div>`).join("")}</div>
-      ${(s.evidence || []).map((t) => `<div class="evidence">${rich(t)}</div>`).join("")}
       ${story(s.story)}`,
     flow: (s) => `
       <div class="lanes">${s.roles.map((r, i) => `<div class="lane"><div class="rtag">${rich(r.tag)}</div>
@@ -91,7 +94,7 @@
     ask: (s) => `
       <div class="story">${rich(s.story)}</div>
       ${s.pitch ? `<div class="pitch">${rich(s.pitch)}</div>` : ""}
-      <div class="row"><div class="grow">${bullets(s.bullets)}</div><div class="askbox"><h3>Our ask</h3>${P(s.ask)}</div></div>`,
+      <div class="row three">${stamp("party", "")}<div class="grow">${bullets(s.bullets)}</div><div class="askbox"><h3>Our ask</h3>${P(s.ask)}</div></div>`,
     bibliography: (s) => `<div class="bib">${s.entries.map((e) => P(e)).join("")}</div>`,
     money: (s) => `
       <table class="money"><tbody>${s.rows.map((r) => `<tr${r[3] ? ' class="head"' : ""}><td>${rich(r[0])}</td><td>${rich(r[1])}</td><td>${rich(r[2])}</td></tr>`).join("")}</tbody></table>
@@ -102,32 +105,40 @@
   // Loud slides get hearts in the margins plus stamps, the oval or the flourish.
   // Calm slides get at most one small corner flourish. The bibliography gets none.
   const LOUD = [1, 4, 9, 10, 11, 13, 14, 15, 18];
-  const CALM_NO_ART = [19];
   const img = (file, style, cls) => `<img class="deco${cls ? " " + cls : ""}" src="art/${file}" alt="" aria-hidden="true" style="${style}">`;
-  const margins = img("hearts-strip.svg", "left:9px;top:170px;width:46px") + img("hearts-strip.svg", "right:9px;top:300px;width:46px;transform:scaleX(-1)");
+  const band = img("hearts-band.svg", "left:0;top:0;width:1280px");
+  const margins = img("hearts-strip.svg", "left:9px;top:190px;width:44px") + img("hearts-strip.svg", "right:9px;top:320px;width:44px;transform:scaleX(-1)");
+  const botband = img("hearts-band.svg", "left:64px;bottom:8px;width:1090px");
   const ART = {
-    1: img("stamp-pair.svg", "left:900px;top:170px;width:250px", "stamp right") + img("hearts-a.svg", "right:70px;top:30px;width:170px") +
-       img("hearts-b.svg", "left:760px;bottom:36px;width:120px") + img("heart-loop.svg", "left:640px;top:84px;width:200px"),
+    1: img("stamp-pair.webp", "left:742px;top:150px;width:480px", "stamp tiltr") + img("hearts-a.svg", "right:70px;top:36px;width:170px") +
+       img("hearts-b.svg", "left:780px;bottom:46px;width:130px") + img("heart-loop.svg", "left:640px;top:84px;width:200px"),
     4: img("heart-loop.svg", "right:110px;bottom:6px;width:170px"),
-    9: img("stamp-maya.svg", "right:74px;bottom:58px;width:160px", "stamp"),
-    10: img("stamp-daniel.svg", "right:74px;bottom:58px;width:160px", "stamp right"),
-    11: img("heart-loop.svg", "right:110px;bottom:6px;width:170px"),
-    13: img("stamp-handshake.svg", "right:80px;bottom:52px;width:170px", "stamp right"),
-    14: img("stamp-laptop.svg", "left:200px;top:158px;width:122px", "stamp"),
-    15: img("heart-loop.svg", "right:66px;bottom:44px;width:200px"),
-    18: img("stamp-pair.svg", "left:300px;bottom:44px;width:150px", "stamp right")
+    11: img("heart-loop.svg", "right:110px;bottom:6px;width:170px")
   };
-  const artFor = (n) => LOUD.includes(n) ? margins + (ART[n] || "")
-    : CALM_NO_ART.includes(n) ? "" : img("heart-loop.svg", "left:64px;bottom:10px;width:90px;opacity:.9");
+  // Calm slides: a few hearts or a soft band in an empty corner, never behind text.
+  // Stamps with Maya or Daniel go only where the "Illustrative example" tag already is.
+  const CALM = {
+    2: img("hearts-a.svg", "right:70px;top:36px;width:170px") + img("hearts-b.svg", "left:70px;bottom:60px;width:130px"),
+    3: img("hearts-a.svg", "right:90px;top:200px;width:300px") + img("heart-loop.svg", "right:100px;top:420px;width:260px"),
+    5: botband,
+    6: img("hearts-b.svg", "left:800px;top:476px;width:160px"),
+    7: botband,
+    12: img("hearts-b.svg", "right:130px;bottom:6px;width:100px"),
+    16: img("hearts-b.svg", "left:64px;bottom:8px;width:110px"),
+    20: botband + img("hearts-b.svg", "right:90px;top:585px;width:140px") + img("heart-loop.svg", "left:64px;top:600px;width:240px")
+  };
+  const artFor = (n) => LOUD.includes(n) ? band + margins + (ART[n] || "") : (CALM[n] || "");
+
+  D.slides.forEach((sl, i) => { if (sl.type === "persona") sl.stamp = i === 8 ? "maya" : "daniel"; });
 
   const deck = document.getElementById("deck");
   deck.innerHTML = D.slides.map((s, i) => {
     const n = i + 1;
     const body = s.section
       ? `<div class="section">${rich(s.section)}</div>${s.illustrative ? '<div class="tag">Illustrative example</div>' : ""}
-         <h2 class="headline">${rich(s.headline)}</h2><div class="rule"></div><div class="body">${L[s.type](s)}</div>`
+         <h2 class="headline">${rich(s.headline)}</h2>${s.type === "bibliography" ? '<div class="rule"></div>' : '<img class="flourish" src="art/heart-underline.svg" alt="" aria-hidden="true">'}<div class="body">${L[s.type](s)}</div>`
       : s.type === "toc"
-        ? `<div class="section"></div><h2 class="headline">${rich(s.headline)}</h2><div class="rule"></div><div class="body">${L.toc(s)}</div>`
+        ? `<div class="section"></div><h2 class="headline">${rich(s.headline)}</h2>${s.type === "bibliography" ? '<div class="rule"></div>' : '<img class="flourish" src="art/heart-underline.svg" alt="" aria-hidden="true">'}<div class="body">${L.toc(s)}</div>`
         : L[s.type](s);
     return `<section class="slide ${s.type}" id="s${n}" aria-label="Slide ${n}">${artFor(n)}${body}${n > 1 ? `<div class="num">${n}</div>` : ""}</section>`;
   }).join("");
@@ -199,7 +210,7 @@
     const hex2rgb = (h) => { const x = parseInt(h.slice(1), 16); return `rgb(${x >> 16}, ${(x >> 8) & 255}, ${x & 255})`; };
     const RED = hex2rgb(rgb("--red")), CREAM = hex2rgb(rgb("--cream"));
     slides.forEach((sl, i) => {
-      const decos = [...sl.querySelectorAll(".deco")].map((d) => d.getBoundingClientRect());
+      const decos = [...sl.querySelectorAll(".deco, .flourish")].map((d) => d.getBoundingClientRect());
       const walker = document.createTreeWalker(sl, NodeFilter.SHOW_TEXT);
       let t;
       while ((t = walker.nextNode())) {

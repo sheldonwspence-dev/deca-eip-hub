@@ -1,6 +1,6 @@
 # Status
 
-Last updated: 2026-12-06, afternoon, by Claude Code: final content pass (slide 4/5/6/9/18 edits, larger type on calm slides, six-turn video run-of-show)
+Last updated: 2026-12-06, afternoon, by Claude Code: visual pass (new illustrations as large stamps, heart band, heart-loop underline, corner hearts)
 
 ## Deadlines
 
@@ -61,6 +61,8 @@ Updated Sunday 2pm, after his HUB UPDATE.
 - Wasserman research: S13 verified (hedged "almost two-thirds" quote); the 65% figure (S14) is unverified and stays off slides.
 
 - Final content pass (Dec 6): Advik's own slide 4 lines; new lines on slides 5, 6, 9 and 18; slide 2 "INNOVATION PLAN" in bold sans; larger type on slides 5, 7, 8, 11, 12 and 16; video beats merged into six 40-second turns (4:00); NORTH_STAR line added (never criticize venture capital). PDF re-exported (20 pages), fallback .pptx synced.
+
+- Visual pass (Dec 6): eight illustrations from Advik's ChatGPT set turned into perforated stamps (web/art/stamp-*.webp, built by tools/make_photos.py; full-size originals are gitignored in tools/art-originals/). Placed large on slides 1, 9, 10, 13, 14 (three stages), 15 and 18. Loud slides got a soft heart band across the top; every content slide got the heart-loop flourish under its headline; calm slides got hearts in empty corners or a bottom band (slides 5, 7, 20). No wording changed. PDF re-exported: 20 pages, 9.0 MB, self-check passes. Fallback .pptx not rebuilt (it has no art).
 
 ## In progress (with owner)
 

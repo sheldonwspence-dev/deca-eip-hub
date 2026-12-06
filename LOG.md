@@ -97,3 +97,8 @@ Format:
 - Asked: Record the direction for state and ICDC.
 - Produced: "State and ICDC direction" in deck/after-districts.md: AI-noise opening, more personal lead, position against competitors (never VCs), and ideas for using the website live.
 - Files: [deck/after-districts.md](deck/after-districts.md)
+
+### 2026-12-06 — Sheldon — Claude Code
+- Asked: Visual pass only: use the eight new illustrations, add decorative art, fill the bottom of slides 5 and 7.
+- Produced: Looked at all eight images; none has text or looks romantic, so none skipped. The file numbers did not match the order in the prompt (gpt1 is the whiteboard, gpt2 Daniel, gpt3 the farmer, gpt4 the handshake, gpt5 the celebration, gpt6 the pair, gpt7 Maya, gpt8 the mentor), so I matched them by what they show. Resized to 1100 px wide, set in perforated stamps, saved as WebP (about 60-130 KB each). Used large on slides 1, 9, 10, 13, 14, 15, 18 (slide 18 uses the celebration image, as does stage 3 on 14). Slide layouts rearranged to make room; no text shrunk below 19 px. New art: hearts-band.svg (top border on loud slides), heart-underline.svg (flourish under headlines), corner hearts on calm slides, a bottom heart band on 5, 7 and 20. No wording changed. PDF 9.0 MB, 20 pages viewed, self-check passes. Fallback .pptx untouched.
+- Files: [web/](web/), [tools/make_photos.py](tools/make_photos.py), [tools/make_art.py](tools/make_art.py), [deck/ACSSpartners-district-deck.pdf](deck/ACSSpartners-district-deck.pdf)
