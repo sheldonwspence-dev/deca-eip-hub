@@ -266,3 +266,51 @@ table.cmp td { padding: 13px 14px; }
 .ask .row.three .askbox h3 { font-size: 34px; }
 .deco[src$="hearts-band.svg"] { opacity: .8; }
 .bigstat .hero .v { margin-top: 36px; }
+
+/* ---------- added Dec 6: rubric lines ---------- */
+.toc-list small { display: block; font-size: var(--size-min); color: var(--muted); font-weight: 400; line-height: 1.25; }
+.toc-list { width: 880px; gap: 8px; font-size: 26px; }
+.toc-list div { align-items: flex-end; }
+.relevance, .matters, .solves, .feasible, .vp { font-size: var(--size-body); font-weight: 700; }
+.relevance, .matters { border-left: 5px solid var(--heart); padding-left: 16px; }
+.solves { color: var(--heart); }
+.feasible { background: var(--panel); border-radius: var(--radius); padding: 12px 20px; }
+.vp { font-size: 26px; max-width: 1060px; border-left: 5px solid var(--accent); padding-left: 16px; }
+
+/* ---------- fit pass for the rubric lines ---------- */
+.summary .intro { font-size: 22px; }
+.summary .statement { font-size: 28px; }
+.summary .srow { font-size: 21px; padding: 8px 0; grid-template-columns: 230px 1fr; }
+.summary .srow h3 { font-size: 23px; }
+.summary .srow:last-child { padding: 10px 20px; }
+.summary .body { gap: 10px; }
+.gap .grow-rows { font-size: 22px; gap: 10px; }
+.gap .label { font-size: 24px; }
+.gap .banner { font-size: 24px; padding: 14px 22px; }
+.gap .evidence { font-size: 19px; }
+.persona .card { font-size: 20px; }
+.persona .grow.wrap .stamp.float { width: 340px; }
+.persona dl dd { margin-bottom: 5px; }
+.nots .lead { font-size: 28px; }
+.nots .not, .nots .three .panel { font-size: 20px; padding: 12px 18px; }
+.nots .three .panel h3, .nots .not h3 { font-size: 24px; }
+.nots .body { gap: 14px; }
+.vp { font-size: 22px; }
+table.cmp { font-size: 20px; }
+table.cmp td { padding: 8px 12px; }
+table.cmp th { padding: 8px 12px; font-size: 21px; }
+.table .body { gap: 12px; }
+.flow .lanes { gap: 12px; }
+.flow .node { font-size: 20px; padding: 10px 12px; }
+.flow .ltext { font-size: 19px; }
+.flow .outline { font-size: 21px; padding: 12px 20px; }
+.flow .rtag { font-size: 26px; }
+.feasible { font-size: 21px; }
+.coaches .row.top .stamp { width: 240px; }
+.ask .row.three .stamp { width: 290px; }
+.ask .row.three .askbox { padding: 12px 20px; }
+.ask .row.three .askbox h3 { font-size: 30px; }
+.summary .srow { padding: 6px 0; }
+.summary .srow:last-child { padding: 8px 20px; }
+.summary .intro { font-size: 21px; }
+.summary .statement { font-size: 26px; }

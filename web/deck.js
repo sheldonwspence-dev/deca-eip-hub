@@ -15,6 +15,7 @@
   const rich = (s) => esc(s).replace(/\*([^*]+)\*/g, "<em>$1</em>");
   const P = (s, cls) => `<p${cls ? ` class="${cls}"` : ""}>${rich(s)}</p>`;
   const bullets = (a) => `<ul class="bullets">${a.map((t) => `<li>${rich(t)}</li>`).join("")}</ul>`;
+  const solves = (s) => (s.solves ? `<div class="solves">${rich(s.solves)}</div>` : "");
   const story = (s) => (s ? `<div class="story">${rich(s)}</div>` : "");
 
   // in-flow stamp picture (art/stamp-<name>.webp, made by tools/make_photos.py)
@@ -31,7 +32,7 @@
       <div class="school">${s.school.map(rich).join("<br>")}</div>
       <div class="people">${rich(s.people)}</div>
       <div class="date">${rich(s.date)}</div>`,
-    toc: (s) => `<div class="toc-list">${s.items.map(([n, p]) => `<div><span>${rich(n)}</span><b>${p}</b></div>`).join("")}</div>`,
+    toc: (s) => `<div class="toc-list">${s.items.map(([n, p, parts]) => `<div><span>${rich(n)}${parts ? `<small>${rich(parts)}</small>` : ""}</span><b>${p}</b></div>`).join("")}</div>`,
     team: (s) => `
       <div class="halves">${s.founders.map((f) => `
         <div class="half panel"><h3>${rich(f.name)}</h3><div class="role">${rich(f.role)}</div>${bullets(f.lines)}</div>`).join("")}
@@ -52,6 +53,7 @@
     gap: (s) => `
       <div class="grow-rows">${s.rows.map(([l, t]) => `<div class="g"><div class="label">${rich(l)}</div><div>${rich(t)}</div></div>`).join("")}</div>
       ${s.evidence ? `<div class="evidence">${rich(s.evidence)}</div>` : ""}
+      ${s.relevance ? `<div class="relevance">${rich(s.relevance)}</div>` : ""}
       <div class="banner">${rich(s.banner)}</div>`,
     persona: (s) => `
       <div class="row">
@@ -60,6 +62,7 @@
         <div class="grow wrap">${stamp(s.stamp, "float", "")}<h3>${rich(s.segment)}</h3>${bullets(s.bullets)}</div>
       </div>`,
     nots: (s) => `
+      ${s.statement ? `<div class="vp">${rich(s.statement)}</div>` : ""}
       <div class="three">${s.nots.map(([h, t]) => `<div class="not"><h3>${rich(h)}</h3>${P(t)}</div>`).join("")}</div>
       <div class="lead">${rich(s.lead)}</div>
       <div class="three">${s.yes.map(([h, t]) => `<div class="panel"><h3>${rich(h)}</h3>${P(t)}</div>`).join("")}</div>`,
@@ -67,23 +70,24 @@
       <table class="cmp"><thead><tr>${s.columns.map((c) => `<th>${rich(c)}</th>`).join("")}</tr></thead><tbody>
       ${s.rows.map((r, i) => `<tr${s.highlightLast && i === s.rows.length - 1 ? ' class="mine"' : ""}>${r.map((c) =>
         typeof c === "object" ? `<td colspan="${c.span}">${rich(c.text)}</td>` : `<td>${rich(c)}</td>`).join("")}</tr>`).join("")}
-      </tbody></table>${P(s.note, "note")}`,
+      </tbody></table>${s.matters ? `<div class="matters">${rich(s.matters)}</div>` : ""}${P(s.note, "note")}`,
     path: (s) => `
       <div class="steps">${s.steps.map(([h, t], i) => `<div class="step"><div class="dot">${i + 1}</div><h3>${rich(h)}</h3>${P(t)}</div>`).join("")}</div>
-      <div class="row lower"><div class="grow">${P(s.note, "note")}${story(s.story)}</div>${stamp("handshake", "tiltr")}</div>`,
+      <div class="row lower"><div class="grow">${P(s.note, "note")}${story(s.story)}${solves(s)}</div>${stamp("handshake", "tiltr")}</div>`,
     ladder: (s) => `
-      <div class="rungs">${s.stages.map((g, i) => `<div class="rung">${stamp(["whiteboard", "farmer", "party"][i], i % 2 ? "tiltr" : "", `width:${272 + 16 * i}px`)}<h3>${rich(g.name)}</h3><div class="amt">${rich(g.amount)}</div>
+      <div class="rungs">${s.stages.map((g, i) => `<div class="rung">${stamp(["whiteboard", "farmer", "party"][i], i % 2 ? "tiltr" : "", `width:${196 + 12 * i}px`)}<h3>${rich(g.name)}</h3><div class="amt">${rich(g.amount)}</div>
         <div class="test">${rich(g.test)}</div><div class="eq">${rich(g.equity)}</div></div>`).join("")}</div>
-      ${P(s.note, "note")}${story(s.story)}`,
+      ${P(s.note, "note")}${story(s.story)}${solves(s)}`,
     coaches: (s) => `
       <div class="row top"><div class="grow"><div class="quote">${rich(s.quote)}</div>
         ${(s.evidence || []).map((t) => `<div class="evidence">${rich(t)}</div>`).join("")}</div>${stamp("mentor", "")}</div>
       <div class="four">${s.items.map(([h, t]) => `<div class="panel"><h3>${rich(h)}</h3>${P(t)}</div>`).join("")}</div>
-      ${story(s.story)}`,
+      ${story(s.story)}${solves(s)}`,
     flow: (s) => `
       <div class="lanes">${s.roles.map((r, i) => `<div class="lane"><div class="rtag">${rich(r.tag)}</div>
         <div class="node${i === 2 ? " light" : ""}">${rich(r.from)}</div><div class="arrow"></div>
         <div class="node light">${rich(r.to)}</div><div class="ltext">${rich(r.text)}</div></div>`).join("")}</div>
+      ${s.feasible ? `<div class="feasible">${rich(s.feasible)}</div>` : ""}
       <div class="outline">${rich(s.note)}</div>`,
     impact: (s) => `
       <div class="row">
@@ -113,18 +117,16 @@
     1: img("stamp-pair.webp", "left:742px;top:150px;width:480px", "stamp tiltr") + img("hearts-a.svg", "right:70px;top:36px;width:170px") +
        img("hearts-b.svg", "left:780px;bottom:46px;width:130px") + img("heart-loop.svg", "left:640px;top:84px;width:200px"),
     4: img("heart-loop.svg", "right:110px;bottom:6px;width:170px"),
-    11: img("heart-loop.svg", "right:110px;bottom:6px;width:170px")
+    11: img("hearts-b.svg", "right:70px;top:28px;width:100px")
   };
   // Calm slides: a few hearts or a soft band in an empty corner, never behind text.
   // Stamps with Maya or Daniel go only where the "Illustrative example" tag already is.
   const CALM = {
     2: img("hearts-a.svg", "right:70px;top:36px;width:170px") + img("hearts-b.svg", "left:70px;bottom:60px;width:130px"),
-    3: img("hearts-a.svg", "right:90px;top:200px;width:300px") + img("heart-loop.svg", "right:100px;top:420px;width:260px"),
+    3: img("hearts-a.svg", "right:70px;top:36px;width:170px") + img("hearts-b.svg", "right:80px;bottom:60px;width:130px"),
     5: botband,
     6: img("hearts-b.svg", "left:800px;top:476px;width:160px"),
     7: botband,
-    12: img("hearts-b.svg", "right:130px;bottom:6px;width:100px"),
-    16: img("hearts-b.svg", "left:64px;bottom:8px;width:110px"),
     20: botband + img("hearts-b.svg", "right:90px;top:585px;width:140px") + img("heart-loop.svg", "left:64px;top:600px;width:240px")
   };
   const artFor = (n) => LOUD.includes(n) ? band + margins + (ART[n] || "") : (CALM[n] || "");

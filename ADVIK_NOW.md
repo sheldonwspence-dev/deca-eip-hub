@@ -16,7 +16,7 @@ Last updated: 2026-12-06, 2pm, by Sheldon (Claude chat). Full rules: [NORTH_STAR
 
 ## Your tasks (updated Sunday Dec 6, 2pm)
 
-a. **Design notes and cold read, from the PDF.** (The PDF now has your illustrations as stamps on slides 1, 9, 10, 13, 14, 15 and 18, so your notes can cover how they look in place.) The live site won't open in ChatGPT, so download [deck/ACSSpartners-district-deck.pdf](deck/ACSSpartners-district-deck.pdf) from GitHub and upload it to ChatGPT. Send one HUB UPDATE with:
+a. **Design notes and cold read, from the PDF.** (Updated Dec 6, later: the deck now carries the rubric words in the small section labels and in new lines on slides 3, 5, 8-16 and 18; read those against the five scored rubric rows too and say if any rubric point is still not visible.) (The PDF now has your illustrations as stamps on slides 1, 9, 10, 13, 14, 15 and 18, so your notes can cover how they look in place.) The live site won't open in ChatGPT, so download [deck/ACSSpartners-district-deck.pdf](deck/ACSSpartners-district-deck.pdf) from GitHub and upload it to ChatGPT. Send one HUB UPDATE with:
    - up to 10 design notes by slide number (colors, fonts, spacing, art, empty space);
    - every typo, confusing line or unfinished-looking spot by slide number, read as a judge who has never heard of us.
 

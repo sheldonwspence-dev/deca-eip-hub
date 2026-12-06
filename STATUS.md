@@ -1,6 +1,6 @@
 # Status
 
-Last updated: 2026-12-06, afternoon, by Claude Code: visual pass (new illustrations as large stamps, heart band, heart-loop underline, corner hearts)
+Last updated: 2026-12-06, afternoon, by Claude Code: rubric pass (every scored rubric point now visible on the slides)
 
 ## Deadlines
 
@@ -63,6 +63,8 @@ Updated Sunday 2pm, after his HUB UPDATE.
 - Final content pass (Dec 6): Advik's own slide 4 lines; new lines on slides 5, 6, 9 and 18; slide 2 "INNOVATION PLAN" in bold sans; larger type on slides 5, 7, 8, 11, 12 and 16; video beats merged into six 40-second turns (4:00); NORTH_STAR line added (never criticize venture capital). PDF re-exported (20 pages), fallback .pptx synced.
 
 - Visual pass (Dec 6): eight illustrations from Advik's ChatGPT set turned into perforated stamps (web/art/stamp-*.webp, built by tools/make_photos.py; full-size originals are gitignored in tools/art-originals/). Placed large on slides 1, 9, 10, 13, 14 (three stages), 15 and 18. Loud slides got a soft heart band across the top; every content slide got the heart-loop flourish under its headline; calm slides got hearts in empty corners or a bottom band (slides 5, 7, 20). No wording changed. PDF re-exported: 20 pages, 9.0 MB, self-check passes. Fallback .pptx not rebuilt (it has no art).
+
+- Rubric pass (Dec 6): section labels now carry the rubric words; slide 3 lists each section's parts; slide 5 rows are idea, customers, problem, why it's worth pursuing, ask; slide 8 Root cause and Relevance; Maya and Daniel cards use Needs, Behaviors, Challenges plus a "Why we chose this segment" bullet; slide 11 value-proposition statement; slide 12 "Why it matters"; slides 13-15 "Solves / Supports our promise"; slide 16 feasibility; slide 18 evidence bullet. Trimmed: the "How we earn" row on slide 5, the Wants/Has/Lacks rows on both persona cards, and the "Why a matchmaker:" lead-in on slide 8. Slide 18's evidence bullet carries citations (NCSES, 2026; Peng et al., 2023; FAO, 2026b), all already in the bibliography. PDF 6.9 MB, self-check passes, fallback .pptx text synced. deck/video-beats.md untouched (video already recorded).
 
 ## In progress (with owner)
 
