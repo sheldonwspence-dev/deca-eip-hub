@@ -85,6 +85,7 @@ VII. Bibliography: 19. VIII. Appendix: 20 How we got to $2.0M.
 - Arranged-marriage example: FreeFlow's Venture Studio (S15) replaces Pioneer Square Labs on slides 8, 11 and 12 and in the bibliography. MIT's IPIA & Ownership page (S16) is the MIT source on slide 13.
 - The bibliography slide is full at 15 entries. A new source may only replace an old one. S53 stays off the deck.
 - Live site: https://deca-eip-hub.vercel.app
+- Never criticize venture capital on a slide or on camera; the judge plays a VC. Our claim is that we make founders investable.
 - Look (restyle): a playful red-and-cream "dating" feel, original artwork only, no photos, nothing copied or traced from any template.
   - Palette: warm cream background, one strong red, a deeper brick red for hearts, dark warm ink for body text. Body text is never red.
   - Type: headlines in Playfair Display heavy italic (open license, bundled in web/fonts); body in Source Sans 3. No handwriting font.

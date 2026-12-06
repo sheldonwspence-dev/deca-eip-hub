@@ -82,3 +82,13 @@ Format:
 - Asked: Save Advik's update and check the repo.
 - Produced: STATUS.md and ADVIK_NOW.md updated: design notes and cold read now run from the PDF; the form check moved to Sheldon.
 - Files: [STATUS.md](STATUS.md), [ADVIK_NOW.md](ADVIK_NOW.md)
+
+### 2026-12-06 — Advik — ChatGPT (relayed by Sheldon)
+- Asked: Review STATUS.md, complete the assigned tasks.
+- Produced: Slide 4 credentials, 12-beat video run-of-show, recording-location advice. Could not find the submission form or open the live site.
+- Files: [outputs/advik/2026-12-06-tasks-form-credentials-runofshow.md](outputs/advik/2026-12-06-tasks-form-credentials-runofshow.md)
+
+### 2026-12-06 — Sheldon — Claude Code
+- Asked: Final content pass before submission (NORTH_STAR line cleared).
+- Produced: Slide 4 Advik lines (his own edit). New lines on slides 5, 6, 9 and 18. Slide 2 headline in bold sans. Larger type and spacing on slides 5, 7, 8, 11, 12, 16 (no words added). video-beats.md: new opening, slide 18 lines, 12 beats merged into six turns with times. NORTH_STAR.md: one line added. PDF exported and all 20 pages viewed; self-check passes. Fallback .pptx text synced (no overflow). No new sources.
+- Files: [web/content.js](web/content.js), [web/deck.css](web/deck.css), [web/deck.js](web/deck.js), [deck/video-beats.md](deck/video-beats.md), [NORTH_STAR.md](NORTH_STAR.md), [deck/](deck/)

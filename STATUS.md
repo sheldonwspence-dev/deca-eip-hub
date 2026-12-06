@@ -1,6 +1,6 @@
 # Status
 
-Last updated: 2026-12-06, 2pm, by Sheldon (Claude chat): saved Advik's task update; two of his tasks are blocked and reassigned
+Last updated: 2026-12-06, afternoon, by Claude Code: final content pass (slide 4/5/6/9/18 edits, larger type on calm slides, six-turn video run-of-show)
 
 ## Deadlines
 
@@ -59,6 +59,8 @@ Updated Sunday 2pm, after his HUB UPDATE.
 - Red-and-cream restyle (Dec 5): Playfair Display italic headlines (OFL, bundled), original SVG art (hearts, stamps, heart loop, oval, Maya and Daniel figures) in web/art/ from tools/make_art.py. Self-check now also fails on art behind text, red body text and small cream text. PDF exported: 20 pages, 0.6 MB, all checks pass. Fallback .pptx rebuilt with the new text (no overflow).
 - Vercel connected, root directory `web`. The first deployments ran before that setting, so they show a 404 until the next deploy.
 - Wasserman research: S13 verified (hedged "almost two-thirds" quote); the 65% figure (S14) is unverified and stays off slides.
+
+- Final content pass (Dec 6): Advik's own slide 4 lines; new lines on slides 5, 6, 9 and 18; slide 2 "INNOVATION PLAN" in bold sans; larger type on slides 5, 7, 8, 11, 12 and 16; video beats merged into six 40-second turns (4:00); NORTH_STAR line added (never criticize venture capital). PDF re-exported (20 pages), fallback .pptx synced.
 
 ## In progress (with owner)
 

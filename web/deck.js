@@ -35,6 +35,7 @@
       </div>
       <div class="footer">${rich(s.footer)}</div>`,
     summary: (s) => `
+      ${s.intro ? `<div class="intro">${rich(s.intro)}</div>` : ""}
       <div class="statement">${rich(s.statement)}</div>
       <div>${s.rows.map(([h, t]) => `<div class="srow"><h3>${rich(h)}</h3><div>${rich(t)}</div></div>`).join("")}</div>`,
     bigstat: (s) => `
@@ -89,6 +90,7 @@
       <div class="row" style="flex:none;align-items:center"><div class="grow note">${rich(s.caveat)}</div><div class="closer">${rich(s.closer)}</div></div>`,
     ask: (s) => `
       <div class="story">${rich(s.story)}</div>
+      ${s.pitch ? `<div class="pitch">${rich(s.pitch)}</div>` : ""}
       <div class="row"><div class="grow">${bullets(s.bullets)}</div><div class="askbox"><h3>Our ask</h3>${P(s.ask)}</div></div>`,
     bibliography: (s) => `<div class="bib">${s.entries.map((e) => P(e)).join("")}</div>`,
     money: (s) => `
@@ -113,7 +115,7 @@
     13: img("stamp-handshake.svg", "right:80px;bottom:52px;width:170px", "stamp right"),
     14: img("stamp-laptop.svg", "left:200px;top:158px;width:122px", "stamp"),
     15: img("heart-loop.svg", "right:66px;bottom:44px;width:200px"),
-    18: img("stamp-pair.svg", "right:80px;bottom:52px;width:150px", "stamp right")
+    18: img("stamp-pair.svg", "left:300px;bottom:44px;width:150px", "stamp right")
   };
   const artFor = (n) => LOUD.includes(n) ? margins + (ART[n] || "")
     : CALM_NO_ART.includes(n) ? "" : img("heart-loop.svg", "left:64px;bottom:10px;width:90px;opacity:.9");

@@ -45,16 +45,18 @@ window.DECK = {
           "Built a network of software engineers, AI researchers and aspiring technical founders.",
           "Leads builder recruiting, vetting and technical feasibility."] },
         { name: "Advik Chaudhary", role: "Co-founder: Research & Experts", lines: [
-          "Spent three years at a university innovation office, helping doctoral researchers turn their findings into ventures.",
-          "Built a network of PhD candidates and recent doctoral graduates across fields.",
-          "Leads expert recruiting and research opportunity assessment."] }
+          "Worked at a university innovation office, helping doctoral researchers evaluate the commercial potential of their research.",
+          "Built a network of PhD candidates, recent doctoral graduates and researchers across disciplines.",
+          "Leads expert recruiting, research opportunity assessment and founder matching."] }
       ],
       footer: "One of us brings the builders, the other brings the experts, and both of us bring the investors. We are the kind of match we make."
     },
     /* 5 */ {
       type: "summary", section: "I. Overview",
       headline: "ACSSpartners in one slide",
-      statement: "We are the matchmaker for expert founders and AI builders.",
+      intro: "AI tools are everywhere. The people who know which problems are worth solving mostly can't build with them, and the people who can build are short on problems worth solving.",
+    intro: "AI tools are everywhere. The people who know which problems are worth solving mostly can't build with them, and the people who can build are short on problems worth solving.",
+    statement: "We are the matchmaker for expert founders and AI builders.",
       rows: [
         ["What we do", "A domain expert, such as a new PhD, brings a company idea. We match them with an AI builder who can build it, fund the pair in three milestone stages, and coach them through the hard parts."],
         ["How we earn", "We take equity in every company we match, so we only win when the match lasts. A dating app makes money while people keep swiping; we make money when the company the pair builds succeeds."],
@@ -69,7 +71,7 @@ window.DECK = {
         { value: "30%", text: "of new science and engineering doctorates had no job or postdoc commitment when surveyed at graduation in 2024 (NCSES, 2026)." },
         { value: "1 in 8", text: "engineering PhD graduates attains a tenure-track faculty job, on average (Roy et al., 2024)." }
       ],
-      story: "Maya's lab has three graduating PhDs and one faculty opening. Her fieldwork showed farmers losing yield to soil they don't fully understand. She knows the problem from the inside. What she lacks is a partner who can build software, and the money to start."
+      story: "Maya's lab has three graduating PhDs and one faculty opening. Her fieldwork showed farmers losing yield to soil they don't fully understand. She knows the problem from the inside. What she lacks is a partner who can build software, and the money to start. Investors she talks to all say the same thing: come back when you have a team."
     },
     /* 7 */ {
       type: "statrows", section: "II. Business Opportunity", illustrative: true,
@@ -98,6 +100,7 @@ window.DECK = {
       person: { name: "Dr. Maya Okafor", rows: [
         ["Who", "New PhD in soil science"],
         ["Wants", "To build a company instead of taking a postdoc"],
+        ["Why", "She grew up around farms that lost harvests to worn-out soil, and she wants fewer families to go hungry when that happens."],
         ["Has", "A real problem she studied for years: farmers losing yield to their soil"],
         ["Lacks", "A builder, funding and the AI skills to build software"]] },
       segment: "Segment 1: domain experts",
@@ -217,6 +220,7 @@ window.DECK = {
     /* 18 */ {
       type: "ask", section: "VI. Conclusion", illustrative: true,
       headline: "The ask: help us make the first ten matches",
+      pitch: "Investors can't back Maya on an idea alone. We back her before she's investable, and get her there. Patient with the people. Strict with the money.",
       story: "Maya had the idea. Daniel had the skills. Neither could start alone. Matched, funded and coached, they took Soilgrowth from a first demo to its first paying customers.",
       bullets: [
         "Experts are leaving academia with ideas, and AI now lets a pair of founders build fast.",

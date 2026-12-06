@@ -20,9 +20,9 @@ a. **Design notes and cold read, from the PDF.** The live site won't open in Cha
    - up to 10 design notes by slide number (colors, fonts, spacing, art, empty space);
    - every typo, confusing line or unfinished-looking spot by slide number, read as a judge who has never heard of us.
 
-b. **Record the video with Sheldon.** Your run-of-show is saved; Sheldon is merging it into fewer, longer turns.
+b. **Record the video with Sheldon.** Your run-of-show is saved; Sheldon merged it into six 40-second turns (three each, 4:00 total); see [deck/video-beats.md](deck/video-beats.md). Rehearse your three turns: 0:40–1:20, 2:00–2:40 and 3:20–4:00.
 
-Done: your slide 4 lines (Sheldon applies them) and the run-of-show. The submission form check moved to Sheldon, because the link is in Canvas.
+Done: your slide 4 lines (applied on slide 4) and the run-of-show. The submission form check moved to Sheldon, because the link is in Canvas.
 
 ## Rules for ChatGPT
 

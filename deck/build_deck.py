@@ -106,9 +106,9 @@ def s04(d):
         B("Leads builder recruiting, vetting and technical feasibility.", 17),
     ])
     card(d, s, 6.75, 2.1, 5.95, 3.9, "Advik Chaudhary, Co-founder: Research & Experts", [
-        B("Spent three years at a university innovation office, helping doctoral researchers turn their findings into ventures.", 17),
-        B("Built a network of PhD candidates and recent doctoral graduates across fields.", 17),
-        B("Leads expert recruiting and research opportunity assessment.", 17),
+        B("Worked at a university innovation office, helping doctoral researchers evaluate the commercial potential of their research.", 17),
+        B("Built a network of PhD candidates, recent doctoral graduates and researchers across disciplines.", 17),
+        B("Leads expert recruiting, research opportunity assessment and founder matching.", 17),
     ])
     d.box(s, 0.6, 6.15, 11.2, 0.75, [P("One of us brings the builders, the other brings the experts, and both of us bring the investors. "
                                        "We are the kind of match we make.", 18, bold=True, color=ACCENT, space_after=0)])
@@ -117,15 +117,16 @@ def s04(d):
 def s05(d):
     s = d.new_slide()
     frame(d, s, "I. Overview", "ACSSpartners in one slide: the matchmaker for expert founders and AI builders")
-    card(d, s, 0.6, 2.1, 3.9, 4.6, "What we do", [
+    d.box(s, 0.6, 1.95, 12.1, 0.95, [P("AI tools are everywhere. The people who know which problems are worth solving mostly can't build with them, and the people who can build are short on problems worth solving.", 18, bold=True, space_after=0)])
+    card(d, s, 0.6, 3.0, 3.9, 3.85, "What we do", [
         "A domain expert, such as a new PhD, brings a company idea.",
         "We match them with an AI builder who can build it, fund the pair in three milestone stages, and coach them through the hard parts.",
     ])
-    card(d, s, 4.7, 2.1, 3.9, 4.6, "How we earn", [
+    card(d, s, 4.7, 3.0, 3.9, 3.85, "How we earn", [
         "We take equity in every company we match, so we only win when the match lasts.",
         "A dating app makes money while people keep swiping. We make money when the company the pair builds succeeds.",
     ])
-    card(d, s, 8.8, 2.1, 3.9, 4.6, "The ask", [
+    card(d, s, 8.8, 3.0, 3.9, 3.85, "The ask", [
         "Your firm invests $2.0M in ACSSpartners to fund a first cohort of 10 matched pairs over 18 months.",
         "In return: equity in the studio and first pick on each matched company's next round.",
     ], fill=None)
@@ -145,7 +146,7 @@ def s06(d):
     d.box(s, 0.6, 5.05, 12.1, 1.8, [
         P("Maya's story: her lab has three graduating PhDs and one faculty opening. Her fieldwork showed farmers losing yield "
           "to soil they don't fully understand. She knows the problem from the inside. What she lacks is a partner who can "
-          "build software, and the money to start.", 17, space_after=0)], line=ACCENT, shape="round")
+          "build software, and the money to start. Investors she talks to all say the same thing: come back when you have a team.", 17, space_after=0)], line=ACCENT, shape="round")
 
 
 def s07(d):
@@ -163,19 +164,20 @@ def s07(d):
 
 
 def persona(d, s, x, y, w, h, name, rows):
-    paras = [P(name, 22, bold=True, color=ACCENT, space_after=8)]
+    paras = [P(name, 22, bold=True, color=ACCENT, space_after=5)]
     for k, v in rows:
         paras.append(P(k, 15, bold=True, color=GREY, space_after=0))
-        paras.append(P(v, 17, space_after=8))
+        paras.append(P(v, 16, space_after=5))
     d.box(s, x, y, w, h, paras, fill=TINT, shape="round")
 
 
 def s09(d):
     s = d.new_slide()
     frame(d, s, "III. Customer Segments", "Meet Maya: side one of the match, domain experts", illustrative=True)
-    persona(d, s, 0.6, 2.1, 4.6, 4.75, "Dr. Maya Okafor", [
+    persona(d, s, 0.6, 2.0, 4.9, 4.9, "Dr. Maya Okafor", [
         ("Who", "New PhD in soil science"),
         ("Wants", "To build a company instead of taking a postdoc"),
+        ("Why", "She grew up around farms that lost harvests to worn-out soil, and she wants fewer families to go hungry when that happens."),
         ("Has", "A real problem she studied for years: farmers losing yield to their soil"),
         ("Lacks", "A builder, funding and the AI skills to build software"),
     ])
@@ -284,12 +286,13 @@ def s18(d):
     frame(d, s, "VI. Conclusion", "The ask: help us make the first ten matches", illustrative=True)
     d.box(s, 0.6, 2.05, 12.1, 0.9, [P("Maya had the idea. Daniel had the skills. Neither could start alone. Matched, funded and coached, they "
                                       "took Soilgrowth from a first demo to its first paying customers.", 18, space_after=0)])
-    d.box(s, 0.6, 3.05, 7.4, 3.8, [
+    d.box(s, 0.6, 3.0, 12.1, 0.8, [P("Investors can't back Maya on an idea alone. We back her before she's investable, and get her there. Patient with the people. Strict with the money.", 18, bold=True, space_after=0)], fill=TINT, shape="round", anchor="middle")
+    d.box(s, 0.6, 3.95, 7.4, 2.9, [
         B("Experts are leaving academia with ideas, and AI now lets a pair of founders build fast.", 17),
         B("ACSSpartners starts with the expert, recruits the AI builder, funds only the pairs that hit milestones, and coaches them through the hard parts.", 17),
         B("We only win when the match lasts.", 17),
     ])
-    d.box(s, 8.2, 3.05, 4.5, 3.8, [
+    d.box(s, 8.2, 3.95, 4.5, 2.9, [
         P("Our ask", 20, bold=True, color=WHITE),
         P("Your firm invests $2.0M in ACSSpartners: a first cohort of 10 matched pairs over 18 months, with first pick on each matched company's next round.", 18, color=WHITE, space_after=0)],
           fill=ACCENT, shape="round")

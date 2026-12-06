@@ -60,7 +60,7 @@ em { font-style: italic; }
 
 /* ---------- 2 title (calm) ---------- */
 .slide.title { justify-content: center; align-items: center; text-align: center; }
-.title .kicker { font-family: var(--font-display); font-style: italic; font-weight: var(--display-weight); font-size: 64px; color: var(--accent); }
+.title .kicker { font-family: var(--font); font-style: normal; font-weight: 700; font-size: 64px; letter-spacing: .06em; color: var(--accent); }
 .title .name { font-size: 30px; font-weight: 700; margin-top: 8px; }
 .title .school { font-size: 28px; margin-top: 40px; line-height: 1.35; }
 .title .people { font-size: 28px; font-weight: 700; margin-top: 24px; }
@@ -200,3 +200,36 @@ body.all { overflow: auto; }
 body.all #stage { position: static; display: block; }
 body.all #deck { transform: none !important; height: auto; }
 body.all .slide { display: flex; position: relative; margin-bottom: 20px; }
+
+/* ---------- added Dec 6: new lines, and fuller layouts for the calm text slides ---------- */
+.intro { font-size: var(--size-lead); font-weight: 600; border-left: 5px solid var(--accent); padding-left: 16px; }
+.pitch { font-size: var(--size-lead); font-weight: 700; background: var(--panel-strong); border-radius: var(--radius); padding: 12px 20px; max-width: 900px; }
+.slide.summary .body, .slide.statrows .body, .slide.gap .body, .slide.nots .body, .slide.table .body, .slide.flow .body { justify-content: space-evenly; }
+.summary .intro { font-size: 24px; }
+.summary .statement { font-size: 34px; }
+.summary .srow { font-size: 24px; padding: 14px 0; grid-template-columns: 220px 1fr; }
+.summary .srow h3 { font-size: 26px; }
+.summary .srow:last-child { padding: 14px 24px; }
+.statrows .srow { font-size: 24px; grid-template-columns: 230px 1fr; padding-bottom: 18px; }
+.statrows .srow h3 { font-size: 28px; }
+.statrows .v { font-size: 76px; }
+.statrows .story { font-size: 24px; }
+.gap .grow-rows { gap: 22px; font-size: 24px; }
+.gap .grow-rows .g { grid-template-columns: 270px 1fr; }
+.gap .label { font-size: 28px; }
+.gap .evidence { font-size: 21px; }
+.gap .banner { font-size: 28px; padding: 22px 26px; }
+.nots .three { gap: 24px; }
+.nots .not, .nots .three .panel { font-size: 21px; padding: 16px 20px; }
+.nots .three .panel h3, .nots .not h3 { font-size: 27px; }
+.nots .lead { font-size: 32px; max-width: 1000px; }
+table.cmp { font-size: 21px; line-height: 1.25; }
+table.cmp th { font-size: 23px; padding: 12px 14px; }
+table.cmp td { padding: 13px 14px; }
+.table .note { font-size: 21px; }
+.flow .lanes { gap: 28px; }
+.flow .lane { grid-template-columns: 110px 240px 56px 240px 1fr; gap: 14px; }
+.flow .node { font-size: 22px; padding: 16px 14px; }
+.flow .ltext { font-size: 21px; line-height: 1.25; }
+.flow .rtag { font-size: 30px; }
+.flow .outline { font-size: 24px; padding: 20px 24px; }
