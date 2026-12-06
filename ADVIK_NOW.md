@@ -1,6 +1,6 @@
 # ADVIK_NOW: Advik's current tasks
 
-Last updated: 2026-12-05 (evening) by Sheldon (Claude Code). Full rules: [NORTH_STAR.md](NORTH_STAR.md).
+Last updated: 2026-12-06, 2pm, by Sheldon (Claude chat). Full rules: [NORTH_STAR.md](NORTH_STAR.md).
 
 **Deadline: Sun Dec 6, 2026, 11:59pm. Our target is 8pm.**
 
@@ -14,21 +14,15 @@ Last updated: 2026-12-05 (evening) by Sheldon (Claude Code). Full rules: [NORTH_
 - **Not taken:** labeling the credentials as role-play on the slide (they're stated in role). S17 verified but isn't on the deck because the bibliography slide is full; S18 (First Domino) is a backup only.
 - **Bibliography rule:** slide 19 is full. A new source can only replace an old one.
 
-## Your tasks (in order)
+## Your tasks (updated Sunday Dec 6, 2pm)
 
-a. **Check the submission form.** Report: does it take a file upload, a link, or both? Does it ask for the signed Statement of Assurances? What does it say about using AI?
+a. **Design notes and cold read, from the PDF.** The live site won't open in ChatGPT, so download [deck/ACSSpartners-district-deck.pdf](deck/ACSSpartners-district-deck.pdf) from GitHub and upload it to ChatGPT. Send one HUB UPDATE with:
+   - up to 10 design notes by slide number (colors, fonts, spacing, art, empty space);
+   - every typo, confusing line or unfinished-looking spot by slide number, read as a judge who has never heard of us.
 
-b. **Approve your slide 4 lines** (now live). Edit freely, but name no real company, firm or person:
-   - Advik Chaudhary, Co-founder: Research & Experts
-   - Spent three years at a university innovation office, helping doctoral researchers turn their findings into ventures.
-   - Built a network of PhD candidates and recent doctoral graduates across fields.
-   - Leads expert recruiting and research opportunity assessment.
+b. **Record the video with Sheldon.** Your run-of-show is saved; Sheldon is merging it into fewer, longer turns.
 
-c. **Video run-of-show.** Turn [deck/video-beats.md](deck/video-beats.md) into a 4-minute run-of-show: each beat, who says it, and its start and end time. Pick the recording spot for 1pm Sunday (quiet, well lit, plain background) and confirm professional dress.
-
-d. **Design notes.** Open https://deca-eip-hub.vercel.app, compare it with the red-and-cream "dating" template we picked, and send up to 10 design notes by slide number. Design only (colors, fonts, spacing, art); wording goes to Sheldon. Colors and fonts live in `web/theme.css`, so notes like "make the red darker" or "headlines smaller" are easy to apply.
-
-e. **Sunday morning cold read.** Read the PDF as a judge who has never heard of us. List every typo and confusing line by slide number.
+Done: your slide 4 lines (Sheldon applies them) and the run-of-show. The submission form check moved to Sheldon, because the link is in Canvas.
 
 ## Rules for ChatGPT
 

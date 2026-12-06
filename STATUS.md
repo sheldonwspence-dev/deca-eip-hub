@@ -1,6 +1,6 @@
 # Status
 
-Last updated: 2026-12-05, evening, by Claude Code: red-and-cream restyle, founder-role swap, Advik's first update folded in (FreeFlow and MIT verified)
+Last updated: 2026-12-06, 2pm, by Sheldon (Claude chat): saved Advik's task update; two of his tasks are blocked and reassigned
 
 ## Deadlines
 
@@ -26,17 +26,14 @@ The website is the deck: [web/](web/), exported to [deck/ACSSpartners-district-d
 
 ## Advik's tasks
 
-Advik: this is your list. Do them in order and end each session with a HUB UPDATE for Sheldon.
+Updated Sunday 2pm, after his HUB UPDATE.
 
-**Tonight**
-1. **Check the submission form:** file, link or both; whether it wants the Statement of Assurances; what it says about AI use.
-2. **Approve your slide 4 lines** (now live on slide 4; see ADVIK_NOW.md).
-3. **Video run-of-show:** turn [deck/video-beats.md](deck/video-beats.md) into a 4-minute run-of-show with times, and pick the recording spot for 1pm Sunday.
-4. **Design notes:** open https://deca-eip-hub.vercel.app, compare it with the look we picked, and send up to 10 notes by slide number.
+1. **Design notes and cold read, from the PDF.** ChatGPT couldn't open the live site, so upload [deck/ACSSpartners-district-deck.pdf](deck/ACSSpartners-district-deck.pdf) to ChatGPT instead (download it from GitHub). Send one HUB UPDATE with: up to 10 design notes by slide number, and every typo, confusing line or unfinished-looking spot by slide number.
+2. **Record the video with Sheldon.** Run-of-show is in his update; Sheldon is merging it into fewer, longer turns.
 
-**Sunday morning**
+**Done by Advik:** slide 4 lines proposed (Sheldon to apply), run-of-show drafted, recording setup recommended.
 
-5. **Cold read.** Read [deck/ACSSpartners-district-deck.pdf](deck/ACSSpartners-district-deck.pdf) cold and list typos and confusing lines by slide number.
+**Moved to Sheldon:** the submission form check. The form link is in the Canvas announcement, which ChatGPT can't see.
 
 **After districts (state prep, not now)**
 - Quotes for S56 (Carta) and S57 (WilmerHale), which couldn't be opened, or we drop them.
