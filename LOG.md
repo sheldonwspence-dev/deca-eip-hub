@@ -92,3 +92,8 @@ Format:
 - Asked: Final content pass before submission (NORTH_STAR line cleared).
 - Produced: Slide 4 Advik lines (his own edit). New lines on slides 5, 6, 9 and 18. Slide 2 headline in bold sans. Larger type and spacing on slides 5, 7, 8, 11, 12, 16 (no words added). video-beats.md: new opening, slide 18 lines, 12 beats merged into six turns with times. NORTH_STAR.md: one line added. PDF exported and all 20 pages viewed; self-check passes. Fallback .pptx text synced (no overflow). No new sources.
 - Files: [web/content.js](web/content.js), [web/deck.css](web/deck.css), [web/deck.js](web/deck.js), [deck/video-beats.md](deck/video-beats.md), [NORTH_STAR.md](NORTH_STAR.md), [deck/](deck/)
+
+### 2026-12-06 — Sheldon — Claude (chat)
+- Asked: Record the direction for state and ICDC.
+- Produced: "State and ICDC direction" in deck/after-districts.md: AI-noise opening, more personal lead, position against competitors (never VCs), and ideas for using the website live.
+- Files: [deck/after-districts.md](deck/after-districts.md)

@@ -32,3 +32,17 @@ Advik's update (outputs/advik/2026-12-05-slide-audit-and-roles.md) raises these 
 - **Compatibility and milestone criteria.** Advik notes that "exact founder compatibility and milestone evaluation criteria remain operational decisions." His suggestions: add compatibility screening and an initial collaboration period to the slide 13 steps (with builder applications and mutual consent, which are already there), and add customer validation and an investment review to the slide 14 milestone tests.
 
 - **Animations** for the website deck (deferred until after districts).
+
+## State and ICDC direction (Sheldon, Dec 6)
+
+These are for the live presentation, not the district PDF.
+
+- **Open on the AI noise.** Judges have heard many AI pitches. Our opening: the tools are everywhere, and what's missing is the connection between the people who can build with AI and the people who know which problems are worth solving.
+- **More personal.** Lead with Maya's reason (farms losing harvests, families going hungry) before any business mechanics.
+- **Position against competitors, never against VCs.** Other programs match or fund. We spend the time working out what each pair needs to get done, and stay with them while they do it. The judge plays a VC, and our claim is that we make founders investable.
+- **Use the website.** The deck is a real site, so the live version can do what slides can't. Ideas to choose from:
+  - a match moment the judge triggers (Maya's and Daniel's cards slide together);
+  - the three stages as a click-through, with the money and equity counting up;
+  - a calculator for the ask: move the number of pairs and watch the $2.0M change;
+  - the three roles of money drawn as an animated flow.
+  Everything must run from the laptop with no internet, and the print version must stay 20 static slides.
