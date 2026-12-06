@@ -1,6 +1,6 @@
 # Status
 
-Last updated: 2026-12-06, afternoon, by Claude Code: rubric pass (every scored rubric point now visible on the slides)
+Last updated: 2026-12-06, afternoon, by Claude Code: rubric words in headlines; panels, boxes, accent bars and rules removed (restyle v2)
 
 ## Deadlines
 
@@ -66,6 +66,8 @@ Updated Sunday 2pm, after his HUB UPDATE.
 
 - Rubric pass (Dec 6): section labels now carry the rubric words; slide 3 lists each section's parts; slide 5 rows are idea, customers, problem, why it's worth pursuing, ask; slide 8 Root cause and Relevance; Maya and Daniel cards use Needs, Behaviors, Challenges plus a "Why we chose this segment" bullet; slide 11 value-proposition statement; slide 12 "Why it matters"; slides 13-15 "Solves / Supports our promise"; slide 16 feasibility; slide 18 evidence bullet. Trimmed: the "How we earn" row on slide 5, the Wants/Has/Lacks rows on both persona cards, and the "Why a matchmaker:" lead-in on slide 8. Slide 18's evidence bullet carries citations (NCSES, 2026; Peng et al., 2023; FAO, 2026b), all already in the bibliography. PDF 6.9 MB, self-check passes, fallback .pptx text synced. deck/video-beats.md untouched (video already recorded).
 
+- Restyle v2 (Dec 6): headlines on slides 5-17 carry the rubric words; small section labels are back to the section name (the table of contents keeps the sub-points). Removed the rule and flourish under headlines, every left accent bar, panels, outlined and dashed boxes, and the pill around "Illustrative example" (now small italic brick text). Added: "Their story" as a display-italic brick aside with a small heart; hairline columns on slides 4, 11, 14, 15, 17; a big "&" on slide 4; hand-drawn strike through "Not" and numbered 1-2-3 on slide 11; red-text, red-rule "our row" on slide 12; stamps joined by a dashed path on slide 14; plain bold text with hand-drawn arrows on slides 16 and 17; the ask inside the red oval on slide 18. Words, numbers, sources, images and tags unchanged. PDF 6.6 MB, self-check passes. Fallback .pptx and deck/backup/ not touched.
+
 ## In progress (with owner)
 
 | Task | Owner | Notes |
@@ -91,5 +93,7 @@ Updated Sunday 2pm, after his HUB UPDATE.
 - [ ] Final studio name. ACSSpartners is a placeholder.
 
 ## Proposed north-star changes
+
+- (Claude Code, 2026-12-06) NORTH_STAR says body text is never red. The restyle prompt asked for red bold text on slide 5 (the ask row) and slide 12 (our row), so the self-check now allows red only when bold. Proposal: add "except bold red for the ask and our own row." Not applied.
 
 - (Claude Code, 2026-12-05) Why-now point 2 rests on descriptive, not causal, evidence (S4) and can make builders sound like people who couldn't get jobs. Proposal: reword to "fewer entry-level seats, more reason to build." Not applied.

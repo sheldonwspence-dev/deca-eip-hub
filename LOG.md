@@ -112,3 +112,8 @@ Format:
 - Asked: Prepare for Advik's ChatGPT to write to the repo directly, and protect the submission-ready deck before a design pass.
 - Produced: Backup of the submission-ready PDF (rubric pass, 6.9 MB) at deck/backup/. AGENTS.md now has rules for ChatGPT: work on branch `advik`, write only to outputs/advik/ and sources S15–S29, never edit web/ or deck/.
 - Files: [deck/backup/ACSSpartners-district-deck-backup-dec6-4pm.pdf](deck/backup/ACSSpartners-district-deck-backup-dec6-4pm.pdf), [AGENTS.md](AGENTS.md)
+
+### 2026-12-06 — Sheldon — Claude Code
+- Asked: Rubric words in the headlines, and strip the patterns that make the deck look AI-generated; keep numbers, sources, images, tags, colors, fonts, stamps, hearts and oval; don't touch deck/backup/.
+- Produced: New headlines for slides 5-17 and section labels back to the section name. Removed headline rules and flourishes, left accent bars, panels, boxes and the tag pill. New art in web/art/ (mini-heart, strike, arrow-hand, arrow-dash, from tools/make_art.py). Layouts varied per slide as listed in STATUS.md. Self-check updated: red text allowed only when bold (slide 5 ask row, slide 12 our row), cream text allowed at 26 px or more inside the oval on slide 18. PDF exported (6.6 MB), 20 pages viewed, self-check passes, no text on art. Fallback .pptx and deck/backup/ untouched.
+- Files: [web/](web/), [tools/make_art.py](tools/make_art.py), [deck/ACSSpartners-district-deck.pdf](deck/ACSSpartners-district-deck.pdf)

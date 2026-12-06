@@ -40,7 +40,7 @@ window.DECK = {
       ]
     },
     /* 4 */ {
-      type: "team", section: "I. Overview: Who we are",
+      type: "team", section: "I. Overview",
       headline: "Who we are: our founding team is a match, too",
       founders: [
         { name: "Sheldon Spence", role: "Co-founder: AI Builders", lines: [
@@ -55,8 +55,8 @@ window.DECK = {
       footer: "One of us brings the builders, the other brings the experts, and both of us bring the investors. We are the kind of match we make."
     },
     /* 5 */ {
-      type: "summary", section: "I. Overview: The idea, our customers and the problem",
-      headline: "ACSSpartners in one slide",
+      type: "summary", section: "I. Overview",
+      headline: "Overview: the idea, our customers and the problem",
       intro: "AI tools are everywhere. The people who know which problems are worth solving mostly can't build with them, and the people who can build are short on problems worth solving.",
       statement: "We are the matchmaker for expert founders and AI builders.",
       rows: [
@@ -68,8 +68,8 @@ window.DECK = {
       ]
     },
     /* 6 */ {
-      type: "bigstat", section: "II. Business Opportunity: Scope", illustrative: true,
-      headline: "The world Maya graduates into",
+      type: "bigstat", section: "II. Business Opportunity", illustrative: true,
+      headline: "Scope: the world Maya graduates into",
       hero: { value: "40%", text: "of new U.S. doctorate holders with a job lined up were headed to academia in 2024, down from 56% in 2004 (NCSES, 2026)." },
       side: [
         { value: "30%", text: "of new science and engineering doctorates had no job or postdoc commitment when surveyed at graduation in 2024 (NCSES, 2026)." },
@@ -78,8 +78,8 @@ window.DECK = {
       story: "Maya's lab has three graduating PhDs and one faculty opening. Her fieldwork showed farmers losing yield to soil they don't fully understand. She knows the problem from the inside. What she lacks is a partner who can build software, and the money to start. Investors she talks to all say the same thing: come back when you have a team."
     },
     /* 7 */ {
-      type: "statrows", section: "II. Business Opportunity: Urgency", illustrative: true,
-      headline: "Why now: AI changed who can build a company",
+      type: "statrows", section: "II. Business Opportunity", illustrative: true,
+      headline: "Urgency: AI changed who can build a company",
       rows: [
         { value: "55.8%", title: "Two can do the work of many", text: "Developers using an AI assistant finished a coding task 55.8% faster than a control group in a controlled experiment (Peng et al., 2023)." },
         { value: "19%", title: "Fewer entry-level seats", text: "Employment of 22- to 25-year-olds in AI-exposed jobs is 19% below where it would be had it kept pace with less-exposed peers (Brynjolfsson et al., 2026). More young engineers have reason to build." },
@@ -88,8 +88,8 @@ window.DECK = {
       story: "Daniel can build fast with AI but has nothing he cares about building. Maya has used AI chat tools but can't turn her idea into software. Each has what the other is missing."
     },
     /* 8 */ {
-      type: "gap", section: "II. Business Opportunity: Root cause and relevance",
-      headline: "The gap: matchmaking built around the expert's idea",
+      type: "gap", section: "II. Business Opportunity",
+      headline: "Root cause and relevance: the right people rarely meet",
       rows: [
         ["Self-serve matching", "Y Combinator's Co-Founder Matching is free and open to anyone looking for a co-founder: you create a profile, and a matching engine shows you profiles that fit your preferences (Y Combinator, n.d.)."],
         ["Cohort programs", "Entrepreneur First backs individuals who don't need a team in place and helps them find a co-founder through its matching process during a three-month residency (Entrepreneur First, n.d.)."],
@@ -100,8 +100,8 @@ window.DECK = {
       banner: "Each model solves part of the problem. ACSSpartners is built around the expert's idea: we recruit the AI builder that idea needs, then fund and coach the pair."
     },
     /* 9 */ {
-      type: "persona", section: "III. Customer Segments: Needs, behaviors and challenges", illustrative: true,
-      headline: "Meet Maya: side one of the match, domain experts",
+      type: "persona", section: "III. Customer Segments", illustrative: true,
+      headline: "Customer segment 1: Maya, the domain expert",
       person: { name: "Dr. Maya Okafor", rows: [
         ["Who", "New PhD in soil science"],
         ["Why", "She grew up around farms that lost harvests to worn-out soil, and she wants fewer families to go hungry when that happens."],
@@ -118,8 +118,8 @@ window.DECK = {
       ]
     },
     /* 10 */ {
-      type: "persona", section: "III. Customer Segments: Needs, behaviors and challenges", illustrative: true,
-      headline: "Meet Daniel: side two of the match, AI builders",
+      type: "persona", section: "III. Customer Segments", illustrative: true,
+      headline: "Customer segment 2: Daniel, the AI builder",
       person: { name: "Daniel Reyes", rows: [
         ["Who", "Recent computer science graduate, UC Berkeley"],
         ["Wants", "To build and own a company that solves a meaningful problem, rather than spending his career executing someone else's ideas"],
@@ -137,8 +137,8 @@ window.DECK = {
       ]
     },
     /* 11 */ {
-      type: "nots", section: "IV. Unique Value Proposition: What makes us different",
-      headline: "Not an open relationship, not an arranged marriage, not speed dating",
+      type: "nots", section: "IV. Unique Value Proposition",
+      headline: "Value proposition: a matchmaker, not a dating app",
       nots: [
         ["Not an open relationship", "Self-serve matching platforms, such as Y Combinator's free Co-Founder Matching: you build your own profile and choose who to connect with (Y Combinator, n.d.)."],
         ["Not an arranged marriage", "Studios that develop the idea in-house, then recruit founders. FreeFlow's Venture Studio owns the initial IP, validates it, then recruits an entrepreneur-in-residence or co-founding team (FreeFlow Ventures, n.d.)."],
@@ -153,8 +153,8 @@ window.DECK = {
       ]
     },
     /* 12 */ {
-      type: "table", section: "IV. Unique Value Proposition: Compared with existing options", illustrative: true,
-      headline: "What if Maya and Daniel had met somewhere else?",
+      type: "table", section: "IV. Unique Value Proposition", illustrative: true,
+      headline: "Compared with existing options: what if Maya and Daniel met somewhere else?",
       columns: ["Where they meet", "Whose idea", "Finding the co-founder", "Money and terms"],
       rows: [
         ["Self-serve platform: Y Combinator Co-Founder Matching", "Anyone looking for a co-founder can join.", "Each builds a profile; a matching engine shows profiles that fit.", "Free. No commitment, no equity."],
@@ -167,8 +167,8 @@ window.DECK = {
       note: "Sources: Y Combinator (n.d.); Entrepreneur First (n.d.); FreeFlow Ventures (n.d.)."
     },
     /* 13 */ {
-      type: "path", section: "V. Solution: Key feature 1, the curated match", illustrative: true,
-      headline: "How they meet: a curated match, not a search",
+      type: "path", section: "V. Solution", illustrative: true,
+      headline: "Key feature 1: a curated match, not a search",
       steps: [
         ["Apply", "The expert applies with a company idea."],
         ["Screen", "Our team checks, at a high level, that the problem is real and a mostly-software company can solve it."],
@@ -181,8 +181,8 @@ window.DECK = {
       story: "Maya applies, passes the screen and clears her university's rights to the idea. Daniel, from our builder pool, is introduced, and both say yes. Soilgrowth is founded."
     },
     /* 14 */ {
-      type: "ladder", section: "V. Solution: Key feature 2, milestone funding", illustrative: true,
-      headline: "Falling in love: three stages, funded as milestones are hit",
+      type: "ladder", section: "V. Solution", illustrative: true,
+      headline: "Key feature 2: falling in love, funded one milestone at a time",
       stages: [
         { name: "Stage 1: Match & sprint (the first date)", amount: "$50,000", test: "To unlock Stage 2: a working demo", equity: "Studio equity after Stage 1: 2–6%" },
         { name: "Stage 2: Prototype with real users (going steady)", amount: "$75,000", test: "To unlock Stage 3: real users who keep using it", equity: "Studio equity after Stage 2: 7–9%" },
@@ -193,8 +193,8 @@ window.DECK = {
       story: "Soilgrowth's first demo turns a soil test into yield advice for a field. Next, a group of farms tries the prototype."
     },
     /* 15 */ {
-      type: "coaches", section: "V. Solution: Key feature 3, coaching", illustrative: true,
-      headline: "The couples therapists: coaching the match through hard moments",
+      type: "coaches", section: "V. Solution", illustrative: true,
+      headline: "Key feature 3: couples therapists for the match",
       quote: "Why: Harvard Business School's Noam Wasserman has said research suggests people issues are behind almost two-thirds of startup failures (CKGSB Knowledge, 2013).",
       items: [
         ["Who they are", "Partner VCs and experienced founders."],
@@ -209,8 +209,8 @@ window.DECK = {
       story: "Maya and Daniel disagree about launching in one county or three. Their coach, an experienced agriculture-software founder, helps them decide."
     },
     /* 16 */ {
-      type: "flow", section: "V. Solution: Feasibility",
-      headline: "Three roles of money, kept separate",
+      type: "flow", section: "V. Solution",
+      headline: "Feasibility: three roles of money, kept separate",
       roles: [
         { tag: "Role 1", from: "Your firm", to: "ACSSpartners", text: "A $2.0M seed investment in ACSSpartners itself. Your firm owns equity in the studio, not in each company directly, and gets first pick on each matched company's next round." },
         { tag: "Role 2", from: "ACSSpartners", to: "Matched pairs", text: "Up to $250,000 per pair in three milestone stages, for a cumulative studio stake of 12–18% by Stage 3. Later stages are selective." },
@@ -220,8 +220,8 @@ window.DECK = {
       note: "ACSSpartners earns its returns when its companies exit, mostly through acquisition. The seed round proves the model with cohort one; a Series A scales it."
     },
     /* 17 */ {
-      type: "impact", section: "VI. Conclusion: Why it's worth pursuing", illustrative: true,
-      headline: "The impact of their marriage: what one match puts at stake",
+      type: "impact", section: "VI. Conclusion", illustrative: true,
+      headline: "Why it's worth pursuing: the impact of their marriage",
       chain: [
         ["Healthy soil", "Soils produce more than 95% of the food we eat (FAO, 2026a)."],
         ["Higher yields", "Maize and wheat yields are higher, on average, where soil organic carbon is higher, leveling off near 2%; about two-thirds of that cropland is below 2% (Oldfield et al., 2019)."],
@@ -232,7 +232,7 @@ window.DECK = {
       closer: "That's one match. A cohort is ten."
     },
     /* 18 */ {
-      type: "ask", section: "VI. Conclusion: The ask", illustrative: true,
+      type: "ask", section: "VI. Conclusion", illustrative: true,
       headline: "The ask: help us make the first ten matches",
       pitch: "Investors can't back Maya on an idea alone. We back her before she's investable, and get her there. Patient with the people. Strict with the money.",
       story: "Maya had the idea. Daniel had the skills. Neither could start alone. Matched, funded and coached, they took Soilgrowth from a first demo to its first paying customers.",

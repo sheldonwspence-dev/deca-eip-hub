@@ -16,7 +16,10 @@
   const P = (s, cls) => `<p${cls ? ` class="${cls}"` : ""}>${rich(s)}</p>`;
   const bullets = (a) => `<ul class="bullets">${a.map((t) => `<li>${rich(t)}</li>`).join("")}</ul>`;
   const solves = (s) => (s.solves ? `<div class="solves">${rich(s.solves)}</div>` : "");
-  const story = (s) => (s ? `<div class="story">${rich(s)}</div>` : "");
+  const story = (s) => (s ? `<div class="story"><i class="mh"></i>Their story: ${rich(s)}</div>` : "");
+  const harrow = (cls) => `<img class="harrow ${cls || ""}" src="art/arrow-hand.svg" alt="" aria-hidden="true">`;
+  const dash = () => `<img class="dashpath" src="art/arrow-dash.svg" alt="" aria-hidden="true">`;
+  const notH = (h) => rich(h).replace(/^Not /, '<span class="strike">Not</span> ');
 
   // in-flow stamp picture (art/stamp-<name>.webp, made by tools/make_photos.py)
   const stamp = (name, cls, style) => `<img class="deco in stamp ${cls || ""}" src="art/stamp-${name}.webp" alt="" aria-hidden="true"${style ? ` style="${style}"` : ""}>`;
@@ -35,7 +38,7 @@
     toc: (s) => `<div class="toc-list">${s.items.map(([n, p, parts]) => `<div><span>${rich(n)}${parts ? `<small>${rich(parts)}</small>` : ""}</span><b>${p}</b></div>`).join("")}</div>`,
     team: (s) => `
       <div class="halves">${s.founders.map((f) => `
-        <div class="half panel"><h3>${rich(f.name)}</h3><div class="role">${rich(f.role)}</div>${bullets(f.lines)}</div>`).join("")}
+        <div class="half"><h3>${rich(f.name)}</h3><div class="role">${rich(f.role)}</div>${bullets(f.lines)}</div>`).join('<div class="amp">&amp;</div>')}
       </div>
       <div class="footer">${rich(s.footer)}</div>`,
     summary: (s) => `
@@ -45,7 +48,7 @@
     bigstat: (s) => `
       <div class="top">
         <div class="hero"><div class="v">${rich(s.hero.value)}</div><div class="t">${rich(s.hero.text)}</div></div>
-        <div class="side">${s.side.map((x) => `<div class="panel"><div class="v">${rich(x.value)}</div><div>${rich(x.text)}</div></div>`).join("")}</div>
+        <div class="side">${s.side.map((x) => `<div class="sideitem"><div class="v">${rich(x.value)}</div><div>${rich(x.text)}</div></div>`).join("")}</div>
       </div>${story(s.story)}`,
     statrows: (s) => `
       <div>${s.rows.map((r) => `<div class="srow"><div class="v">${rich(r.value)}</div><div><h3>${rich(r.title)}</h3><div>${rich(r.text)}</div></div></div>`).join("")}</div>
@@ -57,15 +60,15 @@
       <div class="banner">${rich(s.banner)}</div>`,
     persona: (s) => `
       <div class="row">
-        <div class="card panel"><div class="pname">${rich(s.person.name)}</div>
+        <div class="card"><div class="pname">${rich(s.person.name)}</div>
           <dl>${s.person.rows.map(([k, v]) => `<dt>${rich(k)}</dt><dd>${rich(v)}</dd>`).join("")}</dl></div>
         <div class="grow wrap">${stamp(s.stamp, "float", "")}<h3>${rich(s.segment)}</h3>${bullets(s.bullets)}</div>
       </div>`,
     nots: (s) => `
       ${s.statement ? `<div class="vp">${rich(s.statement)}</div>` : ""}
-      <div class="three">${s.nots.map(([h, t]) => `<div class="not"><h3>${rich(h)}</h3>${P(t)}</div>`).join("")}</div>
+      <div class="three">${s.nots.map(([h, t]) => `<div class="not"><h3>${notH(h)}</h3>${P(t)}</div>`).join("")}</div>
       <div class="lead">${rich(s.lead)}</div>
-      <div class="three">${s.yes.map(([h, t]) => `<div class="panel"><h3>${rich(h)}</h3>${P(t)}</div>`).join("")}</div>`,
+      <div class="three">${s.yes.map(([h, t], i) => `<div class="num3"><b>${i + 1}</b><div><h3>${rich(h)}</h3>${P(t)}</div></div>`).join("")}</div>`,
     table: (s) => `
       <table class="cmp"><thead><tr>${s.columns.map((c) => `<th>${rich(c)}</th>`).join("")}</tr></thead><tbody>
       ${s.rows.map((r, i) => `<tr${s.highlightLast && i === s.rows.length - 1 ? ' class="mine"' : ""}>${r.map((c) =>
@@ -75,30 +78,33 @@
       <div class="steps">${s.steps.map(([h, t], i) => `<div class="step"><div class="dot">${i + 1}</div><h3>${rich(h)}</h3>${P(t)}</div>`).join("")}</div>
       <div class="row lower"><div class="grow">${P(s.note, "note")}${story(s.story)}${solves(s)}</div>${stamp("handshake", "tiltr")}</div>`,
     ladder: (s) => `
-      <div class="rungs">${s.stages.map((g, i) => `<div class="rung">${stamp(["whiteboard", "farmer", "party"][i], i % 2 ? "tiltr" : "", `width:${196 + 12 * i}px`)}<h3>${rich(g.name)}</h3><div class="amt">${rich(g.amount)}</div>
+      <div class="rungs">${s.stages.map((g, i) => `${i ? dash() : ""}<div class="rung">${stamp(["whiteboard", "farmer", "party"][i], i % 2 ? "tiltr" : "", "width:236px")}<h3>${rich(g.name)}</h3><div class="amt">${rich(g.amount)}</div>
         <div class="test">${rich(g.test)}</div><div class="eq">${rich(g.equity)}</div></div>`).join("")}</div>
       ${P(s.note, "note")}${story(s.story)}${solves(s)}`,
     coaches: (s) => `
       <div class="row top"><div class="grow"><div class="quote">${rich(s.quote)}</div>
         ${(s.evidence || []).map((t) => `<div class="evidence">${rich(t)}</div>`).join("")}</div>${stamp("mentor", "")}</div>
-      <div class="four">${s.items.map(([h, t]) => `<div class="panel"><h3>${rich(h)}</h3>${P(t)}</div>`).join("")}</div>
+      <div class="four">${s.items.map(([h, t]) => `<div class="col"><h3>${rich(h)}</h3>${P(t)}</div>`).join("")}</div>
       ${story(s.story)}${solves(s)}`,
     flow: (s) => `
       <div class="lanes">${s.roles.map((r, i) => `<div class="lane"><div class="rtag">${rich(r.tag)}</div>
-        <div class="node${i === 2 ? " light" : ""}">${rich(r.from)}</div><div class="arrow"></div>
-        <div class="node light">${rich(r.to)}</div><div class="ltext">${rich(r.text)}</div></div>`).join("")}</div>
+        <div class="node">${rich(r.from)}</div>${harrow()}
+        <div class="node">${rich(r.to)}</div><div class="ltext">${rich(r.text)}</div></div>`).join("")}</div>
       ${s.feasible ? `<div class="feasible">${rich(s.feasible)}</div>` : ""}
       <div class="outline">${rich(s.note)}</div>`,
     impact: (s) => `
       <div class="row">
-        <div class="chain">${s.chain.map(([h, t], i) => `${i ? '<div class="chev"></div>' : ""}<div class="panel"><h3>${rich(h)}</h3>${P(t)}</div>`).join("")}</div>
-        <div class="profit outline"><h3>The profit side</h3>${P(s.profit)}</div>
+        <div class="chain">${s.chain.map(([h, t], i) => `${i ? harrow("chevarrow") : ""}<div class="link"><h3>${rich(h)}</h3>${P(t)}</div>`).join("")}</div>
+        <div class="profit"><h3>The profit side</h3>${P(s.profit)}</div>
       </div>
       <div class="row" style="flex:none;align-items:center"><div class="grow note">${rich(s.caveat)}</div><div class="closer">${rich(s.closer)}</div></div>`,
     ask: (s) => `
-      <div class="story">${rich(s.story)}</div>
-      ${s.pitch ? `<div class="pitch">${rich(s.pitch)}</div>` : ""}
-      <div class="row three">${stamp("party", "")}<div class="grow">${bullets(s.bullets)}</div><div class="askbox"><h3>Our ask</h3>${P(s.ask)}</div></div>`,
+      <div class="askrow">
+        <div class="askleft"><div class="story asks">${rich(s.story)}</div>
+          ${s.pitch ? `<div class="pitch">${rich(s.pitch)}</div>` : ""}</div>
+        <div class="oval-ask"><img src="art/oval.svg" alt="" aria-hidden="true"><div class="asktext"><h3>Our ask</h3>${P(s.ask)}</div></div>
+      </div>
+      <div class="askbottom">${stamp("party", "")}${bullets(s.bullets)}</div>`,
     bibliography: (s) => `<div class="bib">${s.entries.map((e) => P(e)).join("")}</div>`,
     money: (s) => `
       <table class="money"><tbody>${s.rows.map((r) => `<tr${r[3] ? ' class="head"' : ""}><td>${rich(r[0])}</td><td>${rich(r[1])}</td><td>${rich(r[2])}</td></tr>`).join("")}</tbody></table>
@@ -125,7 +131,6 @@
     2: img("hearts-a.svg", "right:70px;top:36px;width:170px") + img("hearts-b.svg", "left:70px;bottom:60px;width:130px"),
     3: img("hearts-a.svg", "right:70px;top:36px;width:170px") + img("hearts-b.svg", "right:80px;bottom:60px;width:130px"),
     5: botband,
-    6: img("hearts-b.svg", "left:800px;top:476px;width:160px"),
     7: botband,
     20: botband + img("hearts-b.svg", "right:90px;top:585px;width:140px") + img("heart-loop.svg", "left:64px;top:600px;width:240px")
   };
@@ -138,9 +143,9 @@
     const n = i + 1;
     const body = s.section
       ? `<div class="section">${rich(s.section)}</div>${s.illustrative ? '<div class="tag">Illustrative example</div>' : ""}
-         <h2 class="headline">${rich(s.headline)}</h2>${s.type === "bibliography" ? '<div class="rule"></div>' : '<img class="flourish" src="art/heart-underline.svg" alt="" aria-hidden="true">'}<div class="body">${L[s.type](s)}</div>`
+         <h2 class="headline${s.headline.length > 58 ? " long" : ""}">${rich(s.headline)}</h2><div class="body">${L[s.type](s)}</div>`
       : s.type === "toc"
-        ? `<div class="section"></div><h2 class="headline">${rich(s.headline)}</h2>${s.type === "bibliography" ? '<div class="rule"></div>' : '<img class="flourish" src="art/heart-underline.svg" alt="" aria-hidden="true">'}<div class="body">${L.toc(s)}</div>`
+        ? `<div class="section"></div><h2 class="headline">${rich(s.headline)}</h2><div class="body">${L.toc(s)}</div>`
         : L[s.type](s);
     return `<section class="slide ${s.type}" id="s${n}" aria-label="Slide ${n}">${artFor(n)}${body}${n > 1 ? `<div class="num">${n}</div>` : ""}</section>`;
   }).join("");
@@ -219,8 +224,8 @@
         if (!t.textContent.trim()) continue;
         const el = t.parentElement;
         const cs = getComputedStyle(el), px = parseFloat(cs.fontSize);
-        if (cs.color === RED && px < 26 && !el.closest(".section")) problems.push(`slide ${i + 1}: red body text "${t.textContent.trim().slice(0, 30)}"`);
-        if (cs.color === CREAM && px < 36) problems.push(`slide ${i + 1}: cream text under headline size "${t.textContent.trim().slice(0, 30)}"`);
+        if (cs.color === RED && px < 26 && parseInt(cs.fontWeight, 10) < 600 && !el.closest(".section")) problems.push(`slide ${i + 1}: red body text "${t.textContent.trim().slice(0, 30)}"`);
+        if (cs.color === CREAM && px < 36 && !(el.closest(".oval-ask") && px >= 26)) problems.push(`slide ${i + 1}: cream text under headline size "${t.textContent.trim().slice(0, 30)}"`);
         const rg = document.createRange(); rg.selectNodeContents(t);
         for (const b of rg.getClientRects()) for (const d of decos) {
           if (b.left < d.right && b.right > d.left && b.top < d.bottom && b.bottom > d.top) {

@@ -314,3 +314,142 @@ table.cmp th { padding: 8px 12px; font-size: 21px; }
 .summary .srow:last-child { padding: 8px 20px; }
 .summary .intro { font-size: 21px; }
 .summary .statement { font-size: 26px; }
+
+/* =====================================================================
+   Restyle v2 (Dec 6): typography and the template's own motifs instead of
+   panels, boxes, accent bars and rules. These rules come last on purpose and
+   override the earlier ones above.
+   ===================================================================== */
+.flourish, .rule { display: none; }
+.headline { margin: 4px 0 22px; }
+.headline.long { font-size: 34px; }
+.slide.bibliography .headline { margin: 0 0 8px; }
+.tag { border: none; background: none; padding: 0; top: 36px; font-family: var(--font-display); font-style: italic; font-weight: 800; color: var(--heart); }
+
+/* no accent bars */
+.story, .intro, .coaches .quote, .relevance, .matters, .vp, .evidence, .pitch, .path .story, .coaches .story { border-left: none; padding-left: 0; }
+.relevance, .matters { color: var(--ink); }
+/* no panels, outlines or dashed boxes */
+.panel, .feasible, .banner, .pitch, .outline, .not { background: none; border: none; border-radius: 0; padding: 0; }
+.nots .not, .nots .three .panel { padding: 0; }
+
+/* "Their story": a handwritten-style aside */
+.story { font-family: var(--font-display); font-style: italic; font-weight: 800; color: var(--heart); font-size: 25px; line-height: 1.3; }
+.story::before { content: none; }
+.story .mh { display: inline-block; width: 24px; height: 22px; background: url(art/mini-heart.svg) no-repeat center / contain; margin-right: 8px; vertical-align: -3px; }
+.coaches .story, .path .story, .ladder .story { font-size: 24px; }
+
+/* hairline columns */
+.hair, .coaches .four .col + .col, .nots .three > * + * { border-left: 1px solid var(--line); padding-left: 22px; }
+.coaches .four { gap: 0; }
+.coaches .four .col { padding-right: 18px; font-size: var(--size-min); }
+.coaches .four .col + .col { padding-left: 20px; }
+
+/* 4: founders with a big ampersand */
+.team .halves { display: grid; grid-template-columns: 1fr 120px 1fr; align-items: start; gap: 0; }
+.team .half { padding: 0 8px; }
+.amp { font-family: var(--font-display); font-style: italic; font-weight: 900; font-size: 170px; color: var(--accent); line-height: .85; text-align: center; align-self: center; padding-bottom: 40px; }
+
+/* 5: hairline rows; the ask in red bold */
+.summary .srow { border-top: 2px solid var(--line); }
+.summary .srow:last-child { background: none; border: none; border-top: 2px solid var(--line); border-radius: 0; color: var(--accent); font-weight: 700; font-size: 24px; padding: 10px 0 0; }
+.summary .srow:last-child h3 { color: var(--accent); font-size: 26px; }
+
+/* 6: side stats without panels */
+.bigstat .side .sideitem { padding: 0 0 14px 22px; border-left: 1px solid var(--line); }
+.bigstat .side .sideitem + .sideitem { padding-top: 6px; }
+
+/* 8: banner is plain bold text */
+.gap .banner { font-size: 24px; font-weight: 700; color: var(--ink); }
+
+/* 9-10 */
+.persona .card { background: none; padding: 0 26px 0 0; border-right: 1px solid var(--line); }
+.persona .grow.wrap { padding-left: 4px; }
+
+/* 11: struck-through "Not", numbered list */
+.strike { position: relative; display: inline-block; }
+.strike::after { content: ""; position: absolute; left: -6px; right: -6px; top: 42%; height: 14px; background: url(art/strike.svg) no-repeat center / 100% 100%; }
+.nots .three .num3 { display: grid; grid-template-columns: 54px 1fr; gap: 6px; align-items: start; font-size: 20px; }
+.nots .three .num3 b { font-family: var(--font-display); font-style: italic; font-weight: 900; font-size: 64px; line-height: .9; color: var(--accent); }
+.nots .three .num3 h3 { font-size: 23px; }
+.nots .not { font-size: 20px; }
+.nots .not h3 { color: var(--heart); font-size: 24px; }
+
+/* 12: our row in red between red rules */
+table.cmp tr.mine td { background: none; color: var(--accent); font-weight: 700; border-top: 3px solid var(--accent); border-bottom: 3px solid var(--accent); }
+table.cmp th { border-bottom: 2px solid var(--line); }
+
+/* 14: three stamps joined by a dashed path */
+.ladder .rungs { display: grid; grid-template-columns: 1fr 54px 1fr 54px 1fr; align-items: start; gap: 0; flex: none; }
+.ladder .rung { background: none; border: none; padding: 0 6px; min-height: 0 !important; }
+.ladder .rung .stamp { margin: 4px 0 14px; display: block; }
+.dashpath { width: 54px; height: auto; margin-top: 58px; display: block; }
+.ladder .rung .amt { font-size: 38px; }
+
+/* 16: plain bold text joined by hand-drawn arrows */
+.flow .lane { grid-template-columns: 100px 230px 76px 230px 1fr; }
+.flow .node { background: none; border: none; padding: 0; text-align: left; font-size: 23px; font-weight: 700; color: var(--ink); }
+.harrow { width: 76px; height: auto; display: block; }
+.flow .feasible { font-size: 21px; font-weight: 700; }
+.flow .outline { font-size: 21px; }
+
+/* 17: three big italic words joined by arrows; the profit side behind a hairline */
+.impact .chain { display: grid; grid-template-columns: 1fr 58px 1fr 58px 1fr; align-items: start; }
+.impact .chain .link h3 { font-family: var(--font-display); font-style: italic; font-weight: 900; font-size: 36px; color: var(--accent); line-height: 1.1; margin-bottom: 8px; }
+.impact .chain .link { font-size: var(--size-min); }
+.impact .chain .harrow { width: 58px; margin-top: 14px; }
+.impact .profit { border-left: 1px solid var(--line); padding-left: 24px; }
+
+/* 18: the ask inside the red oval */
+.ask .askrow { display: flex; gap: 24px; align-items: center; flex: none; }
+.ask .askleft { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 14px; }
+.ask .story.asks { font-size: 23px; }
+.ask .story.asks::before { content: none; }
+.ask .pitch { font-family: var(--font-display); font-style: italic; font-weight: 800; color: var(--accent); font-size: 28px; line-height: 1.25; max-width: none; }
+.oval-ask { position: relative; width: 560px; height: 318px; flex: none; }
+.oval-ask > img { position: absolute; inset: 0; width: 100%; height: 100%; }
+.asktext { position: absolute; inset: 0; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; padding: 0 74px; color: var(--paper); }
+.asktext h3 { font-family: var(--font-display); font-style: italic; font-weight: 900; font-size: 38px; color: var(--paper); margin: 0 0 4px; }
+.asktext p { font-size: 26px; font-weight: 700; line-height: 1.2; }
+.ask .askbottom { display: flex; gap: 28px; align-items: center; flex: none; }
+.ask .askbottom .stamp { width: 250px; flex: none; margin-left: 4px; }
+.ask .askbottom ul.bullets { font-size: 20px; flex: 1; }
+
+/* 20: appendix table */
+table.money tr.head td { background: none; color: var(--accent); border-top: 3px solid var(--accent); border-bottom: 3px solid var(--accent); }
+
+/* v2 fixes */
+.team .halves { grid-template-columns: 1fr 170px 1fr; }
+.amp { font-size: 150px; }
+.team .half ul.bullets { font-size: 22px; }
+.nots .not { border: none; background: none; border-radius: 0; padding: 0 22px 0 0; }
+.nots .three > .not + .not { padding-left: 22px; }
+.nots .three > * + * { border-left: 1px solid var(--line); }
+table.cmp td { padding: 6px 12px; }
+.table .body { gap: 8px; }
+.ladder .rung .stamp { width: 216px !important; }
+.dashpath { margin-top: 50px; }
+.coaches .four .col { font-size: 21px; }
+.coaches .four .col h3 { font-size: 25px; }
+.flow .outline { padding: 0; }
+.flow .node { font-size: 25px; }
+.flow .ltext { font-size: 21px; }
+.impact .chain .link { font-size: 21px; }
+.impact .chain .link h3 { font-size: 33px; }
+.impact .profit { flex: .8; font-size: 21px; }
+.impact .chain { flex: 2.4; }
+.path .steps { margin-bottom: -6px; }
+.path .row.lower .grow { gap: 10px; }
+.path .row.lower .stamp { width: 320px; }
+.strike::after { top: 30%; height: 18px; }
+.team .half ul.bullets { font-size: 24px; }
+.team .half h3 { font-size: 34px; }
+.team .half .role { font-size: 23px; }
+.flow .lanes { gap: 24px; }
+.flow .outline { font-size: 23px; }
+.flow .feasible { font-size: 23px; }
+.coaches .quote { font-size: 27px; }
+.coaches .four .col { font-size: 22px; }
+.impact .chain .link { font-size: 22px; }
+.impact .profit { font-size: 22px; }
+.impact .chain .link h3 { font-size: 34px; }

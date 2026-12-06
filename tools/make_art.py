@@ -180,6 +180,35 @@ def heart_underline():
     (OUT / "heart-underline.svg").write_text(svg(300, 36, body))
 
 
+def mini_heart():
+    """A small brick heart for the 'Their story' aside, 28 x 26."""
+    d = heart_path(14, 12, 10, wobble=0.05, rnd=random.Random(3))
+    (OUT / "mini-heart.svg").write_text(svg(28, 26, f'<path d="{d}" fill="{B}"/>'))
+
+
+def strike():
+    """A hand-drawn red strike-through, 200 x 16, stretched over the word 'Not'."""
+    d = "M3,9 C40,5 70,12 104,8 C140,4 168,11 197,7"
+    d2 = "M6,12 C50,9 90,13 130,10 C160,8 180,11 194,10"
+    body = (f'<path d="{d}" fill="none" stroke="{R}" stroke-width="7" stroke-linecap="round"/>'
+            f'<path d="{d2}" fill="none" stroke="{R}" stroke-width="3.5" stroke-linecap="round" opacity=".7"/>')
+    (OUT / "strike.svg").write_text(svg(200, 16, body))
+
+
+def arrow_hand():
+    """A hand-drawn solid arrow, 90 x 30."""
+    body = (f'<path d="M4,16 C26,13 48,18 76,15" fill="none" stroke="{R}" stroke-width="4" stroke-linecap="round"/>'
+            f'<path d="M64,5 C72,9 80,13 84,15 C79,19 71,23 63,26" fill="none" stroke="{R}" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>')
+    (OUT / "arrow-hand.svg").write_text(svg(90, 30, body))
+
+
+def arrow_dash():
+    """A hand-drawn dashed path that curves up and ends in an arrowhead, 110 x 44."""
+    body = (f'<path d="M4,30 C26,10 56,8 92,20" fill="none" stroke="{R}" stroke-width="4" stroke-linecap="round" stroke-dasharray="9 9"/>'
+            f'<path d="M80,8 C88,12 96,17 100,21 C94,26 86,31 78,34" fill="none" stroke="{R}" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>')
+    (OUT / "arrow-dash.svg").write_text(svg(110, 44, body))
+
+
 if __name__ == "__main__":
     OUT.mkdir(parents=True, exist_ok=True)
     hearts_cluster("hearts-a", 220, 150, 9, seed=4)
@@ -188,6 +217,10 @@ if __name__ == "__main__":
     heart_loop()
     heart_band()
     heart_underline()
+    mini_heart()
+    strike()
+    arrow_hand()
+    arrow_dash()
     oval()
     scenes()
     print("wrote", sorted(p.name for p in OUT.glob("*.svg")))
