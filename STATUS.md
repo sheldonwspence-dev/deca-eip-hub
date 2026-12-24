@@ -69,6 +69,7 @@ See [ADVIK_NOW.md](ADVIK_NOW.md). In short: (1) the eight growth drawings, by Ja
 
 | Task | Owner | Notes |
 |---|---|---|
+| Run the accuracy and flower fixes prompt | Sheldon | By Dec 27 |
 | Read the leaner deck aloud once; flag any slide that is still too heavy (12, 15, 16, 10) | Sheldon | By Jan 3 |
 | Growth drawings 1-8 | Advik | By Jan 3 |
 | Agree the profit split (80/20 is now on slides 16 and 17) | Both | See Open decisions |
