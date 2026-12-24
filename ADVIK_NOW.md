@@ -4,7 +4,9 @@ Last updated: 2026-12-24, by Sheldon (Claude chat). Full plan: [deck/scdc-plan.m
 
 **Final draft due Mon Jan 11, 2027, 11:59pm. SCDC is Feb 26-28.** Live deck: https://deca-eip-hub.vercel.app. PDF: [deck/CommonGround-scdc-deck.pdf](deck/CommonGround-scdc-deck.pdf).
 
-**Done:** the logo, and the toddler test (saved in [outputs/advik/](outputs/advik/2026-12-24-toddler-test.md)). Sheldon is deciding on its main proposal: pictures carry the garden, words stay plain.
+**Done:** the logo, and the toddler test (saved in [outputs/advik/](outputs/advik/2026-12-24-toddler-test.md)). Sheldon approved its main proposal: pictures carry the garden, words stay plain.
+
+**Please agree or push back:** Sheldon decided your firm (the judge) gets its $2.0M back first, and then we split the profit. The suggested split is 80% to your firm and 20% to us, the common fund split (S59). Math in [deck/after-districts.md](deck/after-districts.md).
 
 ## Your tasks
 

@@ -47,7 +47,7 @@ These are for the live presentation, not the district PDF.
   - the three roles of money drawn as an animated flow.
   Everything must run from the laptop with no internet, and the print version must stay 20 static slides.
 
-## What does your firm get for $2.0M? (open, Dec 24)
+## What does your firm get for $2.0M? (Dec 24: paid back first, then a split; split still open)
 
 The deck gives Common Ground's share of each company but not your firm's share of Common Ground. A judge playing a VC is likely to ask. It also changes whether our own example works.
 
@@ -60,7 +60,10 @@ Slide 17's example: one company sells for $50M, Common Ground owns 15%, so Commo
 | 30% | $2.25M | Slight gain |
 | Paid back first, then 20% of the rest | $3.1M | 1.55x |
 | Paid back first, then 50% of the rest | $4.75M | 2.4x |
+| Paid back first, then 80% of the rest | $6.4M | 3.2x |
 
-These percentages are examples for the discussion, not decisions. They leave out first pick, which is a separate investment with its own return. Sheldon and Advik decide; an adult with investing experience should check the terms.
+**Sheldon chose paid back first (Dec 24).** In many funds the investors get their money back first and then 80% of the profit, with 20% to the managers (S59; some funds add a minimum return in between). A judge will likely know that split, so asking for more than 20% needs a reason, such as the hands-on work we do.
+
+The percentages in the table are examples, not decisions. They leave out first pick, which is a separate investment with its own return. Sheldon and Advik decide; an adult with investing experience should check the terms.
 
 Other questions from Advik's toddler test that the deck doesn't answer: how we judge fit, why 10 pairs become 6 and then 4, why mentors who don't invest would help, whether experts want to start companies, what happens when a company fails, and how long until Common Ground earns money.

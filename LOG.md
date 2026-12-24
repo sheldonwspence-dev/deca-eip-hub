@@ -168,6 +168,11 @@ Format:
 - Produced: Saved the toddler test. Wrote the plain-language prompt (not run; waiting for Sheldon). Brought STATUS.md deadlines and tasks up to date and rewrote ADVIK_NOW.md with three current tasks. Added the "what does your firm get for $2.0M" math to deck/after-districts.md. No deck changes.
 - Files: [prompts/2026-12-24-plain-language-pass.md](prompts/2026-12-24-plain-language-pass.md), [STATUS.md](STATUS.md), [ADVIK_NOW.md](ADVIK_NOW.md), [deck/scdc-plan.md](deck/scdc-plan.md), [deck/after-districts.md](deck/after-districts.md)
 
+### 2026-12-24 — Sheldon — Claude (chat)
+- Asked: Approve plain words; your firm is paid back first, then a split; the branch flowers at the end; Jan 11 is only a submission deadline.
+- Produced: Recorded all four. Updated the plain-language prompt (still not run): one leaner deck, cut lines saved to speaker notes, payback line, flower on slide 18. Added S59 (common 80/20 split) and the matching payout math. The split itself still needs Sheldon and Advik.
+- Files: [prompts/2026-12-24-plain-language-pass.md](prompts/2026-12-24-plain-language-pass.md), [deck/scdc-plan.md](deck/scdc-plan.md), [deck/after-districts.md](deck/after-districts.md), [research/sources.md](research/sources.md), [STATUS.md](STATUS.md), [ADVIK_NOW.md](ADVIK_NOW.md)
+
 ### 2026-12-24 — Sheldon — Claude Code
 - Asked: Run prompts/2026-12-24-plain-language-pass.md (approved by Sheldon).
 - Produced: web/content.js rewritten for slides 1, 4, 5, 7 to 18 and 20 per the prompt (plain words; garden only in pictures and in the names Common Ground, Seed, Sprout, Bloom; mentors instead of coaches; slide 11 three points; slide 12 new question columns, FreeFlow "Not stated on its site"; slide 13 five plain steps; slide 14 "our total share at that point"; slide 15 opens with the county disagreement; slide 16 three money steps with no payback terms; slide 17 corn, one-sentence soil text, $50M x 15% = $7.5M as Common Ground's share; slide 18 closing order). Small layout changes in deck.css and deck.js (cover, ask order, profit title, packet position fix). Words before > after: 1:27>28, 4:120>110, 5:225>190, 7:144>141, 8:193>182, 9:225>224, 10:197>187, 11:176>134, 12:206>204, 13:171>111, 14:165>172, 15:151>148, 16:181>164, 17:146>140, 18:167>119, 20:152>154. Prompt marked DONE; scdc-plan.md mapping corrected.

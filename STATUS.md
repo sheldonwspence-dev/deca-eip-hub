@@ -1,6 +1,6 @@
 # Status
 
-Last updated: 2026-12-24, by Sheldon (Claude chat): toddler test saved; deadlines and tasks brought up to date
+Last updated: 2026-12-24, by Sheldon (Claude chat): plain words approved, paid back first, flower ending, one deck
 
 ## Deadlines
 
@@ -16,9 +16,9 @@ Last updated: 2026-12-24, by Sheldon (Claude chat): toddler test saved; deadline
 
 ## Current phase
 
-**Dec 24 plain-language pass done** (prompts/2026-12-24-plain-language-pass.md, approved by Sheldon): the words no longer use the garden metaphor; pictures and the names Common Ground, Seed, Sprout and Bloom carry it. Slides 1, 4, 5, 7 to 18 and 20 rewritten; 2, 3, 6 and 19 unchanged. Net words down on every slide the prompt named. Slide 12 uses the new question columns with FreeFlow "Not stated on its site". No percentage or payback terms for the $2.0M. Open: whether to simplify slide 3's descriptions and slide 6's statistics wording (Advik suggested; not in the prompt).
+**Dec 24, latest: three decisions from Sheldon.** (1) Pictures carry the garden, words stay plain. (2) Your firm is paid back first, then we split the profit; the split is still open. (3) The branch along the bottom flowers on slide 18. Also, one deck instead of two, because Jan 11 is expected to be only a submission deadline. All of it is in [prompts/2026-12-24-plain-language-pass.md](prompts/2026-12-24-plain-language-pass.md), ready to run. The deck itself hasn't changed yet.
 
-**Dec 24, latest: Advik's toddler test is in** ([outputs/advik/2026-12-24-toddler-test.md](outputs/advik/2026-12-24-toddler-test.md)). Main point: the garden wording gets in the way of the business. Proposed, waiting for Sheldon's OK: pictures carry the garden, words stay plain. The prompt that would apply it is [prompts/2026-12-24-plain-language-pass.md](prompts/2026-12-24-plain-language-pass.md) (not run). Nothing in the deck has changed yet.
+**Dec 24 plain-language pass done** (prompts/2026-12-24-plain-language-pass.md, approved by Sheldon): the words no longer use the garden metaphor; pictures and the names Common Ground, Seed, Sprout and Bloom carry it. Slides 1, 4, 5, 7 to 18 and 20 rewritten; 2, 3, 6 and 19 unchanged. Net words down on every slide the prompt named. Slide 12 uses the new question columns with FreeFlow "Not stated on its site". The first pass left out payback terms and the split; the second pass adds them (see the Dec 24 decisions above). Open: whether to simplify slide 3's descriptions and slide 6's statistics wording (Advik suggested; not in the prompt).
 
 **Dec 24 red removed and weak slides fixed:** no red anywhere in the deck (the --bloom color is gone; the ask and the key numbers are bold forest green; strike is root brown; PDF pixel scan finds no red or pink). Slide 8 has seed, greenhouse and transplant drawings plus a two-roots-one-sprout drawing by the banner; slide 16 has a water tank, watering can and plant-food bag; slide 17's chain is bigger with seed, sprout and harvest icons and the closing line right under it; the root line is thicker and darker. Old strips in web/versions/ still show the red looks on purpose (history).
 
@@ -65,15 +65,15 @@ See [ADVIK_NOW.md](ADVIK_NOW.md). In short: (1) the eight growth drawings, by Ja
 
 | Task | Owner | Notes |
 |---|---|---|
-| Approve or change the plain-words proposal, then run the prompt | Sheldon | By Dec 27 |
+| Run the plain-language prompt | Sheldon | By Dec 27 |
 | Growth drawings 1-8 | Advik | By Jan 3 |
-| What your firm gets for $2.0M | Both | See Open decisions |
-| Ask Mr. Goodman whether the Jan 11 file is judged on its own | Sheldon | Decides how much text stays |
+| Agree the profit split (80/20 suggested) | Both | See Open decisions |
+| Ask Mr. Goodman: do judges read the Jan 11 file before we present, and can we change it afterwards? | Sheldon | Before Jan 7 |
 
 ## Open decisions
 
-- [ ] **What the judge's firm gets for its $2.0M** (share of Common Ground, and whether it is paid back first). The deck doesn't say. Math in [deck/after-districts.md](deck/after-districts.md).
-- [ ] **Plain words, garden pictures** (Advik's toddler test). Waiting for Sheldon.
+- [ ] **The profit split after your firm is paid back.** Paid back first is decided (Sheldon, Dec 24). Math in [deck/after-districts.md](deck/after-districts.md).
+- [x] Plain words, garden pictures (Sheldon, Dec 24).
 - [ ] How we judge that an expert and a builder fit.
 - [ ] Why 10 pairs become 6 and then 4.
 - [ ] What mentors who don't invest get; what happens when a company fails; how long until Common Ground earns money.
@@ -81,6 +81,8 @@ See [ADVIK_NOW.md](ADVIK_NOW.md). In short: (1) the eight growth drawings, by Ja
 - [x] Final studio name: Common Ground (Sheldon, 2026-12-24). Replaces the ACSSpartners placeholder.
 
 ## Proposed north-star changes
+
+- (Claude chat, 2026-12-24) Add to the ask: your firm gets its $2.0M back first, then profit is split. Sheldon decided this; Advik still needs to agree. Not applied.
 
 - (Claude Code, 2026-12-06) NORTH_STAR says body text is never red. The restyle prompt asked for red bold text on slide 5 (the ask row) and slide 12 (our row), so the self-check now allows red only when bold. Proposal: add "except bold red for the ask and our own row." Not applied.
 
