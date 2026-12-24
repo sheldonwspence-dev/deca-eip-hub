@@ -63,10 +63,11 @@ Started Dec 24, 2026. The district round is done: we submitted our final distric
   - Root brown `#84522f` (roots, secondary text accents)
   - Background: warm cream or white; body text in a dark warm ink, never in light green. **Red is cut entirely** (Dec 24): green and brown only.
 
-## Two decks, one content file
+## One deck (Dec 24; replaces the two-deck plan)
 
-- **Jan 11 deck:** the full deck, written to be read without us (per our chapter's guidance, the submitted deck carries more information than a presenting deck). Apply CLEAN wherever it costs no information. To confirm with Mr. Goodman: is this file judged on its own?
-- **SCDC presenting deck (Feb):** the CLEAN version, cut from the same content after Jan 11, plus the website placeholder.
+- Sheldon expects Jan 11 to be only a submission deadline, not judged on its own. So we build one deck, made to be presented, and hand it in on Jan 11.
+- Lines cut from slides go to deck/speaker-notes.md, so we can say them or use them in Q&A.
+- **Still to confirm with Mr. Goodman:** do the judges read the Jan 11 file before we present, and can we change it after Jan 11?
 
 ## Timeline to Jan 11
 
@@ -78,7 +79,7 @@ Started Dec 24, 2026. The district round is done: we submitted our final distric
 | Jan 9 | Rubric checklist; final PDF | Sheldon |
 | Jan 10 | Submit, a day early | Sheldon |
 
-After Jan 11: the CLEAN presenting deck, the website, interviews, Q&A drills and rehearsals, through Feb 25.
+After Jan 11: the website placeholder, interviews, Q&A drills and rehearsals, through Feb 25.
 
 ## Content pass done (Dec 24)
 
@@ -92,6 +93,15 @@ Growth look applied from the locked palette (theme.css, deck.css, deck.js, tools
 
 No red in the deck. Slide 8, 16 and 17 got garden drawings and icons (tools/make_art.py). The root line along the bottom is thicker and darker.
 
-## Proposed, not approved (Dec 24): plain words, garden pictures
+## Approved by Sheldon (Dec 24): plain words, garden pictures
 
-From Advik's toddler test. The garden stays in the name, logo, drawings and stage names (Seed, Sprout, Bloom). The words explain the business directly, so trellis, transplanting, greenhouse, scattering seeds, nutrients and "planting" people go. This would replace part of the theme mapping above. Sheldon approves it by running [prompts/2026-12-24-plain-language-pass.md](../prompts/2026-12-24-plain-language-pass.md).
+From Advik's toddler test. The garden stays in the name, logo, drawings and stage names (Seed, Sprout, Bloom). The words explain the business directly, so trellis, transplanting, greenhouse, scattering seeds, nutrients and "planting" people go. This replaces the theme mapping above wherever the two differ. Applied by [prompts/2026-12-24-plain-language-pass.md](../prompts/2026-12-24-plain-language-pass.md).
+
+## What your firm gets for $2.0M (Sheldon, Dec 24)
+
+- **Paid back first, then we split the profit.** Your firm still owns a share of Common Ground and still gets first pick on next rounds.
+- **The split is open.** 80% to your firm and 20% to us is the common fund split (S59), so it is the easiest to defend. Math in [after-districts.md](after-districts.md). Advik needs to agree.
+
+## Ending (Sheldon, Dec 24)
+
+The branch along the bottom flowers at the end: a bud on slide 17, open on slide 18, and it stays on 19 and 20.

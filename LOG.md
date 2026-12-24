@@ -167,3 +167,8 @@ Format:
 - Asked: Review the no-red deck and Advik's toddler test; keep the hub current.
 - Produced: Saved the toddler test. Wrote the plain-language prompt (not run; waiting for Sheldon). Brought STATUS.md deadlines and tasks up to date and rewrote ADVIK_NOW.md with three current tasks. Added the "what does your firm get for $2.0M" math to deck/after-districts.md. No deck changes.
 - Files: [prompts/2026-12-24-plain-language-pass.md](prompts/2026-12-24-plain-language-pass.md), [STATUS.md](STATUS.md), [ADVIK_NOW.md](ADVIK_NOW.md), [deck/scdc-plan.md](deck/scdc-plan.md), [deck/after-districts.md](deck/after-districts.md)
+
+### 2026-12-24 — Sheldon — Claude (chat)
+- Asked: Approve plain words; your firm is paid back first, then a split; the branch flowers at the end; Jan 11 is only a submission deadline.
+- Produced: Recorded all four. Updated the plain-language prompt (still not run): one leaner deck, cut lines saved to speaker notes, payback line, flower on slide 18. Added S59 (common 80/20 split) and the matching payout math. The split itself still needs Sheldon and Advik.
+- Files: [prompts/2026-12-24-plain-language-pass.md](prompts/2026-12-24-plain-language-pass.md), [deck/scdc-plan.md](deck/scdc-plan.md), [deck/after-districts.md](deck/after-districts.md), [research/sources.md](research/sources.md), [STATUS.md](STATUS.md), [ADVIK_NOW.md](ADVIK_NOW.md)
