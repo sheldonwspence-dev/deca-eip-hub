@@ -1,6 +1,16 @@
 # ADVIK_NOW: Advik's current tasks
 
-> **Dec 24: we are in SCDC prep.** The new direction (growth theme, two roots and a flower) is in [deck/scdc-plan.md](deck/scdc-plan.md). Tasks below are from the district round and are no longer current; new ones coming.
+> **Dec 24: we are in SCDC prep. New tasks below replace everything else in this file.** Full plan: [deck/scdc-plan.md](deck/scdc-plan.md).
+>
+> - Same business idea, new theme: **growth**. New name: **Common Ground**. We are the gardeners, startups are the plants, VCs are the water and nutrients, and the two founders are two roots that grow into one plant. Every dating element is gone.
+> - Final draft due **Jan 11, 11:59pm**. SCDC is **Feb 26–28**.
+>
+> **Your tasks now**
+> 1. **Logo options.** Have ChatGPT draw 3 different takes on our symbol: two roots growing together and sprouting one flower. Simple, flat, works small and in one color. No text in the image. Send all 3; we pick one.
+> 2. **Toddler test of the district deck.** Upload deck/ACSSpartners-district-deck.pdf to ChatGPT and list every word or sentence a smart 12-year-old wouldn't understand (for example SAFE, MFN, equity, IP), by slide number, with a plainer way to say it.
+> 3. **Hold off on new Maya and Daniel art** until Sheldon confirms the color palette.
+>
+> End with a HUB UPDATE as usual.
 
 Last updated: 2026-12-06, 2pm, by Sheldon (Claude chat). Full rules: [NORTH_STAR.md](NORTH_STAR.md).
 

@@ -26,6 +26,47 @@ Started Dec 24, 2026. The district round is done: we submitted our final distric
 - **Romeo and Juliet framing** (Dec 6). Likely replaced by the growth theme; confirm before dropping.
 - **Live-website extras** from Dec 6 (match moment, stage click-through, ask calculator, money flow). Revisit when the website is built.
 
-## Open questions (Sheldon to answer)
+## Decisions (Sheldon, Dec 24)
 
-See the Dec 24 chat; answers get recorded here.
+- **The business idea stays the same.** Only the theme changes.
+- **No district feedback** was returned, so there are no judge comments to work from.
+- **Deadlines:** final draft due **Sun Jan 11, 2027, 11:59pm**; **SCDC is Feb 26–28, 2027**.
+- **Full swap:** every dating and matchmaker element goes (red and cream, hearts, couples therapists, dating stage names, "not an open relationship").
+- **Metaphor:** we are the gardeners, the startups are the plants, and VCs are the water and nutrients. The two founders are the two roots of each plant.
+- **Keep Maya, Daniel and Soilgrowth.** Add a line showing the model works in any field, so the deck doesn't read as farming-only.
+- **Build on Vercel** (the web deck), and export a PDF for submission.
+- **New name: Common Ground** (replaces ACSSpartners).
+- **Advik:** same split as before; his ChatGPT still has no write access, so we keep relaying HUB UPDATEs.
+
+## Proposed theme mapping (waiting on Sheldon's OK)
+
+| Piece | Growth version |
+|---|---|
+| ACSSpartners | Common Ground |
+| Matchmaker | The gardener: we plant two roots together and tend them |
+| Expert and builder | The two roots of one plant |
+| The startup | The plant |
+| Stages 1, 2, 3 | Seed ($50K), Sprout ($75K), Bloom ($125K) |
+| Studio's stage funding | Watering each plant, a little at a time |
+| Your firm (the judge) | The water supply for the whole garden; first pick of every harvest |
+| Partner VCs and angels | Nutrients for the next growth spurt (the next round) |
+| Coaches (old "couples therapists") | The trellis: support while it grows |
+| Competitors | Not scattering seeds and hoping (self-serve), not transplanting (studios grow the idea, then plant a founder in it), not a three-month greenhouse (cohorts) |
+| "We only win when the match lasts" | "We only win when it blooms" |
+
+## Two decks, one content file
+
+- **Jan 11 deck:** the full deck, written to be read without us (per our chapter's guidance, the submitted deck carries more information than a presenting deck). Apply CLEAN wherever it costs no information. To confirm with Mr. Goodman: is this file judged on its own?
+- **SCDC presenting deck (Feb):** the CLEAN version, cut from the same content after Jan 11, plus the website placeholder.
+
+## Timeline to Jan 11
+
+| By | What | Who |
+|---|---|---|
+| Dec 27 | Approve the mapping and taglines; content pass (name, growth language, plain words) | Sheldon, Claude Code |
+| Jan 3 | New illustrations in the growth style; design pass (green palette, roots-and-flower motif) | Advik (art), Claude Code (layout) |
+| Jan 7 | Cold reads by Advik and one adult who doesn't know the idea (the Toddler test); fixes | Both |
+| Jan 9 | Rubric checklist; final PDF | Sheldon |
+| Jan 10 | Submit, a day early | Sheldon |
+
+After Jan 11: the CLEAN presenting deck, the website, interviews, Q&A drills and rehearsals, through Feb 25.

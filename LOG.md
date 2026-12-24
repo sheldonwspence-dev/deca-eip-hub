@@ -122,3 +122,8 @@ Format:
 - Asked: Keep the ideas we have and record the SCDC pivot.
 - Produced: deck/scdc-plan.md (growth theme, two-roots-and-flower symbol, one slideshow now and a website later, CLEAN/DIRT/Toddler principles, carried-over and parked ideas). STATUS.md and ADVIK_NOW.md point to it.
 - Files: [deck/scdc-plan.md](deck/scdc-plan.md), [STATUS.md](STATUS.md), [ADVIK_NOW.md](ADVIK_NOW.md)
+
+### 2026-12-24 — Sheldon — Claude (chat)
+- Asked: Record Sheldon's answers on the SCDC direction.
+- Produced: deck/scdc-plan.md now has the decisions (same business, full theme swap to growth, name Common Ground, deadlines Jan 11 and Feb 26–28, keep Maya/Daniel/Soilgrowth, build on Vercel and export a PDF), a proposed theme mapping awaiting approval, the two-deck plan and a timeline. ADVIK_NOW.md has new tasks: logo options and a plain-language test of the district deck.
+- Files: [deck/scdc-plan.md](deck/scdc-plan.md), [ADVIK_NOW.md](ADVIK_NOW.md)
