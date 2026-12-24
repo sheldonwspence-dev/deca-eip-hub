@@ -1,6 +1,6 @@
 # Fixes after the lean pass (accuracy, money flow, flower)
 
-Status: READY, not run. Written by Claude (chat) after checking all 20 slides at commit ae7d47f.
+Status: DONE (Dec 24, 2026). Written by Claude (chat) after checking all 20 slides at commit ae7d47f.
 
 Small fixes only. Don't redesign, and don't rework slides 9 and 10: new art arrives by Jan 3. Every line you cut goes into deck/speaker-notes.md first.
 

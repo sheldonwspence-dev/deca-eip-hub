@@ -55,13 +55,13 @@ window.DECK = {
     /* 5 */ {
       type: "summary", section: "I. Overview",
       headline: "Overview: the idea, our customers and the problem",
-      statement: "Common Ground pairs an expert with an AI builder, then funds and guides them.",
+      statement: "Common Ground pairs an expert who has an idea with an AI builder who can build it, then funds and guides them.",
       rows: [
-        ["The idea", "We take a share of each company, so we earn when it succeeds."],
-        ["Our customers", "Experts with a problem. AI builders who can build."],
-        ["The problem", "The two rarely meet."],
-        ["Why it's worth pursuing", "Only 40% of new PhDs with jobs lined up now head to academia, down from 56% (NCSES, 2026)."],
-        ["The ask", "$2.0M for our first 10 pairs, with first pick on each next round."]
+        ["The idea", "The expert brings the idea. We find the builder, fund the first steps and take a share of the company."],
+        ["Our customers", "Experts who know a problem worth solving, and AI builders looking for one."],
+        ["The problem", "The two rarely meet, so good ideas go unbuilt."],
+        ["Why it's worth pursuing", "Teams with similar talent but different specialties build bigger, longer-lived firms (Acabbi et al., 2026). AI helped developers finish a coding task 55.8% faster (Peng et al., 2023)."],
+        ["The ask", "$2.0M for 10 pairs over 18 months, with first pick on each company's next round."]
       ]
     },
     /* 6 */ {
@@ -70,7 +70,7 @@ window.DECK = {
       hero: { value: "40%", text: "of new U.S. doctorate holders with a job lined up were headed to academia in 2024, down from 56% in 2004 (NCSES, 2026)." },
       side: [
         { value: "30%", text: "of new science and engineering doctorates had no job or postdoc (short research job) lined up in 2024 (NCSES, 2026)." },
-        { value: "1 in 8", text: "engineering PhD graduates gets a professor job on the permanent track (Roy et al., 2024)." }
+        { value: "1 in 8", text: "engineering PhD graduates gets a professor job on the permanent track, on average (Roy et al., 2024)." }
       ],
       story: "Maya's lab has three PhDs graduating and one job opening. She knows a real problem, but has no builder and no money."
     },
@@ -91,7 +91,7 @@ window.DECK = {
         ["Group programs", "Three months to find a co-founder (Entrepreneur First, n.d.)."],
         ["Startup studios", "The studio owns the first idea, then hires a founder (FreeFlow Ventures, n.d.)."]
       ],
-      evidence: "Root cause: founders with different skills rarely start firms together, though such teams grow bigger and last longer (Acabbi et al., 2026).",
+      evidence: "Root cause: teams with similar talent but different specialties build bigger, longer-lived firms. Yet founders with different skills are less likely to start firms together (Acabbi et al., 2026).",
       relevance: "Relevance: if they never meet, your firm never funds their company.",
       banner: "Common Ground starts with the expert's idea, then finds the builder."
     },
@@ -136,7 +136,7 @@ window.DECK = {
         ["Not a group program", "Three months to find a co-founder."]
       ],
       statement: "Our value proposition: we give an expert the AI co-founder their idea needs. Then we fund and coach the pair until investors can back the company.",
-      lead: "With Common Ground you get:",
+      lead: "What we promise the expert:",
       yes: [
         ["Your idea", "The expert brings it."],
         ["Your partner", "We find and test the builder."],
@@ -150,7 +150,7 @@ window.DECK = {
       rows: [
         ["Y Combinator Co-Founder Matching", "Anyone who joins.", "You do, with a matching tool.", "No one. It is free.", "None."],
         ["Entrepreneur First", "Individuals.", "Entrepreneur First, in a three-month program.", "$125K, plus an optional second $125K (U.S.).", "8% for the first $125K."],
-        ["FreeFlow Venture Studio", "The studio.", "The studio hires a founder.", "Not stated on its site.", "Not stated on its site."],
+        ["FreeFlow Venture Studio", "The studio.", "The studio hires a founder.", "The studio builds the first version and handles tech, legal and ops. No amounts listed.", "Not listed on its studio page."],
         ["Common Ground", "The expert.", "We introduce tested builders. Both must agree.", "Up to $250K in three steps, plus mentors.", "Our total share reaches 12–18%."]
       ],
       highlightLast: true,
@@ -201,24 +201,27 @@ window.DECK = {
       type: "flow", section: "V. Solution",
       headline: "Feasibility: three roles of money, kept separate",
       roles: [
-        { tag: "Role 1", from: "Your firm", to: "Common Ground", text: "You invest $2.0M in us and own a share of Common Ground." },
+        { tag: "Role 1", from: "Your firm", to: "Common Ground", text: "You invest $2.0M in Common Ground, not in each company directly." },
         { tag: "Role 2", from: "Common Ground", to: "The pairs", text: "We invest up to $250,000 in each pair, in three steps." },
-        { tag: "Role 3", from: "Strong companies", to: "Next round", text: "Strong companies raise more, and your firm picks first." }
+        { tag: "Role 3", from: "Your firm, then partner VCs", to: "Strong companies", text: "When they raise more money, your firm picks first." }
       ],
-      payback: "Your firm gets its $2.0M back first. Then we split the profit: 80% to your firm, 20% to us.",
-      feasible: "Why it's feasible: no new technology to invent, and $50,000 first checks limit the risk on any one pair. Full budget: slide 20.",
-      note: "Common Ground earns when its companies are sold."
+      payback: "When a company is sold, your firm gets its $2.0M back first. Then we split the profit: 80% to your firm, 20% to us.",
+      feasible: "Why it's feasible: no new technology to invent, and $50,000 first checks limit the risk on any one pair. Full budget: slide 20."
     },
     /* 17 */ {
       type: "impact", section: "VI. Conclusion", illustrative: true,
       headline: "Why it's worth pursuing: healthier soil, more food",
       chain: [
         ["Healthy soil", "Soils produce more than 95% of the food we eat (FAO, 2026a)."],
-        ["Higher yields", "Corn and wheat yields are higher in soil with more organic carbon (Oldfield et al., 2019)."],
+        ["Higher yields", "On average, corn and wheat yields are higher in soil with more organic carbon (Oldfield et al., 2019)."],
         ["More food", "About 645 million people faced hunger in 2025 (FAO, 2026b)."]
       ],
-      profitTitle: "Example: what your firm gets",
-      profit: "$50M sale × 15% = $7.5M to Common Ground. Your firm gets $2.0M back first, then 80% of the other $5.5M ($4.4M): $6.4M in all. An example, not a forecast, before costs and later investors.",
+      figs: [
+        ["$50M", "one company is sold"],
+        ["$7.5M", "Common Ground's 15%"],
+        ["$6.4M", "your firm: $2.0M back, plus 80% of the other $5.5M"]
+      ],
+      figNote: "An example, not a forecast. Before costs and later investors.",
       closer: "That's one pair. A first group is ten."
     },
     /* 18 */ {
@@ -227,7 +230,7 @@ window.DECK = {
       story: "Maya understands the problem. Daniel can build the solution. Common Ground lets them build it together.",
       pitch: "Patient with the people. Strict with the money.",
       bullets: [
-        "The evidence: 40% of new PhDs with jobs head to academia, down from 56% (NCSES, 2026). AI made developers 55.8% faster (Peng et al., 2023). 645 million people faced hunger in 2025 (FAO, 2026b)."
+        "AI helped developers finish a coding task 55.8% faster (Peng et al., 2023). Teams with similar talent but different specialties build bigger, longer-lived firms (Acabbi et al., 2026)."
       ],
       ask: "Your firm invests $2.0M in Common Ground. That launches a first group of 10 pairs over 18 months. Your firm gets first pick on each company's next round."
     },

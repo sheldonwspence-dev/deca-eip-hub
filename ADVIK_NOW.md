@@ -1,6 +1,6 @@
 # ADVIK_NOW: Advik's current tasks
 
-Last updated: 2026-12-24, by Sheldon (Claude Code). Full plan: [deck/scdc-plan.md](deck/scdc-plan.md). Full rules: [NORTH_STAR.md](NORTH_STAR.md).
+Last updated: 2026-12-24, by Sheldon (Claude Code). Slide 17 now shows $50M, $7.5M, $6.4M; slide 18 has a redrawn flower. Full plan: [deck/scdc-plan.md](deck/scdc-plan.md). Full rules: [NORTH_STAR.md](NORTH_STAR.md).
 
 **Final draft due Mon Jan 11, 2027, 11:59pm. SCDC is Feb 26-28.** Live deck: https://deca-eip-hub.vercel.app. PDF: [deck/CommonGround-scdc-deck.pdf](deck/CommonGround-scdc-deck.pdf).
 

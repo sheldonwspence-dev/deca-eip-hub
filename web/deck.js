@@ -19,7 +19,7 @@
   const story = (s) => (s ? `<div class="story"><i class="mh"></i>Their story: ${rich(s)}</div>` : "");
   const harrow = (cls) => `<img class="harrow ${cls || ""}" src="art/arrow-hand.svg" alt="" aria-hidden="true">`;
   const dash = () => `<img class="dashpath" src="art/arrow-dash.svg" alt="" aria-hidden="true">`;
-  const notH = (h) => rich(h).replace(/^Not /, '<span class="strike">Not</span> ');
+  const notH = (h) => rich(h);
 
   // in-flow illustration in a seed-packet frame (art/pic-<name>.webp, made by tools/make_photos.py)
   const stamp = (name, cls, style) => `<div class="deco in packet ${cls || ""}"${style ? ` style="${style}"` : ""} aria-hidden="true"><i class="fold"></i><img src="art/pic-${name}.webp" alt=""></div>`;
@@ -78,7 +78,7 @@
       <div class="steps">${s.steps.map(([h, t], i) => `<div class="step"><div class="dot">${i + 1}</div><h3>${rich(h)}</h3>${P(t)}</div>`).join("")}</div>
       <div class="row lower"><div class="grow">${P(s.note, "note")}${story(s.story)}${solves(s)}</div>${stamp("handshake", "tiltr")}</div>`,
     ladder: (s) => `
-      <div class="rungs">${s.stages.map((g, i) => `${i ? dash() : ""}<div class="rung">${stamp(["whiteboard", "farmer", "party"][i], i % 2 ? "tiltr" : "tilt")}<img class="stage-icon" src="art/icon-${["seed", "sprout", "bloom"][i]}.svg" alt="" aria-hidden="true"><h3>${rich(g.name)}</h3><div class="amt">${rich(g.amount)}</div>
+      <div class="rungs">${s.stages.map((g, i) => `${i ? dash() : ""}<div class="rung">${stamp(["whiteboard", "farmer", "party"][i], i % 2 ? "tiltr" : "tilt")}<img class="stage-icon" src="art/icon-${["seed", "sprout", "bloom"][i]}.svg" alt="" aria-hidden="true"><h3>${rich(g.name).replace(" (", "<br>(")}</h3><div class="amt">${rich(g.amount)}</div>
         <div class="test">${rich(g.test)}</div><div class="eq">${rich(g.equity)}</div></div>`).join("")}</div>
       ${P(s.note, "note")}${story(s.story)}${solves(s)}`,
     coaches: (s) => `
@@ -92,14 +92,12 @@
         <div class="node">${rich(r.to)}</div><div class="ltext">${rich(r.text)}</div></div>`).join("")}</div>
       ${s.payback ? `<div class="payback">${rich(s.payback)}</div>` : ""}
       ${s.feasible ? `<div class="feasible">${rich(s.feasible)}</div>` : ""}
-      <div class="outline">${rich(s.note)}</div>`,
+      ${s.note ? `<div class="outline">${rich(s.note)}</div>` : ""}`,
     impact: (s) => `
-      <div class="row">
-        <div class="chain">${s.chain.map(([h, t], i) => `${i ? harrow("chevarrow") : ""}<div class="link"><img class="bigicon" src="art/icon-${["seed", "sprout", "harvest"][i]}.svg" alt="" aria-hidden="true"><h3>${rich(h)}</h3>${P(t)}</div>`).join("")}</div>
-        <div class="profit"><h3>${rich(s.profitTitle || "The profit side")}</h3>${P(s.profit)}</div>
-      </div>
+      <div class="chain">${s.chain.map(([h, t], i) => `${i ? harrow("chevarrow") : ""}<div class="link"><img class="bigicon" src="art/icon-${["seed", "sprout", "harvest"][i]}.svg" alt="" aria-hidden="true"><h3>${rich(h)}</h3>${P(t)}</div>`).join("")}</div>
       <div class="closer">${rich(s.closer)}</div>
-      ${s.caveat ? `<div class="note caveat">${rich(s.caveat)}</div>` : ""}`,
+      <div class="figs">${s.figs.map(([v, t], i) => `${i ? harrow("figarrow") : ""}<div class="fig${i === 2 ? " big" : ""}"><div class="fv">${rich(v)}</div><div class="ft">${rich(t)}</div></div>`).join("")}</div>
+      <div class="fignote">${rich(s.figNote)}</div>`,
     ask: (s) => `
       <div class="askrow">
         <div class="askleft"><div class="story asks">${rich(s.story)}</div></div>
@@ -147,12 +145,15 @@
   // Its own small element (not part of the root line) so the self-check can test it against the text.
   const flower = (n) => {
     if (n < 18) return "";
-    const k = n === 18 ? 1 : 0.62, W = 110, H = Math.round(124 * k), cx = W / 2, by = H - 9;   // by: the line's height above the slide edge
-    const petals = [0, 60, 120, 180, 240, 300].map((a, i) => `<ellipse cx="0" cy="-23" rx="12" ry="21" transform="rotate(${a})" fill="${i % 2 ? "#649c40" : "#126438"}"/>`).join("");
-    const art = `<path d="M0,0 C-3,-22 5,-40 0,-62" stroke="#6a4024" stroke-width="5" stroke-linecap="round" fill="none"/>`
-      + `<path d="M0,-18 q-6,-3 -17,-1 q4,10 17,1 z" fill="#126438"/><path d="M0,-30 q5,-3 16,-2 q-4,10 -16,2 z" fill="#649c40"/>`
-      + `<g transform="translate(0,-62)">${petals}<circle r="10" fill="#6a4024"/></g>`;
-    return `<svg class="deco flower" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" style="left:1030px;bottom:0" aria-hidden="true"><g transform="translate(${cx},${by}) scale(${k})">${art}</g></svg>`;
+    const k = n === 18 ? 1 : 0.62, W = 130, H = Math.round(160 * k), cx = W / 2, by = H - 9;   // by: the line's height above the slide edge
+    const pet = (a, fill, len = 54, rx = 12) => `<ellipse cx="0" cy="${-len / 2}" rx="${rx}" ry="${len / 2}" transform="rotate(${a})" fill="${fill}"/>`;
+    // side view: a stem, two leaves low down, and the logo's bud opened into a cup of petals around a brown center
+    const art = `<path d="M0,0 C-4,-30 5,-60 0,-96" stroke="#6a4024" stroke-width="5" stroke-linecap="round" fill="none"/>`
+      + `<path d="M-1,-18 C-14,-30 -36,-30 -46,-20 C-34,-8 -14,-8 -1,-18 z" fill="#126438"/>`
+      + `<path d="M1,-40 C14,-54 36,-54 46,-44 C34,-30 14,-30 1,-40 z" fill="#649c40"/>`
+      + `<g transform="translate(0,-92)">${pet(-58, "#126438", 50, 11)}${pet(58, "#126438", 50, 11)}${pet(-30, "#649c40", 56, 12)}${pet(30, "#649c40", 56, 12)}`
+      + `<ellipse cx="0" cy="-6" rx="11" ry="7" fill="#6a4024"/>${pet(0, "#126438", 58, 13)}${pet(-10, "#649c40", 40, 9)}${pet(10, "#649c40", 40, 9)}</g>`;
+    return `<svg class="deco flower" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" style="left:1035px;bottom:0" aria-hidden="true"><g transform="translate(${cx},${by}) scale(${k})">${art}</g></svg>`;
   };
   const artFor = (n) => (SPRIGS[n] || "") + (n > 1 ? img("logo-mark.png", "", "logomark") : "") + roots(n) + flower(n);
 

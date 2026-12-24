@@ -183,3 +183,40 @@ Removed from the slide: Brynjolfsson, E., Chandar, B., & Chen, R. (2026, August 
 ## Slide 20: Appendix
 
 No cuts.
+
+---
+
+# Third pass (accuracy and flower fixes, Dec 24)
+
+Lines replaced or cut in this pass, word for word, under their slide numbers.
+
+## Slide 5
+- "Only 40% of new PhDs with jobs lined up now head to academia, down from 56% (NCSES, 2026)." (still on slide 6)
+- Statement: "Common Ground pairs an expert with an AI builder, then funds and guides them."
+- The idea: "We take a share of each company, so we earn when it succeeds."
+- Our customers: "Experts with a problem. AI builders who can build."
+- The problem: "The two rarely meet."
+- The ask: "$2.0M for our first 10 pairs, with first pick on each next round."
+
+## Slide 8
+- "Root cause: founders with different skills rarely start firms together, though such teams grow bigger and last longer (Acabbi et al., 2026)." The source says "less likely," not "rarely," and is about people of similar talent (S51).
+
+## Slide 11
+- Lead: "With Common Ground you get:" (now "What we promise the expert:"). The strike-through on "Not" is gone.
+
+## Slide 12, FreeFlow
+- "The studio hires a lead founder or founding team after a quick test." Old cells: "Not stated on its site." (money and share). On the studio page (read again Dec 24): "IP-First. High Equity. Co-Founding."; "High Equity Co-Founding (We invest & build)"; "Our internal operator pods build the V1. Tech, legal, and ops are handled centrally"; "We facilitate the Seed round through our Investments+ network"; the EIR program lists "Day 1 Salary" with no figure. No amounts or percentages anywhere. Say "high equity, no percentage listed" if asked about the share.
+
+## Slide 16
+- Role 1: "You invest $2.0M in us and own a share of Common Ground."
+- Role 3: "Strong companies → Next round: Strong companies raise more, and your firm picks first."
+- Payback: "Your firm gets its $2.0M back first. Then we split the profit: 80% to your firm, 20% to us."
+- "Common Ground earns when its companies are sold."
+
+## Slide 17
+- Money as a sentence: "$50M sale × 15% = $7.5M to Common Ground. Your firm gets $2.0M back first, then 80% of the other $5.5M ($4.4M): $6.4M in all. An example, not a forecast, before costs and later investors." The slide now shows it as $50M → $7.5M → $6.4M.
+- Say if asked: of the $7.5M, $2.0M goes back to your firm first; 80% of the other $5.5M is $4.4M; $2.0M + $4.4M = $6.4M; we keep $1.1M. We plan for only 4 of 10 pairs to reach Bloom, so ten pairs is not ten times this example.
+- Slide 17 "On average" is back on the corn and wheat line (Oldfield).
+
+## Slide 18
+- "The evidence: 40% of new PhDs with jobs head to academia, down from 56% (NCSES, 2026). AI made developers 55.8% faster (Peng et al., 2023). 645 million people faced hunger in 2025 (FAO, 2026b)." (The PhD and hunger numbers stay on slides 6 and 17. The 55.8% is one coding task, not developers in general.)
