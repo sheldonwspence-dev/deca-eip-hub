@@ -1,6 +1,6 @@
 # Status
 
-Last updated: 2026-12-24 by Sheldon (Claude Code): growth restyle applied (green palette, roots, seed packets); waiting on Advik's art
+Last updated: 2026-12-24, 1pm, by Sheldon (Claude chat): final all-green logo swapped in; red cut from the palette
 
 ## Deadlines
 

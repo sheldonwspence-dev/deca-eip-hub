@@ -54,15 +54,14 @@ Started Dec 24, 2026. The district round is done: we submitted our final distric
 | Competitors | Not scattering seeds and hoping (self-serve), not transplanting (studios grow the idea, then plant a founder in it), not a three-month greenhouse (cohorts) |
 | "We only win when the match lasts" | "We only win when it blooms" |
 
-## Logo and palette (locked Dec 24)
+## Logo and palette (locked Dec 24; updated: no red)
 
-- **Logo:** two brown roots that cross and grow into one plant with green leaves and a red bud. Transparent version: [web/art/common-ground-logo.png](../web/art/common-ground-logo.png) (white background removed from the original).
+- **Logo:** two brown roots that cross and grow into one plant with green leaves and a forest-green bud (no red). Transparent version: [web/art/common-ground-logo.png](../web/art/common-ground-logo.png); small corner version: web/art/logo-mark.png.
 - **Palette, sampled from the logo:**
-  - Bloom red `#a91a27` (accent only: the bud, the ask, key numbers)
   - Leaf green `#649c40` (growth, highlights)
   - Forest green `#126438` (headlines, main brand color)
   - Root brown `#84522f` (roots, secondary text accents)
-  - Background: warm cream or white; body text in a dark warm ink, never in red or light green.
+  - Background: warm cream or white; body text in a dark warm ink, never in light green. **Red is cut entirely** (Dec 24): green and brown only.
 
 ## Two decks, one content file
 
