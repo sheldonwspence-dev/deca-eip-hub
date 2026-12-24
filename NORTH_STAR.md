@@ -25,7 +25,7 @@ Overview, Business Opportunity, Customer Segments, Unique Value Proposition and 
 
 ## Concept
 
-An expert-first venture studio. A domain expert brings the idea. We match them with an AI builder who can build it, fund the team in stages, and take equity in the company.
+An expert-first venture studio. A domain expert brings the idea. We pair them with an AI builder who can build it, fund the pair in steps, and take a share of the company. Theme (from 2026-12-24): growth. We are the gardeners, the startups are the plants, and the two founders are the two roots of each plant.
 
 ## Locked decisions
 
@@ -39,7 +39,7 @@ An expert-first venture studio. A domain expert brings the idea. We match them w
 - Idea feasibility is assessed by our team. Keep it high-level.
 - Studio funding: a seed round funds a first cohort to prove the model, and a Series A scales it. The studio earns returns when its companies exit, mostly through acquisition.
 - Target: brand-new founders only, not established businesses.
-- Studio name: ACSSpartners (placeholder; the final name is still open in STATUS.md). Locked 2026-12-05 by Sheldon and Advik.
+- Studio name: Common Ground (replaces ACSSpartners, 2026-12-24, Sheldon). The district deck, tagged `district-final`, keeps the old name.
 - Illustrative pair: Dr. Maya Okafor, a new soil science PhD (the expert), and Daniel Reyes, a Berkeley CS graduate (the builder). Their startup is Soilgrowth: AI software that tells farmers how to raise crop yields in their region's specific soil. Labeled illustrative everywhere. Locked 2026-12-05.
 - Ask: $2.0M over 18 months for a first cohort of 10 pairs, released per pair at $50k, $75k and $125k as milestones are hit (math in deck/outline.md). Locked 2026-12-05.
 - Hardware rule: any field, as long as the company it becomes is mostly software. Locked 2026-12-05.
@@ -47,24 +47,24 @@ An expert-first venture studio. A domain expert brings the idea. We match them w
 
 ## Locked decisions added 2026-12-05 (second update, agreed by Sheldon and Advik)
 
-1. Investor order: the investing firm (addressed on slides as "your firm"), as the investor in ACSSpartners, gets first pick to invest in the next round of every company we match. Partner VCs and angel investors (including small stakes under 1%) get second pick. The couples therapists come from that second group, so their reward is second pick.
+1. Investor order: the investing firm (addressed on slides as "your firm"), as the investor in Common Ground, gets first pick to invest in the next round of every company we plant. Partner VCs and angel investors (including small stakes under 1%) get second pick. The coaches (the trellis) come from that second group, so their reward is second pick.
 2. Equity: the studio's stake rises with the funding it gives. Running totals: 2-6% after stage 1, 7-9% after stage 2, 12-18% after stage 3, depending on the company, its partners and its stage. These are our terms, not sourced figures.
-3. Stage names in slide text: "Stage 1: Match & sprint (the first date)", "Stage 2: Prototype with real users (going steady)", "Stage 3: First paying customers (moving in)". (Replaces the earlier visuals-only rule for relationship labels.)
-4. Competitive position: we are not an open relationship (self-serve matching platforms), not an arranged marriage (studios that invent the idea and assign the founders), and not speed dating (cohort programs that put strangers together for a short time). We matchmake. A healthy relationship needs the right partner (we curate around the expert's idea), the long haul (both are equity co-founders, and we only earn when the company lasts), and respectful accountability (milestone funding plus coaching). Assign a real program to a category only where verified sources support it.
+3. Stage names in slide text (from 2026-12-24): "Stage 1: Seed" ($50K), "Stage 2: Sprout" ($75K), "Stage 3: Bloom" ($125K). They replace the old relationship labels.
+4. Competitive position (from 2026-12-24): we are not scattering seeds and hoping (self-serve sites), not transplanting (studios that grow the idea first, then plant a founder in it), and not a three-month greenhouse (group programs that put strangers together for a short time). We are gardeners. A strong plant needs two strong roots (we build the pair around the expert's idea), time to grow (both are co-founders with a share of the company, and we only earn when the company lasts), and water and a trellis (funding in steps, plus coaching). Assign a real program to a category only where verified sources support it.
 5. Role-play claims vs. evidence: DECA has us play entrepreneurs, so our team credentials and recruiting pipelines are part of the role-play and are stated as fact on the slides. Market facts are never invented: every statistic and every bibliography entry must be real and verified. Never cite a source for a role-play claim, never name a real person as a contact, and never claim a tie to a named real company or VC firm.
-6. Team (role-play; replaced 2026-12-05 by the fourth update): Sheldon connects to the AI industry and brings the AI builders (slide 4: "Co-founder: AI Builders"). Advik connects to academic research and brings the PhD experts (slide 4: "Co-founder: Research & Experts"). Both bring investor relationships. Experts come through Advik's research network and our recruiting pipelines (slide 9); builders come through Sheldon's AI network (slide 10). No real company, firm or person is named. Our team is itself a match.
+6. Team (role-play; replaced 2026-12-05 by the fourth update): Sheldon connects to the AI industry and brings the AI builders (slide 4: "Co-founder: AI Builders"). Advik connects to academic research and brings the PhD experts (slide 4: "Co-founder: Research & Experts"). Both bring investor contacts. Experts come through Advik's research network and our recruiting pipelines (slide 9); builders come through Sheldon's AI network (slide 10). No real company, firm or person is named. Our team is itself two roots.
 7. Recruiting (role-play): we have recruiting pipelines at UC Berkeley, the University of Chicago and MIT for the first cohort. Say "recruiting pipelines," not "partnerships."
-8. Customer segments are the two sides of the match (experts and builders). VCs are investors and partners and appear only in Solution.
+8. Customer segments are the two roots of each plant (experts and builders). VCs are investors and partners and appear only in Solution.
 
 ## Slide structure (locked 2026-12-05; replaces the old slide plan)
 
 1 Cover. 2 Title. 3 Table of contents.
-I. Overview: 4 Who we are: a match ourselves. 5 ACSSpartners in one slide.
-II. Business Opportunity: 6 The world Maya graduates into. 7 Why now. 8 The gap: matchmaking built around the expert's idea.
+I. Overview: 4 Who we are: two founders, like two roots. 5 Common Ground in one slide.
+II. Business Opportunity: 6 The world Maya graduates into. 7 Why now. 8 The gap: the right people rarely meet.
 III. Customer Segments: 9 Meet Maya (domain experts; recruiting pipelines). 10 Meet Daniel (AI builders).
-IV. Unique Value Proposition: 11 Not an open relationship, not an arranged marriage, not speed dating. 12 What if they'd met somewhere else?
-V. Solution: 13 How they meet. 14 Falling in love: the three stages with funding and running equity. 15 The couples therapists. 16 Three roles of money.
-VI. Conclusion: 17 The impact of their marriage (humanitarian and an illustrative return). 18 Close and the ask.
+IV. Unique Value Proposition: 11 Not scattering seeds, not transplanting, not a greenhouse. 12 What if they'd started somewhere else?
+V. Solution: 13 How the two roots are planted together. 14 From seed to bloom: the three stages with funding and running share. 15 The trellis (coaches). 16 Three roles of money.
+VI. Conclusion: 17 What the harvest could mean (humanitarian and an illustrative return). 18 Close and the ask.
 VII. Bibliography: 19. VIII. Appendix: 20 How we got to $2.0M.
 
 ## Locked decisions added 2026-12-05 (third update, agreed by Sheldon and Advik)
@@ -72,9 +72,9 @@ VII. Bibliography: 19. VIII. Appendix: 20 How we got to $2.0M.
 - The website is the deck. The deck is a static site in web/ (plain HTML, CSS and JavaScript, no outside requests), hosted on Vercel with web/ as the root directory. All slide text lives in web/content.js; all colors, fonts and spacing live in web/theme.css. deck/build_deck.py is kept only as a fallback .pptx. The Google Slides plan is dropped.
 - Ownership: Sheldon and Claude Code own the build, words, numbers and sources. Advik and ChatGPT own design direction: ChatGPT reviews the live site and sends notes as a HUB UPDATE, and Claude Code applies them in web/theme.css. Wording changes still go through Sheldon.
 - Slides speak to the judge in role as "your firm," never "the judge's firm."
-- Your firm owns equity in ACSSpartners itself and gets first pick on each matched company's next round. It does not directly own every company.
+- Your firm owns equity in Common Ground itself and gets first pick on each company's next round. It does not directly own every company.
 - Later stages are selective: Stage 2 and Stage 3 funding depends on hitting milestones and on available capital.
-- Builders apply to our builder pool and are vetted. No one is matched without mutual consent.
+- Builders apply to our builder pool and are vetted. No one is paired without a yes from both.
 - Competitive claims are never absolute ("nobody else"). Each model solves part of the problem; ours is built around the expert's idea.
 - Team credentials are stated in role on slide 4 and are not labeled as role-play on the slide.
 - Advisor confirmed: the district deck must be 100% complete.
@@ -82,11 +82,11 @@ VII. Bibliography: 19. VIII. Appendix: 20 How we got to $2.0M.
 ## Locked decisions added 2026-12-05 (fourth update, cleared by Sheldon)
 
 - Roles: see locked decision 6 (Sheldon: AI builders; Advik: research and experts; both: investors).
-- Arranged-marriage example: FreeFlow's Venture Studio (S15) replaces Pioneer Square Labs on slides 8, 11 and 12 and in the bibliography. MIT's IPIA & Ownership page (S16) is the MIT source on slide 13.
+- "Transplanting" example: FreeFlow's Venture Studio (S15) replaces Pioneer Square Labs on slides 8, 11 and 12 and in the bibliography. MIT's IPIA & Ownership page (S16) is the MIT source on slide 13.
 - The bibliography slide is full at 15 entries. A new source may only replace an old one. S53 stays off the deck.
 - Live site: https://deca-eip-hub.vercel.app
 - Never criticize venture capital on a slide or on camera; the judge plays a VC. Our claim is that we make founders investable.
-- Look (restyle): a playful red-and-cream "dating" feel, original artwork only, no photos, nothing copied or traced from any template.
+- Look (restyle): the district look: a playful red-and-cream feel (the green growth restyle replaces it after Advik's art; the design is unchanged for now), original artwork only, no photos, nothing copied or traced from any template.
   - Palette: warm cream background, one strong red, a deeper brick red for hearts, dark warm ink for body text. Body text is never red.
   - Type: headlines in Playfair Display heavy italic (open license, bundled in web/fonts); body in Source Sans 3. No handwriting font.
   - Motifs, drawn as SVG in the repo (tools/make_art.py → web/art/): hand-drawn hearts, tilted postage-stamp frames with perforated edges, a single-line heart-loop flourish, a large red oval with a cream ring.
@@ -98,13 +98,13 @@ VII. Bibliography: 19. VIII. Appendix: 20 How we got to $2.0M.
 
 Follow one illustrative pair, clearly labeled as illustrative, from separate ambitions to a working founding team. Every section is a chapter of their story and ties back to the studio, so the reader never mistakes the pair's startup for our business. Milestone logic lives inside Solution.
 
-Matchmaker framing (locked 2026-12-05 by Sheldon and Advik):
-- We are the matchmaker. The domain expert and the AI builder are matched like a couple. The deck uses this matchmaking metaphor in headlines, story beats and visuals.
-- This is framing, not a new business model. We still fund matched pairs in milestone stages and take equity in every company. We are a curated matchmaker, not a self-serve swipe app.
-- Never write "Tinder for co-founders" on a slide. Say matchmaker. The core contrast: a dating app makes money while people keep swiping; we only make money when the match lasts, because our return is equity in the company the pair builds.
-- Couples therapists: partner VCs and experienced founders who coach matched pairs through co-founder conflict and big early decisions. In exchange, they get second pick on investing in the pair's next round (the investing firm gets first pick). They are not our studio's investors, and they are not the judge.
-- Three roles of money, kept visibly separate on every slide that mentions money: (1) the investing firm ("your firm" on slides) invests in our studio, (2) our studio funds matched pairs in stages, (3) partner VCs coach pairs and may invest in their next round.
-- Milestone stage names: see locked decision 3 above (relationship labels now appear in slide text, in parentheses).
+Growth framing (locked 2026-12-24 by Sheldon; replaces the matchmaker framing of 2026-12-05):
+- We are the gardeners. The expert and the AI builder are the two roots of one plant, planted together and tended. The startup is the plant, the funding is water given a little at a time, and VCs are the nutrients for the next growth spurt. The deck uses this growth metaphor in headlines, story beats and visuals.
+- This is framing, not a new business model. The business is unchanged: we fund pairs in three steps and take a share of every company. We are curated gardeners, not seed-scatterers.
+- Never use dating, matchmaker or relationship language on a slide. Where we used "match" for what we do, say "pair" or "plant together". Proper names stay (Y Combinator's Co-Founder Matching). The core line: we only win when it blooms, because our return is a share of the company the pair builds.
+- Coaches are the trellis: partner VCs and experienced founders who support each pair through co-founder disagreements and big early decisions. In exchange, they get second pick on investing in the pair's next round (the investing firm gets first pick). They are not our studio's investors, and they are not the judge.
+- Three roles of money, kept visibly separate on every slide that mentions money: (1) the investing firm ("your firm" on slides) invests in our studio, the water supply for the whole garden; (2) our studio funds pairs in three steps (Seed, Sprout, Bloom); (3) partner VCs coach pairs and may invest in their next round.
+- Stage names: see locked decision 3 above.
 - Every slide still states the business plainly. The metaphor never replaces the explanation.
 
 ## Risks every draft must handle

@@ -3,11 +3,12 @@
 > **Dec 24: we are in SCDC prep. New tasks below replace everything else in this file.** Full plan: [deck/scdc-plan.md](deck/scdc-plan.md).
 >
 > - Same business idea, new theme: **growth**. New name: **Common Ground**. We are the gardeners, startups are the plants, VCs are the water and nutrients, and the two founders are two roots that grow into one plant. Every dating element is gone.
+> - **Done Dec 24:** the words are updated for Common Ground (growth theme, plain language, all 20 slides). The look is still red and cream until your art arrives. New PDF: deck/CommonGround-scdc-deck.pdf.
 > - Final draft due **Jan 11, 11:59pm**. SCDC is **Feb 26–28**.
 >
 > **Your tasks now**
 > 1. **Logo options.** Have ChatGPT draw 3 different takes on our symbol: two roots growing together and sprouting one flower. Simple, flat, works small and in one color. No text in the image. Send all 3; we pick one.
-> 2. **Toddler test of the district deck.** Upload deck/ACSSpartners-district-deck.pdf to ChatGPT and list every word or sentence a smart 12-year-old wouldn't understand (for example SAFE, MFN, equity, IP), by slide number, with a plainer way to say it.
+> 2. **Toddler test of the new deck.** Upload deck/CommonGround-scdc-deck.pdf to ChatGPT and list every word or sentence a smart 12-year-old wouldn't understand, by slide number, with a plainer way to say it. We already swapped SAFE, MFN, IP, cohort and equity for plain words; check what is still hard, and tell us on any slide where the garden idea feels forced.
 > 3. **Hold off on new Maya and Daniel art** until Sheldon confirms the color palette.
 >
 > End with a HUB UPDATE as usual.

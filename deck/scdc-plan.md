@@ -38,7 +38,7 @@ Started Dec 24, 2026. The district round is done: we submitted our final distric
 - **New name: Common Ground** (replaces ACSSpartners).
 - **Advik:** same split as before; his ChatGPT still has no write access, so we keep relaying HUB UPDATEs.
 
-## Proposed theme mapping (waiting on Sheldon's OK)
+## Theme mapping (approved by Sheldon, Dec 24; applied to web/content.js the same day)
 
 | Piece | Growth version |
 |---|---|
@@ -70,3 +70,7 @@ Started Dec 24, 2026. The district round is done: we submitted our final distric
 | Jan 10 | Submit, a day early | Sheldon |
 
 After Jan 11: the CLEAN presenting deck, the website, interviews, Q&A drills and rehearsals, through Feb 25.
+
+## Content pass done (Dec 24)
+
+Name, growth theme and plain words are in `web/content.js`. Design is unchanged (red and cream, hearts) until Advik's art; the green restyle comes next. The district deck is preserved at git tag `district-final` and in `deck/ACSSpartners-district-deck.pdf`. The new export is `deck/CommonGround-scdc-deck.pdf`. Plain-word swaps: SAFE (explained in five words), MFN ("best-terms promise"), IP ("rights to the idea"), cohort ("group"), equity ("share of the company"), milestones ("goals"). Slide 9 carries the any-field line. The title-slide date still reads December 6, 2026 and needs the SCDC date from Sheldon.

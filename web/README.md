@@ -33,7 +33,7 @@ You need Node.js. In the repo:
    npm run export-pdf
    ```
 
-This writes `deck/ACSSpartners-district-deck.pdf`, one slide per page at 13.333 × 7.5 in. The export stops with an error if any text is cut off or any file is requested from the internet. Printing from a browser (Cmd+P) also gives one slide per page.
+This writes `deck/CommonGround-scdc-deck.pdf`, one slide per page at 13.333 × 7.5 in. The export stops with an error if any text is cut off or any file is requested from the internet. Printing from a browser (Cmd+P) also gives one slide per page.
 
 ## Vercel
 

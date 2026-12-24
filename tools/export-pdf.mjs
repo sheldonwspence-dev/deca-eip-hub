@@ -1,4 +1,4 @@
-// Export the web deck to deck/ACSSpartners-district-deck.pdf with headless Chromium.
+// Export the web deck to deck/CommonGround-scdc-deck.pdf with headless Chromium.
 //
 // Setup once:   cd tools && npm install && npx playwright install chromium
 // Run:          cd tools && npm run export-pdf            (or: node export-pdf.mjs [png-dir])
@@ -16,7 +16,7 @@ import fs from "node:fs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const site = pathToFileURL(path.join(root, "web", "index.html")).href;
-const out = path.join(root, "deck", "ACSSpartners-district-deck.pdf");
+const out = path.join(root, "deck", "CommonGround-scdc-deck.pdf");
 const pngDir = process.argv[2];
 
 const browser = await chromium.launch();

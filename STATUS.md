@@ -1,6 +1,6 @@
 # Status
 
-Last updated: 2026-12-24 by Sheldon (Claude chat): district round submitted; SCDC prep started, see deck/scdc-plan.md
+Last updated: 2026-12-24 by Sheldon (Claude Code): SCDC content pass done (name Common Ground, growth theme, plain words); design pass next
 
 ## Deadlines
 
@@ -12,6 +12,8 @@ Last updated: 2026-12-24 by Sheldon (Claude chat): district round submitted; SCD
 | Unknown | SCDC and ICDC dates. |
 
 ## Current phase
+
+**Dec 24 content pass done:** new name (Common Ground), growth theme, plain words on all 20 slides; mapping approved in deck/scdc-plan.md; NORTH_STAR.md updated (Sheldon cleared it). Export: deck/CommonGround-scdc-deck.pdf, self-check passes. Not changed: design (red and cream until Advik's art), fallback .pptx (district version), title-slide date (still Dec 6, needs the SCDC date). Next: green restyle after Advik's art, cold reads by Jan 7.
 
 **SCDC prep.** The district round was submitted Dec 6. New direction for state (growth theme, two roots and a flower, one minimal slideshow first, website later): [deck/scdc-plan.md](deck/scdc-plan.md). The district deck stays as-is in web/ and deck/ for reference.
 
@@ -28,7 +30,7 @@ Last updated: 2026-12-24 by Sheldon (Claude chat): district round submitted; SCD
 
 Updated Sunday 2pm, after his HUB UPDATE.
 
-1. **Design notes and cold read, from the PDF.** ChatGPT couldn't open the live site, so upload [deck/ACSSpartners-district-deck.pdf](deck/ACSSpartners-district-deck.pdf) to ChatGPT instead (download it from GitHub). Send one HUB UPDATE with: up to 10 design notes by slide number, and every typo, confusing line or unfinished-looking spot by slide number.
+1. **Design notes and cold read, from the PDF.** ChatGPT couldn't open the live site, so upload [deck/ACSSpartners-district-deck.pdf](deck/ACSSpartners-district-deck.pdf) (district version, tag `district-final`) to ChatGPT instead (download it from GitHub). Send one HUB UPDATE with: up to 10 design notes by slide number, and every typo, confusing line or unfinished-looking spot by slide number.
 2. **Record the video with Sheldon.** Run-of-show is in his update; Sheldon is merging it into fewer, longer turns.
 
 **Done by Advik:** slide 4 lines proposed (Sheldon to apply), run-of-show drafted, recording setup recommended.
@@ -90,7 +92,7 @@ Updated Sunday 2pm, after his HUB UPDATE.
 
 ## Open decisions
 
-- [ ] Final studio name. ACSSpartners is a placeholder.
+- [x] Final studio name: Common Ground (Sheldon, 2026-12-24). Replaces the ACSSpartners placeholder.
 
 ## Proposed north-star changes
 
