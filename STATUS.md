@@ -11,7 +11,7 @@ Last updated: 2026-12-24, by Sheldon (Claude chat): toddler test saved; deadline
 | Jan 3, 2027 | New art in, design pass |
 | Jan 7 | Cold reads done, including one adult who doesn't know the idea |
 | Jan 10 | Submit (our target) |
-| **Sun Jan 11, 2027, 11:59pm** | **SCDC final draft due** |
+| **Mon Jan 11, 2027, 11:59pm** | **SCDC final draft due** |
 | **Feb 26-28, 2027** | **SCDC** |
 
 ## Current phase

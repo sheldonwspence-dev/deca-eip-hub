@@ -30,7 +30,7 @@ Started Dec 24, 2026. The district round is done: we submitted our final distric
 
 - **The business idea stays the same.** Only the theme changes.
 - **No district feedback** was returned, so there are no judge comments to work from.
-- **Deadlines:** final draft due **Sun Jan 11, 2027, 11:59pm**; **SCDC is Feb 26–28, 2027**.
+- **Deadlines:** final draft due **Mon Jan 11, 2027, 11:59pm**; **SCDC is Feb 26–28, 2027**.
 - **Full swap:** every dating and matchmaker element goes (red and cream, hearts, couples therapists, dating stage names, "not an open relationship").
 - **Metaphor:** we are the gardeners, the startups are the plants, and VCs are the water and nutrients. The two founders are the two roots of each plant.
 - **Keep Maya, Daniel and Soilgrowth.** Add a line showing the model works in any field, so the deck doesn't read as farming-only.

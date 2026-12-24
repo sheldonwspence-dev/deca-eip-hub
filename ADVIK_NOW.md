@@ -2,7 +2,7 @@
 
 Last updated: 2026-12-24, by Sheldon (Claude chat). Full plan: [deck/scdc-plan.md](deck/scdc-plan.md). Full rules: [NORTH_STAR.md](NORTH_STAR.md).
 
-**Final draft due Sun Jan 11, 2027, 11:59pm. SCDC is Feb 26-28.** Live deck: https://deca-eip-hub.vercel.app. PDF: [deck/CommonGround-scdc-deck.pdf](deck/CommonGround-scdc-deck.pdf).
+**Final draft due Mon Jan 11, 2027, 11:59pm. SCDC is Feb 26-28.** Live deck: https://deca-eip-hub.vercel.app. PDF: [deck/CommonGround-scdc-deck.pdf](deck/CommonGround-scdc-deck.pdf).
 
 **Done:** the logo, and the toddler test (saved in [outputs/advik/](outputs/advik/2026-12-24-toddler-test.md)). Sheldon is deciding on its main proposal: pictures carry the garden, words stay plain.
 
