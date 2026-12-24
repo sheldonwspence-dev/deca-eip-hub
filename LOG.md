@@ -137,3 +137,8 @@ Format:
 - Asked: Small text fixes, then re-export.
 - Produced: slide 2 date January 11, 2027; slide 4 headline; slide 11 needs renamed (Strong roots, Built to last) with slides 13 and 15 matched; slide 12 Entrepreneur First money cell simplified; slide 18 "first working version"; theme.css dating comment replaced. PDF re-exported, self-check passes.
 - Files: [web/content.js](web/content.js), [deck/CommonGround-scdc-deck.pdf](deck/CommonGround-scdc-deck.pdf)
+
+### 2026-12-24 — Sheldon — Claude (chat)
+- Asked: Use the chosen logo's colors as the palette.
+- Produced: Transparent logo at web/art/common-ground-logo.png; palette (forest #126438, leaf #649c40, root brown #84522f, bloom red #a91a27) locked in deck/scdc-plan.md; ADVIK_NOW.md asks Advik for the 8 scenes redrawn in the new palette.
+- Files: [web/art/common-ground-logo.png](web/art/common-ground-logo.png), [deck/scdc-plan.md](deck/scdc-plan.md), [ADVIK_NOW.md](ADVIK_NOW.md)
