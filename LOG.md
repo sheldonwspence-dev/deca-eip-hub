@@ -217,3 +217,8 @@ Format:
 - Asked: A dedicated "How it works" slide that hands off to the website for the detail; review the lean build and Advik's files.
 - Produced: First version of the live page (six steps, runs offline, payout calculator tested). Slide 13 mock and prompt (not run), including six small fixes to the lean build. Read the official 2026-27 presentation rules and saved them to deck/after-districts.md. Updated S46 and S47, added S60. New tasks for Advik. No slide changes.
 - Files: [web/how/index.html](web/how/index.html), [deck/mock/slide-13-how-it-works.png](deck/mock/slide-13-how-it-works.png), [prompts/2026-12-24-how-it-works.md](prompts/2026-12-24-how-it-works.md), [ADVIK_NOW.md](ADVIK_NOW.md), [STATUS.md](STATUS.md), [deck/after-districts.md](deck/after-districts.md), [deck/scdc-plan.md](deck/scdc-plan.md), [research/sources.md](research/sources.md)
+
+### 2026-12-24 — Sheldon — Claude (chat)
+- Asked: Pause the website; just have a placeholder in the slideshow.
+- Produced: Moved the live page from web/how/ to parked/how/, so it is off the live site. Rewrote the slide 13 prompt to be slides only and updated the mock (no web address). Removed the website from Advik's tasks.
+- Files: [prompts/2026-12-24-how-it-works.md](prompts/2026-12-24-how-it-works.md), [deck/mock/slide-13-how-it-works.png](deck/mock/slide-13-how-it-works.png), [parked/how/index.html](parked/how/index.html), [deck/scdc-plan.md](deck/scdc-plan.md), [STATUS.md](STATUS.md), [ADVIK_NOW.md](ADVIK_NOW.md)

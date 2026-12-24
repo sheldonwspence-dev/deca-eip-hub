@@ -1,6 +1,6 @@
 # Status
 
-Last updated: 2026-12-24, by Sheldon (Claude chat): live How it works page built; slide 13 prompt ready; Advik's files added
+Last updated: 2026-12-24, by Sheldon (Claude chat): website paused; slide 13 is a placeholder slide
 
 ## Deadlines
 
@@ -16,7 +16,7 @@ Last updated: 2026-12-24, by Sheldon (Claude chat): live How it works page built
 
 ## Current phase
 
-**Dec 24, next: How it works.** Slide 13 will give the short version and hand off to a live page, [web/how/index.html](web/how/index.html) (first version built, runs offline). Prompt: [prompts/2026-12-24-how-it-works.md](prompts/2026-12-24-how-it-works.md) (not run). Advik's research and first drawing are in [outputs/advik/](outputs/advik/).
+**Dec 24, next: slide 13 becomes "How it works."** One finished-looking slide that holds the place for a website demo later. **The website is paused** (Sheldon); a first version is parked in [parked/how/](parked/how/index.html). Prompt, slides only: [prompts/2026-12-24-how-it-works.md](prompts/2026-12-24-how-it-works.md) (not run). Advik's research and first drawing are in [outputs/advik/](outputs/advik/).
 
 **Dec 24, lean look done** (prompts/2026-12-24-lean-look.md is DONE; tag `pre-lean-look` marks the deck before it). Slides 1 and 4 to 18 rebuilt to the mock in deck/mock/lean-look.png: headline in two colors, one sentence, one picture, one closing line, one source line; no story lines, "Solves" tags, packet frames or sprigs (slide 2 keeps one). Slides 6, 7, 8, 11, 16, 17, 18 are new pictures (100 sprouts, two bars, roots that do not meet, money loop, two numbers, the ask leaf). Everything cut is in deck/speaker-notes.md. Bibliography down to the ten sources a slide cites. Numerals are lining. Open: Advik's growth-1 to growth-8 art replaces the current pictures when it arrives (picture sizes are set in deck.css, so they swap in directly); Sheldon to read slides 6, 7 and 17 aloud for claims.
 
@@ -75,17 +75,17 @@ See [ADVIK_NOW.md](ADVIK_NOW.md). In short: (1) the eight growth drawings, by Ja
 
 | Task | Owner | Notes |
 |---|---|---|
-| Click through the How it works page, then run its prompt | Sheldon | By Dec 27 |
+| Run the How it works slide prompt | Sheldon | By Dec 27 |
 | Fix growth-1.png, then draw the other six | Advik | By Jan 3 |
 | Read the lean deck aloud once and check each claim on slides 6, 7, 8 and 17 | Sheldon | By Jan 3 |
 | Agree the profit split (80/20 is now on slides 16 and 17) | Both | See Open decisions |
-| Ask Mr. Goodman: (1) can we change the deck after Jan 11? (2) can we show a live page from our own laptop or tablet that isn't in the submitted deck? | Sheldon | Before Jan 7 |
+| Ask Mr. Goodman: can we change the deck after Jan 11? | Sheldon | Before Jan 7 |
 
 ## Open decisions
 
 - [ ] **The profit split after your firm is paid back.** Paid back first is decided (Sheldon, Dec 24). 80% to your firm, 20% to us is now on slides 16 and 17; Advik still needs to agree. Math in [deck/after-districts.md](deck/after-districts.md).
 - [x] Plain words, garden pictures (Sheldon, Dec 24).
-- [ ] How we judge that an expert and a builder fit: Advik proposed five checks (on the How it works page). Sheldon to agree.
+- [ ] How we judge that an expert and a builder fit: Advik proposed five checks ([his file](outputs/advik/2026-12-24-scdc-rubric.md)). Sheldon to agree.
 - [ ] Why 10 pairs become 6 and then 4.
 - [ ] What mentors who don't invest get; what happens when a company fails; how long until Common Ground earns money.
 

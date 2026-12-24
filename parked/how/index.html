@@ -5,12 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>How Common Ground works</title>
 <!--
-  How it works: the live walkthrough opened from slide 13.
+  PARKED (Sheldon, Dec 24). Not on the live site and not linked from the deck. Pick up when the website starts.
+  How it works: a live walkthrough for slide 13.
   Runs with no internet: open this file straight from the laptop. No outside requests, no libraries.
-  Colors and fonts come from ../theme.css. Words live in this file.
+  Colors and fonts come from ../../web/theme.css. Words live in this file.
   Move with the arrow keys, the step names, or Back and Next. Link to a step with #1 to #6.
 -->
-<link rel="stylesheet" href="../theme.css">
+<link rel="stylesheet" href="../../web/theme.css">
 <style>
 *{box-sizing:border-box;margin:0;font-variant-numeric:lining-nums!important}
 html,body{height:100%;overflow:hidden;background:var(--cream)}
@@ -74,7 +75,7 @@ input[type=range]{width:100%;accent-color:var(--forest);height:30px}
 </head>
 <body>
 <main id="stage">
-  <div class="brand"><img src="../art/logo-mark.png" alt="">How it works</div>
+  <div class="brand"><img src="../../web/art/logo-mark.png" alt="">How it works</div>
   <div class="tag">Illustrative example</div>
   <nav id="path" aria-label="Steps"></nav>
 
@@ -118,7 +119,7 @@ input[type=range]{width:100%;accent-color:var(--forest);height:30px}
     </div>
   </section>
 
-  <div class="foot"><a href="../index.html#14">Back to the slides</a><div><button id="prev">Back</button><button id="next" class="next">Next</button></div></div>
+  <div class="foot"><a href="../../web/index.html#14">Back to the slides</a><div><button id="prev">Back</button><button id="next" class="next">Next</button></div></div>
 </main>
 <script>
 "use strict";
@@ -181,7 +182,7 @@ function stage(i) {
   const [, amt, tot, share, goal, art, h] = STAGES[i];
   $$("#stages button").forEach((b, k) => { b.classList.toggle("sel", k === i); b.setAttribute("aria-pressed", k === i); });
   $("#amt").textContent = `$${amt},000`; $("#total").textContent = `$${tot},000`; $("#share").textContent = share; $("#goal").textContent = goal;
-  $("#plant").src = `../art/icon-${art}.svg`; $("#plant").style.height = h + "px";
+  $("#plant").src = `../../web/art/icon-${art}.svg`; $("#plant").style.height = h + "px";
 }
 STAGES.forEach((s, i) => { const b = document.createElement("button"); b.textContent = s[0]; b.onclick = () => stage(i); $("#stages").append(b); });
 stage(0);

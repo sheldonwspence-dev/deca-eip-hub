@@ -133,7 +133,6 @@ Approved by Sheldon; built from prompts/2026-12-24-lean-look.md and deck/mock/le
 
 ## How it works (Sheldon, Dec 24)
 
-- Slide 13 becomes "How it works": the short version. A live page, [web/how/index.html](../web/how/index.html), shows the detail. This replaces the earlier plan to leave the website as a placeholder.
-- The page follows Maya and Daniel through six steps: Apply, Check, Pair, Fund, Guide, Return. It runs with no internet.
-- In the pitch, show two steps (Pair and Return), about two and a half minutes. Keep the rest for questions.
-- **Details on the page that still need Sheldon's and Advik's OK:** the four application questions; how each of the three checks is done; Advik's five fit checks (his proposal; no evidence yet that they predict success); a no on a check stops the idea or sends it back.
+- Slide 13 becomes "How it works": six steps on one branch. It is a placeholder for a website demo later, but it must look finished and make sense without one.
+- **The website is paused.** Focus is the slideshow. A first version of the page is parked in [parked/how/](../parked/how/index.html), off the live site.
+- When the website starts again: settle the details on that page that we haven't agreed (the application questions, how each check is done), ask Mr. Goodman whether we may show something that isn't in the submitted deck, and read the presentation rules in [after-districts.md](after-districts.md).
