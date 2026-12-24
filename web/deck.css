@@ -679,3 +679,130 @@ table.cmp td { padding-top: 4px; padding-bottom: 4px; }
 .slide.path .row.lower { flex: 1; align-items: center; }
 .slide.team .footer { margin-top: 0; }
 .slide.team .halves { flex: none; align-items: center; }
+
+/* =====================================================================
+   LEAN LOOK (slides 1 and 4-18): one idea, one picture, a lot of empty space.
+   Built from deck/mock/lean-look.html. Class names here (sec, lh, lsub, lbody,
+   lpunch, lsrc) are new so none of the older layers above apply.
+   ===================================================================== */
+.slide { font-variant-numeric: lining-nums; }
+.slide.lean, .slide.lcover { padding: 0; display: none; }
+.slide.lean.active, .slide.lcover.active, body.all .slide.lean, body.all .slide.lcover { display: block; }
+@media print { .slide.lean, .slide.lcover { display: block !important; } }
+.lean .sec { position: absolute; left: 64px; top: 36px; font-weight: 700; font-size: 19px; letter-spacing: .09em; text-transform: uppercase; color: var(--root); height: auto; }
+.lean .ltag { position: absolute; right: 122px; top: 36px; font-weight: 700; font-size: 19px; color: var(--root); }
+.lean .lh { position: absolute; left: 64px; top: 66px; width: 1090px; margin: 0; font: 800 40px/1.15 var(--font-display); color: var(--forest); max-width: none; }
+.lean .lh em, .lean .lpunch em, .lean .end em { color: var(--root); font-style: italic; }
+.lean .lsub { position: absolute; left: 64px; top: 122px; width: 1100px; margin: 0; font-size: 24px; line-height: 1.3; color: var(--muted); }
+.lean .lbody { position: absolute; left: 64px; right: 64px; top: 176px; height: 394px; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+.lean .lpunch { position: absolute; left: 64px; right: 64px; top: 584px; margin: 0; text-align: center; font: 800 29px/1.2 var(--font-display); color: var(--forest); }
+.lean .lsrc { position: absolute; left: 64px; right: 64px; top: 640px; margin: 0; text-align: center; font-size: 19px; color: var(--muted); }
+.lean .num { right: 64px; bottom: 34px; font-size: 19px; }
+.lean .pic { border-radius: 6px; display: block; }
+.lean p { margin: 0; }
+.lean h2, .lean h3 { margin: 0; }
+/* 4 */
+.team2 { display: flex; align-items: center; gap: 40px; }
+.team2 .fo { width: 460px; }
+.team2 .fo h2 { font: 800 44px/1.1 var(--font-display); color: var(--forest); }
+.team2 .role { font-weight: 700; font-size: 24px; color: var(--root); margin: 8px 0 14px; }
+.team2 .fo p { font-size: 28px; line-height: 1.3; }
+.team2 .amp { font: 800 150px/1 var(--font-display); color: var(--leaf); }
+/* 5 */
+.ov { display: flex; align-items: center; gap: 52px; }
+.ov .side { width: 280px; } .ov .side.r { text-align: right; }
+.ov h2, .gapv span { font: 800 34px/1.2 var(--font-display); color: var(--forest); }
+.ov p { font-size: 25px; line-height: 1.35; margin-top: 6px; }
+/* 6 */
+.key { display: flex; gap: 56px; font-size: 25px; margin-bottom: 18px; }
+.key em { display: inline-block; width: 18px; height: 18px; border-radius: 50%; margin-right: 10px; }
+.key b { font: 800 34px var(--font-display); color: var(--forest); }
+/* 7 */
+.bars { width: 1000px; display: flex; flex-direction: column; gap: 34px; }
+.brow { display: flex; align-items: center; gap: 24px; }
+.bl { width: 170px; font: 800 28px var(--font-display); color: var(--forest); text-align: right; }
+.track { width: 560px; height: 64px; }
+.bar { height: 100%; background: #d3c7aa; border-radius: 4px; }
+.bar.on { background: var(--forest); }
+.bc { font-size: 25px; width: 220px; font-weight: 600; }
+/* 8 */
+.gapv { display: flex; align-items: center; gap: 20px; }
+.gapv span { width: 180px; } .gapv .l { text-align: right; }
+/* 9, 10, 15 */
+.pers { display: flex; align-items: center; gap: 56px; }
+.pers.mirror { flex-direction: row-reverse; }
+.pers .pic { height: 350px; width: auto; }
+.ptext { width: 540px; }
+.pr { margin-bottom: 14px; }
+.pr h3 { font: 800 24px var(--font-display); color: var(--root); }
+.pr p, .ptext p { font-size: 24px; line-height: 1.3; }
+.ptext .big1 { font: 800 32px/1.25 var(--font-display); color: var(--forest); margin-bottom: 18px; }
+/* 11 */
+.three3 { display: flex; gap: 34px; }
+.three3 > div { width: 350px; height: 330px; padding: 30px 24px; text-align: center; }
+.three3 .ic, .loop .ic { display: block; margin: 0 auto 18px; }
+.three3 h2 { font: 800 32px/1.2 var(--font-display); color: var(--forest); }
+.three3 p { font-size: 25px; line-height: 1.35; margin-top: 8px; }
+.three3 .hi { background: var(--tint); border-radius: 120px 10px 120px 10px; }
+/* 12 */
+.ltable { width: 1150px; border-collapse: collapse; font-size: 23px; line-height: 1.25; }
+.ltable th { text-align: left; font-weight: 700; color: var(--forest); padding: 6px 14px 10px; border-bottom: 2px solid var(--line); vertical-align: bottom; }
+.ltable td { padding: 11px 14px; border-bottom: 1px solid var(--line); vertical-align: top; }
+.ltable td:first-child { font-weight: 700; width: 220px; }
+.ltable tr.mine td { background: var(--forest); color: var(--cream); font-weight: 700; border-bottom: none; }
+/* 13 */
+.steps5 { display: flex; gap: 26px; width: 1150px; margin-bottom: 20px; }
+.steps5 > div { flex: 1; }
+.steps5 b { display: block; font: 900 64px/1 var(--font-display); color: var(--leaf); }
+.steps5 p { font-size: 24px; line-height: 1.3; margin-top: 8px; }
+/* 14 */
+.lad { display: flex; gap: 40px; width: 1150px; }
+.lad > div { flex: 1; }
+.lad .pic { width: 100%; height: 190px; object-fit: cover; margin-bottom: 14px; }
+.lad h3 { font: 800 30px var(--font-display); color: var(--forest); display: flex; align-items: center; gap: 10px; }
+.lad .amt { font: 900 56px/1.1 var(--font-display); color: var(--forest); margin: 2px 0 6px; }
+.lad p { font-size: 23px; line-height: 1.3; }
+.lad .sh { font-weight: 700; }
+/* 16 */
+.loop { display: flex; flex-direction: column; align-items: center; }
+.lflow { display: flex; align-items: center; gap: 22px; }
+.lflow > div { width: 220px; text-align: center; }
+.lflow h2 { font: 800 27px/1.2 var(--font-display); color: var(--forest); margin-top: 10px; white-space: nowrap; }
+.lflow p { font-size: 23px; }
+.lflow .ar { width: 92px; height: auto; flex: none; }
+.loop .back { margin-top: 14px; }
+/* 17 */
+.two2 { display: flex; gap: 70px; }
+.two2 > div { width: 520px; text-align: center; }
+.bignum { font: 900 150px/1 var(--font-display); color: var(--forest); }
+.bignum.lf { color: var(--leaf); }
+.two2 p { font-size: 25px; line-height: 1.35; margin-top: 18px; }
+/* 18 */
+.glow { position: absolute; inset: 0; background: radial-gradient(circle at 50% 44%, rgba(100,156,64,.30), rgba(100,156,64,.10) 34%, rgba(255,250,240,0) 62%); }
+.lean.ask18 .glow, .lean .glow { background: radial-gradient(circle at 50% 56%, rgba(100,156,64,.22), rgba(255,250,240,0) 62%); }
+.leafask { width: 760px; height: 310px; background: var(--forest); border-radius: 190px 0 190px 0; color: var(--cream); text-align: center; padding-top: 52px; margin-top: 60px; }
+.leafask .bignum { color: var(--cream); }
+.leafask p { font-size: 26px; font-weight: 600; margin-top: 20px; }
+/* 1: cover */
+.lcover .glow { background: radial-gradient(circle at 50% 44%, rgba(100,156,64,.30), rgba(100,156,64,.10) 34%, rgba(255,250,240,0) 62%); }
+.lcover .mid { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; padding-bottom: 30px; }
+.lcover .nm { font: 800 92px/1.1 var(--font-display); color: var(--forest); margin-top: 10px; }
+.lcover .mid p { font: 800 32px var(--font-display); color: var(--forest); margin: 14px 0 0; }
+.lcover .mid em { color: var(--root); font-style: italic; }
+.lcover .by { position: absolute; right: 64px; bottom: 44px; font-size: 21px; color: var(--muted); }
+.lcover .glow, .lcover .mid { bottom: 6px; }
+.lflow > div { width: 200px; }
+.lflow { gap: 14px; }
+.lflow .ar { width: 70px; }
+.slide, .slide * { font-variant-numeric: lining-nums !important; }
+.lean .lpunch.long { top: 556px; left: 120px; right: 120px; }
+.lad .nb { white-space: nowrap; }
+.lad .pic { height: 165px; }
+.lean .lpunch.end { top: 548px; font-size: 42px; }
+.lean .leafask { margin-top: 0; }
+.lean .glow { z-index: 0; }
+.lean .lbody, .lean .lpunch { z-index: 1; }
+.lean .glow { bottom: 6px; }
+.lean .lpunch.end { font-size: 40px; }
+.lean .lpunch { left: 40px; right: 40px; }
+.lean .lpunch.long { left: 40px; right: 40px; }

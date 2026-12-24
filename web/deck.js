@@ -24,7 +24,44 @@
   // in-flow illustration in a seed-packet frame (art/pic-<name>.webp, made by tools/make_photos.py)
   const stamp = (name, cls, style) => `<div class="deco in packet ${cls || ""}"${style ? ` style="${style}"` : ""} aria-hidden="true"><i class="fold"></i><img src="art/pic-${name}.webp" alt=""></div>`;
 
+  // ---------- lean look (slides 1, 4-18): one idea, one picture, a lot of empty space ----------
+  const art = (f, h, cls) => `<img class="${cls || "pic"}" src="art/${f}" ${h ? `height="${h}"` : ""} alt="" aria-hidden="true">`;
+  const lean = (s, body) => `
+    <div class="sec">${rich(s.section)}</div>${s.illustrative ? '<div class="ltag">Illustrative example</div>' : ""}
+    <h2 class="lh">${rich(s.headline)}</h2>
+    ${s.sub ? `<p class="lsub">${rich(s.sub)}</p>` : ""}
+    ${s.kind === "ask" ? '<div class="glow"></div>' : ""}<div class="lbody">${body}</div>
+    ${s.punch ? `<p class="lpunch${s.punch.length > 70 ? " long" : ""}${s.kind === "ask" ? " end" : ""}">${rich(s.punch)}</p>` : ""}
+    ${s.src ? `<p class="lsrc">${rich(s.src)}</p>` : ""}`;
+  const sprout = (x, y, on) => {
+    const st = on ? "#126438" : "#d3c7aa", a = on ? "#126438" : "#ddd2b8", b = on ? "#649c40" : "#d3c7aa";
+    return `<g transform="translate(${x},${y}) scale(0.92)"><path d="M0,0 C0,-8 0,-12 0,-16" stroke="${st}" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M0,-14 C-4,-24 -15,-26 -20,-22 C-17,-13 -8,-10 0,-14 Z" fill="${a}"/><path d="M0,-15 C3,-28 14,-33 21,-29 C20,-18 10,-11 0,-15 Z" fill="${b}"/></g>`;
+  };
+  const K = {
+    team: (s) => `<div class="team2">${s.founders.map((f) => `<div class="fo"><h2>${rich(f.name)}</h2><div class="role">${rich(f.role)}</div><p>${rich(f.line)}</p></div>`).join('<div class="amp">&amp;</div>')}</div>`,
+    pair: (s) => `<div class="ov"><div class="side r"><h2>${rich(s.left[0])}</h2><p>${rich(s.left[1])}</p></div>${art("pic-pair.webp", 300, "pic")}<div class="side"><h2>${rich(s.right[0])}</h2><p>${rich(s.right[1])}</p></div></div>`,
+    sprouts: (s) => `<div class="key"><span><em style="background:#649c40"></em><b>${s.outside}</b> outside academia</span><span><em style="background:#d3c7aa"></em><b>${s.inside}</b> in academia</span></div>
+      <svg width="1010" height="270" viewBox="0 0 1010 270" role="img" aria-label="100 sprouts, ${s.outside} lit">${Array.from({ length: 100 }, (_, i) => sprout(30 + (i % 20) * 50, 44 + Math.floor(i / 20) * 52, i >= s.inside)).join("")}</svg>`,
+    bars: (s) => `<div class="bars">${s.bars.map(([l, pct, c], i) => `<div class="brow"><div class="bl">${rich(l)}</div><div class="track"><div class="bar${i ? " on" : ""}" style="width:${pct}%"></div></div><div class="bc">${rich(c)}</div></div>`).join("")}</div>`,
+    roots: (s) => `<div class="gapv"><span class="l">${rich(s.left)}</span><svg width="760" height="300" viewBox="0 0 760 300" fill="none" stroke-linecap="round" role="img" aria-label="Two roots that do not meet">
+      <g stroke="#84522f"><path d="M20,250 C90,235 130,200 190,170 C230,150 262,140 296,136" stroke-width="13"/><path d="M96,226 C104,250 118,262 136,272" stroke-width="7"/><path d="M190,170 C186,196 196,216 212,230" stroke-width="7"/>
+      <path d="M740,250 C670,235 630,200 570,170 C530,150 498,140 464,136" stroke-width="13"/><path d="M664,226 C656,250 642,262 624,272" stroke-width="7"/><path d="M570,170 C574,196 564,216 548,230" stroke-width="7"/></g>
+      <path d="M318,134 L442,134" stroke="#c9bb97" stroke-width="5" stroke-dasharray="2 16"/>
+      <g opacity=".45" transform="translate(380,128) scale(3)" stroke-linecap="round"><path d="M0,0 C0,-8 0,-12 0,-16" stroke="#c9bb97" stroke-width="2" stroke-dasharray="1 4"/><path d="M0,-14 C-4,-24 -15,-26 -20,-22 C-17,-13 -8,-10 0,-14 Z" stroke="#a99a74" stroke-width="1.4" stroke-dasharray="2 3"/><path d="M0,-15 C3,-28 14,-33 21,-29 C20,-18 10,-11 0,-15 Z" stroke="#a99a74" stroke-width="1.4" stroke-dasharray="2 3"/></g></svg><span class="r">${rich(s.right)}</span></div>`,
+    persona: (s) => `<div class="pers${s.mirror ? " mirror" : ""}">${art(`pic-${s.stamp}.webp`, 340, "pic")}<div class="ptext">${s.rows ? s.rows.map(([h, t]) => `<div class="pr"><h3>${rich(h)}</h3><p>${rich(t)}</p></div>`).join("") : `<p class="big1">${rich(s.lines[0])}</p><p>${rich(s.lines[1])}</p>`}</div></div>`,
+    three: (s) => `<div class="three3">${s.items.map(([h, t, f], i) => `<div class="${i === s.hi ? "hi" : ""}">${art(f, 130, "ic")}<h2>${rich(h)}</h2><p>${rich(t)}</p></div>`).join("")}</div>`,
+    table: (s) => `<table class="ltable"><thead><tr>${s.columns.map((c) => `<th>${rich(c)}</th>`).join("")}</tr></thead><tbody>${s.rows.map((r, i) => `<tr${i === s.rows.length - 1 ? ' class="mine"' : ""}>${r.map((c) => `<td>${rich(c)}</td>`).join("")}</tr>`).join("")}</tbody></table>`,
+    steps: (s) => `<div class="steps5">${s.steps.map((t, i) => `<div><b>${i + 1}</b><p>${rich(t)}</p></div>`).join("")}</div>${art(`pic-${s.stamp}.webp`, 250, "pic")}`,
+    ladder: (s) => `<div class="lad">${s.stages.map((g) => `<div>${art(`pic-${g.pic}.webp`, 190, "pic")}<h3>${art(`icon-${g.icon}.svg`, 44, "sic")}${rich(g.name)}</h3><div class="amt">${rich(g.amount)}</div><p>${rich(g.goal)}</p><p class="sh">${rich(g.share).replace(/: ([\d–]+%)$/, ':<br>$1')}</p></div>`).join("")}</div>`,
+    loop: (s) => `<div class="loop"><div class="lflow">${s.nodes.map(([h, t, f], i) => `${i ? art("arrow-hand.svg", 30, "ar") : ""}<div>${art(f, 104, "ic")}<h2>${rich(h)}</h2><p>${rich(t)}</p></div>`).join("")}</div>
+      <svg class="back" width="1000" height="74" viewBox="0 0 1000 74" fill="none" stroke="#649c40" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M985,6 C960,66 820,62 500,62 C180,62 50,66 18,12"/><path d="M8,30 L17,9 L36,22"/></svg></div>`,
+    twonum: (s) => `<div class="two2">${s.nums.map(([n, t], i) => `<div><div class="bignum${i ? " lf" : ""}">${rich(n)}</div><p>${rich(t)}</p></div>`).join("")}</div>`,
+    ask: (s) => `<div class="leafask"><div class="bignum">${rich(s.big)}</div><p>${rich(s.small)}</p></div>`
+  };
+
   const L = {
+    lcover: (s) => `<div class="glow"></div><div class="mid"><img src="art/common-ground-logo.png" height="270" alt=""><div class="nm">${rich(s.name)}</div><p>${rich(s.tagline)}</p></div><div class="by">${rich(s.by)}</div>`,
+    lean: (s) => lean(s, K[s.kind](s)),
     cover: (s) => `
       <div class="brand"><img class="logo-big" src="art/common-ground-logo.png" alt=""><div class="name">${rich(s.name)}</div></div>
       <div class="tagline">${rich(s.tagline)}</div>
@@ -115,11 +152,7 @@
   // From slide 4 on, a root line along the bottom grows longer: short on slide 4, full width from slide 18.
   const img = (file, style, cls) => `<img class="deco${cls ? " " + cls : ""}" src="art/${file}" alt="" aria-hidden="true" style="${style}">`;
   const SPRIGS = {
-    1: img("sprig-a.svg", "right:56px;top:34px;width:210px") + `<div class="deco packet tiltr" style="left:900px;top:430px;width:310px" aria-hidden="true"><i class="fold"></i><img src="art/pic-pair.webp" alt=""></div>`,
-    2: img("sprig-a.svg", "left:64px;top:40px;width:190px;transform:scaleX(-1)") + img("sprig-b.svg", "right:70px;bottom:76px;width:140px"),
-    3: img("sprig-b.svg", "left:56px;bottom:74px;width:108px"),
-    4: img("sprig-b.svg", "right:60px;bottom:78px;width:130px"),
-    20: img("sprig-b.svg", "left:56px;bottom:44px;width:96px")
+    2: img("sprig-a.svg", "left:64px;top:40px;width:190px;transform:scaleX(-1)")
   };
   const roots = (n) => {
     if (n < 4) return "";
@@ -145,15 +178,15 @@
   // Its own small element (not part of the root line) so the self-check can test it against the text.
   const flower = (n) => {
     if (n < 18) return "";
-    const k = n === 18 ? 1 : 0.62, W = 130, H = Math.round(160 * k), cx = W / 2, by = H - 9;   // by: the line's height above the slide edge
+    const k = n === 18 ? 1 : 0.62, W = 110, H = Math.round(160 * k), cx = W / 2, by = H - 9;   // by: the line's height above the slide edge
     const pet = (a, fill, len = 54, rx = 12) => `<ellipse cx="0" cy="${-len / 2}" rx="${rx}" ry="${len / 2}" transform="rotate(${a})" fill="${fill}"/>`;
     // side view: a stem, two leaves low down, and the logo's bud opened into a cup of petals around a brown center
     const art = `<path d="M0,0 C-4,-30 5,-60 0,-96" stroke="#6a4024" stroke-width="5" stroke-linecap="round" fill="none"/>`
       + `<path d="M-1,-18 C-14,-30 -36,-30 -46,-20 C-34,-8 -14,-8 -1,-18 z" fill="#126438"/>`
       + `<path d="M1,-40 C14,-54 36,-54 46,-44 C34,-30 14,-30 1,-40 z" fill="#649c40"/>`
-      + `<g transform="translate(0,-92)">${pet(-58, "#126438", 50, 11)}${pet(58, "#126438", 50, 11)}${pet(-30, "#649c40", 56, 12)}${pet(30, "#649c40", 56, 12)}`
-      + `<ellipse cx="0" cy="-6" rx="11" ry="7" fill="#6a4024"/>${pet(0, "#126438", 58, 13)}${pet(-10, "#649c40", 40, 9)}${pet(10, "#649c40", 40, 9)}</g>`;
-    return `<svg class="deco flower" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" style="left:1035px;bottom:0" aria-hidden="true"><g transform="translate(${cx},${by}) scale(${k})">${art}</g></svg>`;
+      + `<g transform="translate(0,-92)">${pet(-68, "#126438", 46, 10)}${pet(68, "#126438", 46, 10)}${pet(-40, "#649c40", 54, 11)}${pet(40, "#649c40", 54, 11)}`
+      + `${pet(0, "#126438", 58, 12)}${pet(-14, "#649c40", 40, 8)}${pet(14, "#649c40", 40, 8)}<ellipse cx="0" cy="-20" rx="10" ry="7" fill="#6a4024"/></g>`;
+    return `<svg class="deco flower" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" style="left:1074px;bottom:0" aria-hidden="true"><g transform="translate(${cx},${by}) scale(${k})">${art}</g></svg>`;
   };
   const artFor = (n) => (SPRIGS[n] || "") + (n > 1 ? img("logo-mark.png", "", "logomark") : "") + roots(n) + flower(n);
 
@@ -162,7 +195,9 @@
   const deck = document.getElementById("deck");
   deck.innerHTML = D.slides.map((s, i) => {
     const n = i + 1;
-    const body = s.section
+    const body = (s.type === "lean" || s.type === "lcover")
+      ? L[s.type](s)
+      : s.section
       ? `<div class="section">${rich(s.section)}</div>${s.illustrative ? '<div class="tag">Illustrative example</div>' : ""}
          <h2 class="headline${s.headline.length > 58 ? " long" : ""}">${rich(s.headline)}</h2><div class="body">${L[s.type](s)}</div>`
       : s.type === "toc"

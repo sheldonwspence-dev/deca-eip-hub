@@ -16,6 +16,8 @@ Last updated: 2026-12-24, by Sheldon (Claude chat): lean-look mock and prompt re
 
 ## Current phase
 
+**Dec 24, lean look done** (prompts/2026-12-24-lean-look.md is DONE; tag `pre-lean-look` marks the deck before it). Slides 1 and 4 to 18 rebuilt to the mock in deck/mock/lean-look.png: headline in two colors, one sentence, one picture, one closing line, one source line; no story lines, "Solves" tags, packet frames or sprigs (slide 2 keeps one). Slides 6, 7, 8, 11, 16, 17, 18 are new pictures (100 sprouts, two bars, roots that do not meet, money loop, two numbers, the ask leaf). Everything cut is in deck/speaker-notes.md. Bibliography down to the ten sources a slide cites. Numerals are lining. Open: Advik's growth-1 to growth-8 art replaces the current pictures when it arrives (picture sizes are set in deck.css, so they swap in directly); Sheldon to read slides 6, 7 and 17 aloud for claims.
+
 **Dec 24, accuracy and flower fixes done** (prompts/2026-12-24-accuracy-and-flower-fixes.md is DONE). Slides 6, 8, 17 and 18 no longer claim more than their sources; slide 12 FreeFlow cells now say what its studio page says (support described, no amounts or percentage listed; S15 updated); slide 5 restored to explain the idea (about 90 words); slide 11 has plain "Not" and "What we promise the expert:"; slide 16 roles and payback reworded, no side bar; slide 17 shows $50M, $7.5M, $6.4M; slide 18 has a new side-view flower and a larger closing line; slides 4, 13 and 14 spaced and enlarged. Open: slide 17 closer is kept (it fits above the divider).
 
 **Dec 24, next: the lean look.** Sheldon wants the calm of his Lumen deck: one idea, one picture and a lot of empty space per slide. Target: [deck/mock/lean-look.png](deck/mock/lean-look.png). Prompt: [prompts/2026-12-24-lean-look.md](prompts/2026-12-24-lean-look.md) (not run; running it is Sheldon's approval).
@@ -73,7 +75,7 @@ See [ADVIK_NOW.md](ADVIK_NOW.md). In short: (1) the eight growth drawings, by Ja
 |---|---|---|
 | Look at the lean-look mock, then run its prompt | Sheldon | By Dec 27 |
 | Send growth-1.png and 2026-12-24-scdc-rubric.md to Sheldon, who adds them here | Advik | Now; the repo doesn't have them |
-| Read the leaner deck aloud once; flag any slide that is still too heavy (12, 15, 16, 10) | Sheldon | By Jan 3 |
+| Read the lean deck aloud once and check each claim on slides 6, 7, 8 and 17 | Sheldon | By Jan 3 |
 | Growth drawings 1-8 | Advik | By Jan 3 |
 | Agree the profit split (80/20 is now on slides 16 and 17) | Both | See Open decisions |
 | Ask Mr. Goodman: do judges read the Jan 11 file before we present, and can we change it afterwards? | Sheldon | Before Jan 7 |

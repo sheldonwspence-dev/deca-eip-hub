@@ -220,3 +220,189 @@ Lines replaced or cut in this pass, word for word, under their slide numbers.
 
 ## Slide 18
 - "The evidence: 40% of new PhDs with jobs head to academia, down from 56% (NCSES, 2026). AI made developers 55.8% faster (Peng et al., 2023). 645 million people faced hunger in 2025 (FAO, 2026b)." (The PhD and hunger numbers stay on slides 6 and 17. The 55.8% is one coding task, not developers in general.)
+
+---
+
+# Lean look pass (Dec 24)
+
+Lines cut or replaced when the slides went to one idea, one picture, one closing line. Word for word, from the deck as it stood at tag `pre-lean-look`, under the slide they came from, with their citations. Only strings that no longer appear on the slide are listed.
+
+Added here by hand (not from the old slides):
+- Slide 7: the 55.8% in Peng et al. (2023) is a reduction in completion time: 71.17 minutes with the AI assistant against 160.89 without, so the "With AI" bar is 44% of the "Without AI" bar. It was one standard task (an HTTP server in JavaScript) and 35 developers per group finished, with a 95% interval of 21% to 89%. Say "one coding task," not "developers in general."
+- Slide 6: the base for the 60 and 40 is new U.S. PhDs with a definite non-postdoc job lined up in the U.S. (20,469 people in 2024; S1). 100 minus 56 gives the 44 for 2004. This says nothing about wanting to start companies.
+
+## Slide 4
+- Former AI engineer. Took products from first test version to live use.
+- Leads builder recruiting and technical checks.
+- Worked in a university innovation office, helping PhD researchers see the business in their research.
+- Leads expert recruiting and pairing.
+- Sheldon finds the builders. Advik finds the experts. Together, we bring the investors.
+
+## Slide 5
+- Overview: the idea, our customers and the problem
+- Common Ground pairs an expert who has an idea with an AI builder who can build it, then funds and guides them.
+- The expert brings the idea. We find the builder, fund the first steps and take a share of the company.
+- Our customers
+- Experts who know a problem worth solving, and AI builders looking for one.
+- The two rarely meet, so good ideas go unbuilt.
+- Why it's worth pursuing
+- Teams with similar talent but different specialties build bigger, longer-lived firms (Acabbi et al., 2026). AI helped developers finish a coding task 55.8% faster (Peng et al., 2023).
+- $2.0M for 10 pairs over 18 months, with first pick on each company's next round.
+
+## Slide 6
+- Scope: the world Maya graduates into
+- of new U.S. doctorate holders with a job lined up were headed to academia in 2024, down from 56% in 2004 (NCSES, 2026).
+- of new science and engineering doctorates had no job or postdoc (short research job) lined up in 2024 (NCSES, 2026).
+- engineering PhD graduates gets a professor job on the permanent track, on average (Roy et al., 2024).
+- Maya's lab has three PhDs graduating and one job opening. She knows a real problem, but has no builder and no money.
+
+## Slide 7
+- Urgency: AI changed who can build a company
+- AI helps developers build faster
+- Developers with an AI assistant finished a coding task 55.8% faster in a controlled experiment (Peng et al., 2023).
+- Experts need a partner
+- 84% of researchers use AI tools. But 57% cite a lack of guidelines and training as a main barrier (Research Information, 2025).
+- Daniel builds fast with AI but has no problem he cares about. Maya has one but can't build it.
+
+## Slide 8
+- Root cause and relevance: the right people rarely meet
+- Self-serve sites
+- You make a profile and a tool suggests matches (Y Combinator, n.d.).
+- Group programs
+- Three months to find a co-founder (Entrepreneur First, n.d.).
+- Startup studios
+- The studio owns the first idea, then hires a founder (FreeFlow Ventures, n.d.).
+- Root cause: teams with similar talent but different specialties build bigger, longer-lived firms. Yet founders with different skills are less likely to start firms together (Acabbi et al., 2026).
+- Common Ground starts with the expert's idea, then finds the builder.
+
+## Slide 9
+- Customer segment 1: Maya, the domain expert
+- Dr. Maya Okafor
+- New PhD in soil science
+- A builder, funding and AI skills.
+- Uses AI chat tools but can't build software with them.
+- Investors want a team. Her safest option is a postdoc.
+- Segment 1: domain experts
+- New PhDs and recent graduates in any field, if the company would be mostly software.
+- Found through Advik's network and our pipelines at UC Berkeley, the University of Chicago and MIT.
+- Why we chose them: they know a real problem from the inside.
+
+## Slide 10
+- Recent computer science graduate, UC Berkeley
+- A problem worth solving and field knowledge.
+- Builds side projects fast with AI. Browses co-founder profiles, finds no problem he cares about.
+- Segment 2: AI builders
+- Recent computer science graduates and AI-company engineers, who join each pair as co-founders with a share.
+- Found through Sheldon's network of software engineers and AI researchers.
+- Why we chose them: AI helps builders move fast (slide 7). We give them a checked problem.
+
+## Slide 11
+- Value proposition: your idea, your partner, our support
+- Not a self-serve site
+- You search alone.
+- Not a studio that owns the idea
+- The studio keeps the first idea.
+- Not a group program
+- Three months to find a co-founder.
+- Our value proposition: we give an expert the AI co-founder their idea needs. Then we fund and coach the pair until investors can back the company.
+- What we promise the expert:
+- The expert brings it.
+- Funding and guidance.
+
+## Slide 12
+- Compared with other options: what if Maya and Daniel started elsewhere?
+- Anyone who joins.
+- You do, with a matching tool.
+- No one. It is free.
+- Entrepreneur First, in a three-month program.
+- $125K, plus an optional second $125K (U.S.).
+- 8% for the first $125K.
+- The studio hires a founder.
+- The studio builds the first version and handles tech, legal and ops. No amounts listed.
+- Not listed on its studio page.
+- We introduce tested builders. Both must agree.
+- Up to $250K in three steps, plus mentors.
+- Our total share reaches 12–18%.
+- Why it matters: the expert keeps the idea, and your firm sees teams that have reached goals.
+- Sources: Y Combinator (n.d.); Entrepreneur First (n.d.); FreeFlow Ventures (n.d.).
+
+## Slide 13
+- Key feature 1: we pair each expert with a tested builder
+- Maya sends her idea.
+- Check the need
+- Customers need it, and software can solve it.
+- Check the rights
+- She can use the research.
+- We introduce builders we have tested.
+- They start Soilgrowth.
+- Why the rights check matters: at MIT, the university owns ideas made with MIT funds, with some exceptions (MIT Technology Licensing Office, n.d.).
+- Solves: experts and builders who never meet. Supports our promise: your partner.
+
+## Slide 14
+- Key feature 2: from seed to bloom, funded one step at a time
+- Stage 1: Seed (pair builds)
+- To unlock Sprout: a working first version
+- Stage 2: Sprout (users try it)
+- To unlock Bloom: users who keep using it
+- Stage 3: Bloom (paying customers)
+- Goal: paying customers and a next round
+- Later steps are selective: they depend on reaching goals and on available money.
+- Solves: no money before there's a team. Supports our promise: our support.
+
+## Slide 15
+- Key feature 3: experienced mentors for every pair
+- Maya and Daniel disagree: launch in one county or three? Their mentor, an experienced farm-software founder, helps them choose.
+- Partner VCs and experienced founders.
+- Guide pairs through co-founder disagreements.
+- What they get
+- Second pick on the next round, after your firm.
+- What they are not
+- Common Ground's investors.
+- Why: Harvard Business School's Noam Wasserman has said research suggests people problems cause almost two-thirds of startup failures (CKGSB Knowledge, 2013).
+- Precedent: at Creative Destruction Lab, participants often invest in ventures that reach their goals (Creative Destruction Lab, n.d.).
+- Solves: the people problems that sink startups. Supports our promise: our support.
+
+## Slide 16
+- Feasibility: three roles of money, kept separate
+- You invest $2.0M in Common Ground, not in each company directly.
+- We invest up to $250,000 in each pair, in three steps.
+- Your firm, then partner VCs
+- Strong companies
+- When they raise more money, your firm picks first.
+- When a company is sold, your firm gets its $2.0M back first. Then we split the profit: 80% to your firm, 20% to us.
+- Why it's feasible: no new technology to invent, and $50,000 first checks limit the risk on any one pair. Full budget: slide 20.
+
+## Slide 17
+- Why it's worth pursuing: healthier soil, more food
+- Soils produce more than 95% of the food we eat (FAO, 2026a).
+- Higher yields
+- On average, corn and wheat yields are higher in soil with more organic carbon (Oldfield et al., 2019).
+- About 645 million people faced hunger in 2025 (FAO, 2026b).
+- one company is sold
+- Common Ground's 15%
+- your firm: $2.0M back, plus 80% of the other $5.5M
+- An example, not a forecast. Before costs and later investors.
+- That's one pair. A first group is ten.
+
+## Slide 18
+- Maya understands the problem. Daniel can build the solution. Common Ground lets them build it together.
+- AI helped developers finish a coding task 55.8% faster (Peng et al., 2023). Teams with similar talent but different specialties build bigger, longer-lived firms (Acabbi et al., 2026).
+- Your firm invests $2.0M in Common Ground. That launches a first group of 10 pairs over 18 months. Your firm gets first pick on each company's next round.
+
+## Slide 19
+- Creative Destruction Lab. (n.d.). *Program.* Retrieved December 5, 2026, from https://creativedestructionlab.com/program/
+- MIT Technology Licensing Office. (n.d.). *IPIA & ownership.* Retrieved December 5, 2026, from https://tlo.mit.edu/researchers-mit-community/protect/ipia-ownership
+- Oldfield, E. E., Bradford, M. A., & Wood, S. A. (2019). Global meta-analysis of the relationship between soil organic matter and crop yields. *SOIL, 5*(1), 15–32. https://doi.org/10.5194/soil-5-15-2019
+- Roy, S., et al. (2024). Competition for engineering tenure-track faculty positions in the United States. *PNAS Nexus.* https://doi.org/10.1093/pnasnexus/pgae169
+
+## Slide 20
+- Role 1: Your firm → Common Ground
+- Your investment in Common Ground
+- Role 2: Stage 1, Seed
+- Role 2: Stage 2, Sprout
+- Role 2: Stage 3, Bloom
+- These are planning assumptions for a first group, not results. The group exists to test them. Later steps are selective and depend on goals and available money. If every pair reached every step, team funding would reach 10 × $250,000 = $2.5M. Role 3 money (investment in later rounds by your firm, partner VCs and angels) is not part of the $2.0M.
+
+## Slide 1
+- We bring together people with great ideas and people who can build them.
+- We help them start a company with funding, guidance and the right partner.

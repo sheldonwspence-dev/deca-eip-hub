@@ -38,6 +38,7 @@
   --root: #84522f;         /* section labels, "Their story" lines, roots */
   --ink: #2b211e;          /* dark warm ink: all body text */
   --muted: #5f5148;        /* secondary text (passes 4.5:1 on cream) */
+  --tint: #eef2df;         /* the one highlighted leaf shape on a slide */
   --panel: #f3ecd9;        /* soft sand */
   --panel-strong: #ece3c9;
   --line: #d8cdb0;         /* hairlines (not text) */
