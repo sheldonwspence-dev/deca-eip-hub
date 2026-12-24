@@ -54,10 +54,10 @@
       <div>${s.rows.map((r) => `<div class="srow"><div class="v">${rich(r.value)}</div><div><h3>${rich(r.title)}</h3><div>${rich(r.text)}</div></div></div>`).join("")}</div>
       ${story(s.story)}`,
     gap: (s) => `
-      <div class="grow-rows">${s.rows.map(([l, t]) => `<div class="g"><div class="label">${rich(l)}</div><div>${rich(t)}</div></div>`).join("")}</div>
+      <div class="grow-rows">${s.rows.map(([l, t], i) => `<div class="g"><img class="gdraw" src="art/draw-${["seeds", "greenhouse", "transplant"][i]}.svg" alt="" aria-hidden="true"><div class="label">${rich(l)}</div><div>${rich(t)}</div></div>`).join("")}</div>
       ${s.evidence ? `<div class="evidence">${rich(s.evidence)}</div>` : ""}
       ${s.relevance ? `<div class="relevance">${rich(s.relevance)}</div>` : ""}
-      <div class="banner">${rich(s.banner)}</div>`,
+      <div class="banner"><img class="gdraw big" src="art/draw-roots-sprout.svg" alt="" aria-hidden="true"><div>${rich(s.banner)}</div></div>`,
     persona: (s) => `
       <div class="row">
         <div class="card"><div class="pname">${rich(s.person.name)}</div>
@@ -87,17 +87,18 @@
       <div class="four">${s.items.map(([h, t]) => `<div class="col"><h3>${rich(h)}</h3>${P(t)}</div>`).join("")}</div>
       ${story(s.story)}${solves(s)}`,
     flow: (s) => `
-      <div class="lanes">${s.roles.map((r, i) => `<div class="lane"><div class="rtag">${rich(r.tag)}</div>
+      <div class="lanes">${s.roles.map((r, i) => `<div class="lane"><div class="rtag"><img class="roleicon" src="art/icon-${["tank", "can", "food"][i]}.svg" alt="" aria-hidden="true">${rich(r.tag)}</div>
         <div class="node">${rich(r.from)}</div>${harrow()}
         <div class="node">${rich(r.to)}</div><div class="ltext">${rich(r.text)}</div></div>`).join("")}</div>
       ${s.feasible ? `<div class="feasible">${rich(s.feasible)}</div>` : ""}
       <div class="outline">${rich(s.note)}</div>`,
     impact: (s) => `
       <div class="row">
-        <div class="chain">${s.chain.map(([h, t], i) => `${i ? harrow("chevarrow") : ""}<div class="link"><h3>${rich(h)}</h3>${P(t)}</div>`).join("")}</div>
+        <div class="chain">${s.chain.map(([h, t], i) => `${i ? harrow("chevarrow") : ""}<div class="link"><img class="bigicon" src="art/icon-${["seed", "sprout", "harvest"][i]}.svg" alt="" aria-hidden="true"><h3>${rich(h)}</h3>${P(t)}</div>`).join("")}</div>
         <div class="profit"><h3>The profit side</h3>${P(s.profit)}</div>
       </div>
-      <div class="row" style="flex:none;align-items:center"><div class="grow note">${rich(s.caveat)}</div><div class="closer">${rich(s.closer)}</div></div>`,
+      <div class="closer">${rich(s.closer)}</div>
+      <div class="note caveat">${rich(s.caveat)}</div>`,
     ask: (s) => `
       <div class="askrow">
         <div class="askleft"><div class="story asks">${rich(s.story)}</div>
@@ -132,13 +133,13 @@
       d += ` Q${x + 20},${y + (rnd(k + 9) - .5) * 6} ${nx},${y}`;
       if (k % 2 === 0 && nx < W - 60) {                      // a small side root
         const dy = 6 + rnd(k + 3) * 5, dx = 14 + rnd(k + 5) * 10;
-        side += `<path d="M${nx},${y} q${dx / 2},${dy / 2} ${dx},${dy}" fill="none" stroke="#84522f" stroke-width="1.8" stroke-linecap="round"/>`;
+        side += `<path d="M${nx},${y} q${dx / 2},${dy / 2} ${dx},${dy}" fill="none" stroke="#6a4024" stroke-width="3.2" stroke-linecap="round"/>`;
       }
       x = nx; k++;
     }
     const e = W - 18;                                          // the growing tip: a tiny sprout
     const sprout = `<path d="M${e},17 q4,-6 3,-13 q-9,3 -3,13 z" fill="#649c40"/><path d="M${e},17 q-4,-5 -12,-6 q3,9 12,6 z" fill="#126438"/>`;
-    return `<svg class="deco roots" width="${W}" height="26" viewBox="0 0 ${W} 26" aria-hidden="true"><path d="${d}" fill="none" stroke="#84522f" stroke-width="3" stroke-linecap="round"/>${side}${sprout}</svg>`;
+    return `<svg class="deco roots" width="${W}" height="26" viewBox="0 0 ${W} 26" aria-hidden="true"><path d="${d}" fill="none" stroke="#6a4024" stroke-width="5.5" stroke-linecap="round"/>${side}${sprout}</svg>`;
   };
   const artFor = (n) => (SPRIGS[n] || "") + (n > 1 ? img("logo-mark.png", "", "logomark") : "") + roots(n);
 
@@ -218,14 +219,14 @@
         }
       });
     });
-    // artwork must not sit behind text; every text color must have enough contrast; bloom red only where allowed
+    // artwork must not sit behind text; every text color must have enough contrast; leaf green only at 24 px and up
     const css = (v) => getComputedStyle(document.documentElement).getPropertyValue(v).trim().toLowerCase();
     const num = (c) => (c.match(/[\d.]+/g) || [0, 0, 0, 1]).map(Number);
     const lin = (v) => ((v /= 255) <= 0.03928 ? v / 12.92 : Math.pow((v + 0.055) / 1.055, 2.4));
     const lum = ([r, g, b]) => 0.2126 * lin(r) + 0.7152 * lin(g) + 0.0722 * lin(b);
     const ratio = (a, b) => { const x = lum(a), y = lum(b); return (Math.max(x, y) + 0.05) / (Math.min(x, y) + 0.05); };
     const hex = (h) => [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16));
-    const PAPER = hex(css("--paper")), FOREST = hex(css("--forest")), BLOOM = hex(css("--bloom")), LEAF = hex(css("--leaf"));
+    const PAPER = hex(css("--paper")), FOREST = hex(css("--forest")), LEAF = hex(css("--leaf"));
     const same = (a, b) => a[0] === b[0] && a[1] === b[1] && a[2] === b[2];
     const bgOf = (el) => {
       if (el.closest(".asktext")) return FOREST;                  // the ask sits on the green leaf
@@ -236,7 +237,6 @@
       }
       return PAPER;
     };
-    const BLOOM_OK = ".slide.summary .srow:last-child, .slide.summary .srow:last-child *, .bigstat .hero .v, .statrows .srow:first-child .v, .ladder .rung:last-child .amt";
     slides.forEach((sl, i) => {
       const decos = [...sl.querySelectorAll(".deco, .flourish")].map((d) => d.getBoundingClientRect());
       const walker = document.createTreeWalker(sl, NodeFilter.SHOW_TEXT);
@@ -248,7 +248,6 @@
         const label = t.textContent.trim().slice(0, 30);
         if (r < need) problems.push(`slide ${i + 1}: contrast ${r.toFixed(2)}:1 (needs ${need}:1) "${label}"`);
         if (same(fg, LEAF) && px < 24) problems.push(`slide ${i + 1}: leaf green under 24px "${label}"`);
-        if (same(fg, BLOOM) && !el.matches(BLOOM_OK)) problems.push(`slide ${i + 1}: bloom red where it is not allowed "${label}"`);
         const rg = document.createRange(); rg.selectNodeContents(t);
         for (const b of rg.getClientRects()) for (const d of decos) {
           if (b.left < d.right && b.right > d.left && b.top < d.bottom && b.bottom > d.top) {

@@ -87,3 +87,7 @@ Name, growth theme and plain words are in `web/content.js`. Design is unchanged 
 ## Design pass done (Dec 24)
 
 Growth look applied from the locked palette (theme.css, deck.css, deck.js, tools/make_art.py). Illustrations are recolored placeholders (tools/make_photos.py) until Advik's growth-1.png to growth-8.png arrive; swap them in by pointing NAMES at the new files. Deck history: web/versions.html.
+
+## Red removed, weak slides fixed (Dec 24)
+
+No red in the deck. Slide 8, 16 and 17 got garden drawings and icons (tools/make_art.py). The root line along the bottom is thicker and darker.

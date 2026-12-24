@@ -152,3 +152,8 @@ Format:
 - Asked: Cut red entirely; use the final all-green logo; keep every hub file updated.
 - Produced: Final logo (forest-green bud, no red) swapped into web/art/common-ground-logo.png and web/art/logo-mark.png. Red removed from the palette in deck/scdc-plan.md and from Advik's art task. CLAUDE.md rule 2 now says to update scdc-plan.md whenever a decision changes. Remaining red in the site's CSS and art is for Claude Code's next pass.
 - Files: [web/art/common-ground-logo.png](web/art/common-ground-logo.png), [deck/scdc-plan.md](deck/scdc-plan.md), [ADVIK_NOW.md](ADVIK_NOW.md), [CLAUDE.md](CLAUDE.md)
+
+### 2026-12-24 — Sheldon — Claude Code
+- Asked: Remove every trace of red; fix the weakest slides (8, 16, 17); make the root line readable.
+- Produced: removed --bloom from theme.css, deck.css and the self-check; the ask row and hero numbers are bold forest green; no red or pink in the SVGs, recolored illustrations, logo files (left as they were) or the PDF (pixel scan, 0 pixels). New SVGs in tools/make_art.py: draw-seeds, draw-greenhouse, draw-transplant, draw-roots-sprout (slide 8), icon-tank, icon-can, icon-food (slide 16), icon-harvest (slide 17). Slide 17 chain enlarged with the closing line under it. Root line stroke 3 to 5.5 px, color #6a4024. No wording changes.
+- Files: [web/deck.css](web/deck.css), [web/deck.js](web/deck.js), [tools/make_art.py](tools/make_art.py), [deck/CommonGround-scdc-deck.pdf](deck/CommonGround-scdc-deck.pdf)

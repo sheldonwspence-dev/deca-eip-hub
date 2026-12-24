@@ -335,7 +335,7 @@ table.cmp th { padding: 8px 12px; font-size: 21px; }
 .team .half { padding: 0 8px; }
 .amp { font-family: var(--font-display); font-weight: 900; font-size: 170px; color: var(--accent); line-height: .85; text-align: center; align-self: center; padding-bottom: 40px; }
 
-/* 5: hairline rows; the ask in red bold */
+/* 5: hairline rows; the ask in bold forest green */
 .summary .srow { border-top: 2px solid var(--line); }
 .summary .srow:last-child { background: none; border: none; border-top: 2px solid var(--line); border-radius: 0; color: var(--accent); font-weight: 700; font-size: 24px; padding: 10px 0 0; }
 .summary .srow:last-child h3 { color: var(--accent); font-size: 26px; }
@@ -360,7 +360,7 @@ table.cmp th { padding: 8px 12px; font-size: 21px; }
 .nots .not { font-size: 20px; }
 .nots .not h3 { color: var(--heart); font-size: 24px; }
 
-/* 12: our row in red between red rules */
+/* 12: our row in bold forest between rules */
 table.cmp tr.mine td { background: none; color: var(--accent); font-weight: 700; border-top: 3px solid var(--accent); border-bottom: 3px solid var(--accent); }
 table.cmp th { border-bottom: 2px solid var(--line); }
 
@@ -384,7 +384,7 @@ table.cmp th { border-bottom: 2px solid var(--line); }
 .impact .chain .harrow { width: 58px; margin-top: 14px; }
 .impact .profit { border-left: 1px solid var(--line); padding-left: 24px; }
 
-/* 18: the ask inside the red oval */
+/* 18: the ask (now on a green leaf, see v3 below) */
 .ask .askrow { display: flex; gap: 24px; align-items: center; flex: none; }
 .ask .askleft { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 14px; }
 .ask .story.asks { font-size: 23px; }
@@ -459,9 +459,9 @@ ul.bullets li::before { background: var(--leaf); }
 .impact .chev { border-left-color: var(--leaf); }
 .impact .chain .link h3 { color: var(--forest); }
 .flow .rtag { color: var(--forest); }
-/* the one bloom-red key number per slide, and the ask row on slide 5 */
-.bigstat .hero .v, .statrows .srow:first-child .v, .ladder .rung:last-child .amt { color: var(--bloom); }
-.summary .srow:last-child, .summary .srow:last-child h3 { color: var(--bloom); }
+/* the most important numbers and the ask row are bold forest, the darkest color on the slide */
+.bigstat .hero .v, .statrows .srow:first-child .v, .ladder .rung:last-child .amt { color: var(--forest); }
+.summary .srow:last-child, .summary .srow:last-child h3 { color: var(--forest); font-weight: 800; }
 .summary .srow:last-child { border-top-color: var(--leaf); }
 /* our row in the comparison table, and appendix totals, in forest */
 table.cmp tr.mine td { color: var(--forest); border-top-color: var(--leaf); border-bottom-color: var(--leaf); }
@@ -510,3 +510,39 @@ table.money tr.head td { color: var(--forest); border-top-color: var(--leaf); bo
 .leaf-ask .asktext { padding: 24px 56px 24px 64px; color: var(--paper); }
 .asktext h3 { color: var(--paper); font-style: normal; }
 .ask .pitch { color: var(--forest); }
+
+/* ---------- Dec 24: no red; drawings on slides 8, 16, 17; stronger root line ---------- */
+/* 8 */
+.gap .grow-rows .g { grid-template-columns: 104px 250px 1fr; gap: 16px; }
+.gdraw { width: 100px; height: auto; display: block; }
+.gdraw.big { width: 116px; flex: none; }
+.gap .banner { display: flex; align-items: center; gap: 22px; }
+/* 16 */
+.flow .lane { grid-template-columns: 178px 210px 70px 210px 1fr; }
+.flow .rtag { display: flex; align-items: center; gap: 10px; }
+.roleicon { width: 62px; height: 62px; flex: none; }
+.flow .node { font-size: 23px; }
+/* 17: the chain fills the slide, the closing line sits right under it */
+.impact .body { justify-content: flex-start; gap: 14px; }
+.impact .row { flex: none; }
+.impact .chain { flex: 2.6; }
+.impact .profit { flex: .9; }
+.impact .chain .link { font-size: 22px; }
+.impact .chain .link h3 { font-size: 36px; }
+.impact .profit, .impact .profit p { font-size: 21px; }
+.bigicon { display: block; width: 84px; height: 84px; margin: 0 0 6px; }
+.impact .closer { font-size: 40px; margin-top: 6px; }
+.impact .caveat { margin-top: auto; }
+.impact .chain .link { font-size: 24px; }
+.impact .chain .link h3 { font-size: 40px; }
+.impact .profit, .impact .profit p { font-size: 22px; }
+.bigicon { width: 96px; height: 96px; }
+.impact .chain .harrow { margin-top: 36px; }
+.impact .chain { flex: 3.1; }
+.impact .profit { flex: .8; }
+.impact .chain .link { font-size: 22px; }
+.impact .chain .link h3 { font-size: 36px; white-space: nowrap; }
+.impact .profit, .impact .profit p { font-size: 21px; }
+.bigicon { width: 84px; height: 84px; }
+.impact .chain .harrow { margin-top: 30px; }
+.impact .closer { font-size: 38px; }

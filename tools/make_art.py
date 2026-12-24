@@ -103,6 +103,60 @@ def icons():
         (OUT / f"icon-{n}.svg").write_text(svg(56, 56, b))
 
 
+def line(d, color=FOREST, w=3):
+    return f'<path d="{d}" fill="none" stroke="{color}" stroke-width="{w}" stroke-linecap="round" stroke-linejoin="round"/>'
+
+
+def drawings():
+    """Small drawings for slide 8 (96 x 72) and the roots-into-one-sprout drawing (110 x 100)."""
+    ground = line("M4,62 C30,59 60,64 92,60", ROOT, 3)
+    rnd = random.Random(2)
+    seeds = ground
+    for x, y, a in [(14, 20, 30), (34, 34, -20), (52, 14, 60), (70, 30, 10), (84, 18, -40), (26, 50, 20), (62, 48, -30), (80, 50, 40)]:
+        seeds += f'<ellipse cx="{x}" cy="{y}" rx="4.2" ry="2.6" transform="rotate({a} {x} {y})" fill="{ROOT}"/>'
+    seeds += line("M6,40 C12,26 18,22 22,22", LEAF, 2) + line("M72,56 C78,46 84,42 90,40", LEAF, 2)
+    (OUT / "draw-seeds.svg").write_text(svg(96, 72, seeds))
+    # greenhouse: peaked glass house with small plants inside
+    gh = (line("M12,62 L12,34 L48,10 L84,34 L84,62 Z", FOREST, 3.5) + line("M12,34 L84,34 M48,10 L48,62 M30,22 L30,62 M66,22 L66,62", LEAF, 2)
+          + ground + line("M24,62 L24,54", FOREST, 2.5) + leaf(24, 56, 12, 6, -45, LEAF, vein=False) + leaf(24, 56, 12, 6, 45, FOREST, vein=False)
+          + line("M72,62 L72,52", FOREST, 2.5) + leaf(72, 54, 12, 6, -45, FOREST, vein=False) + leaf(72, 54, 12, 6, 45, LEAF, vein=False))
+    (OUT / "draw-greenhouse.svg").write_text(svg(96, 72, gh))
+    # a plant lifted out of the ground and moved into a pot
+    tr = (line("M4,64 C14,60 24,60 34,64", ROOT, 3) + line("M18,60 L18,40", FOREST, 3) + leaf(18, 46, 16, 8, -50, LEAF, vein=False) + leaf(18, 42, 18, 8, 50, FOREST, vein=False)
+          + line("M26,22 C40,6 56,6 66,20", ROOT, 3) + '<path d="M60,12 L67,21 L56,24" fill="none" stroke="#84522f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>'
+          + f'<path d="M62,46 L90,46 L86,68 L66,68 Z" fill="{ROOT}"/><rect x="59" y="42" width="34" height="7" rx="2" fill="{ROOT}"/>'
+          + line("M76,42 L76,30", FOREST, 3) + leaf(76, 34, 15, 7, -50, LEAF, vein=False) + leaf(76, 31, 17, 8, 50, FOREST, vein=False))
+    (OUT / "draw-transplant.svg").write_text(svg(96, 72, tr))
+    # two roots growing into one sprout
+    rs = (line("M6,92 C24,86 34,70 54,56", ROOT, 5) + line("M104,92 C86,86 76,70 56,56", ROOT, 5)
+          + line("M20,90 C26,84 28,80 26,74", ROOT, 3) + line("M92,90 C86,84 84,80 86,74", ROOT, 3)
+          + line("M55,58 L55,30", FOREST, 5) + leaf(55, 44, 30, 14, -55, LEAF) + leaf(55, 36, 34, 15, 55, FOREST) + leaf(55, 30, 22, 10, 0, LEAF))
+    (OUT / "draw-roots-sprout.svg").write_text(svg(110, 100, rs))
+
+
+def garden_icons():
+    """Slide 16 icons (64 x 64): water tank, watering can, bag of plant food. Slide 17: harvest."""
+    tank = (f'<rect x="12" y="8" width="36" height="34" rx="6" fill="{FOREST}"/>'
+            f'<rect x="12" y="16" width="36" height="3" fill="{CREAM}" opacity=".7"/><rect x="12" y="28" width="36" height="3" fill="{CREAM}" opacity=".7"/>'
+            + line("M16,42 L12,60 M44,42 L48,60 M14,52 L46,52", ROOT, 3.5)
+            + line("M48,34 L58,34 L58,44", ROOT, 3.5)
+            + f'<path d="M58,48 C55,53 55,56 58,57 C61,56 61,53 58,48 Z" fill="{LEAF}"/>')
+    can = (f'<path d="M12,26 L12,52 Q12,56 16,56 L40,56 Q44,56 44,52 L44,26 Z" fill="{FOREST}"/>'
+           f'<rect x="10" y="22" width="36" height="6" rx="3" fill="{FOREST}"/>'
+           + line("M44,34 L58,20", FOREST, 5) + f'<path d="M54,13 L62,21 L58,24 L52,16 Z" fill="{FOREST}"/>'
+           + line("M12,32 C0,32 0,50 12,48", FOREST, 4) + line("M20,22 C24,12 34,12 38,22", FOREST, 3.5)
+           + f'<circle cx="61" cy="30" r="1.8" fill="{LEAF}"/><circle cx="58" cy="37" r="1.8" fill="{LEAF}"/><circle cx="63" cy="40" r="1.8" fill="{LEAF}"/>')
+    food = (f'<path d="M14,14 L50,14 L54,60 L10,60 Z" fill="{FOREST}"/>'
+            f'<path d="M14,14 L50,14 L48,8 L16,8 Z" fill="{ROOT}"/>'
+            f'<rect x="19" y="26" width="26" height="24" rx="3" fill="{CREAM}"/>'
+            + leaf(32, 46, 16, 7, -50, LEAF, vein=False) + leaf(32, 46, 18, 8, 50, FOREST, vein=False) + line("M32,47 L32,38", FOREST, 2.2))
+    basket = (f'<path d="M8,34 L56,34 L50,58 L14,58 Z" fill="{ROOT}"/>' + line("M16,34 L19,58 M26,34 L27,58 M38,34 L37,58 M48,34 L45,58", CREAM, 1.6)
+              + f'<circle cx="20" cy="30" r="8" fill="{LEAF}"/><circle cx="34" cy="26" r="9" fill="{FOREST}"/><circle cx="46" cy="30" r="7.5" fill="{LEAF}"/>'
+              + leaf(34, 20, 14, 6, 10, LEAF, vein=False) + leaf(20, 24, 12, 5, -30, FOREST, vein=False))
+    for n, b in (("tank", tank), ("can", can), ("food", food), ("harvest", basket)):
+        (OUT / f"icon-{n}.svg").write_text(svg(64, 64, b))
+
+
 if __name__ == "__main__":
     OUT.mkdir(parents=True, exist_ok=True)
     sprig("sprig-a", 200, 170, 6, seed=5)
@@ -113,4 +167,6 @@ if __name__ == "__main__":
     arrow_dash()
     leaf_ask()
     icons()
+    drawings()
+    garden_icons()
     print("wrote", sorted(p.name for p in OUT.glob("*.svg")))

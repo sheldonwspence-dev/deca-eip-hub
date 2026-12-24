@@ -5,13 +5,13 @@
  *  If the palette changes, update PALETTE there too and re-run it.)
  *
  * Look: the Common Ground growth look (locked in deck/scdc-plan.md): forest and leaf green,
- * root brown and a little bloom red on warm cream. Original artwork only.
+ * and root brown on warm cream. No red anywhere. Original artwork only.
  *   - forest: headlines and main accents. leaf: big numbers and shapes, never body text.
- *   - root brown: section labels, "Their story" lines and the root line. bloom red: the ask
- *     and at most one key number per slide.
+ *   - root brown: section labels, "Their story" lines and the root line. The ask and the most
+ *     important numbers are bold forest green, the darkest color on the slide.
  * Rules the deck's self-check enforces (deck.js ?check):
  *   - every text color has 4.5:1 contrast on its background (3:1 at 24 px and up);
- *   - bloom red text only on the ask row (slide 5) and one key number on slides 6, 7 and 14;
+ *   - leaf green text only at 24 px and up;
  *   - art never sits behind text;
  *   - nothing under --size-min (19px, about 14 pt).
  * The slide canvas is 1280 x 720 px (exactly 13.333 x 7.5 in at 96 px/in).
@@ -36,7 +36,6 @@
   --forest: #126438;       /* headlines, main accents */
   --leaf: #649c40;         /* big numbers and shapes only, never body text */
   --root: #84522f;         /* section labels, "Their story" lines, roots */
-  --bloom: #a91a27;        /* the ask and at most one key number per slide */
   --ink: #2b211e;          /* dark warm ink: all body text */
   --muted: #5f5148;        /* secondary text (passes 4.5:1 on cream) */
   --panel: #f3ecd9;        /* soft sand */
