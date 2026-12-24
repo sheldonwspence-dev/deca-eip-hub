@@ -132,3 +132,8 @@ Format:
 - Asked: SCDC content pass: tag the district deck, rename to Common Ground, remove dating and matchmaker language, apply the growth mapping, plain words on every slide.
 - Produced: tag `district-final` pushed. web/content.js rewritten for all 20 slides (same order, rubric words, numbers, citations, bibliography, Maya, Daniel, Soilgrowth and Illustrative labels kept; slide 9 any-field line added). NORTH_STAR.md, README.md, STATUS.md, ADVIK_NOW.md updated; theme mapping marked approved in deck/scdc-plan.md. Export now writes deck/CommonGround-scdc-deck.pdf so the district PDF is not overwritten; cover name set to 58px so it fits one line. Self-check passes; all 20 pages read. Fallback .pptx and design untouched.
 - Files: [web/content.js](web/content.js), [NORTH_STAR.md](NORTH_STAR.md), [deck/scdc-plan.md](deck/scdc-plan.md), [deck/CommonGround-scdc-deck.pdf](deck/CommonGround-scdc-deck.pdf)
+
+### 2026-12-24 — Sheldon — Claude Code
+- Asked: Small text fixes, then re-export.
+- Produced: slide 2 date January 11, 2027; slide 4 headline; slide 11 needs renamed (Strong roots, Built to last) with slides 13 and 15 matched; slide 12 Entrepreneur First money cell simplified; slide 18 "first working version"; theme.css dating comment replaced. PDF re-exported, self-check passes.
+- Files: [web/content.js](web/content.js), [deck/CommonGround-scdc-deck.pdf](deck/CommonGround-scdc-deck.pdf)

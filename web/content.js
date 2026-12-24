@@ -25,7 +25,7 @@ window.DECK = {
       name: "Common Ground: Where Expert Founders and AI Builders Grow Companies Together",
       school: ["Carmel High School", "520 E Main St", "Carmel, IN 46032"],
       people: "Sheldon Spence and Advik Chaudhary",
-      date: "December 6, 2026"
+      date: "January 11, 2027"
     },
     /* 3 */ {
       type: "toc",
@@ -41,7 +41,7 @@ window.DECK = {
     },
     /* 4 */ {
       type: "team", section: "I. Overview",
-      headline: "Who we are: two founders, like two roots",
+      headline: "Who we are: the first pair we planted was us",
       founders: [
         { name: "Sheldon Spence", role: "Co-founder: AI Builders", lines: [
           "Former AI engineer at an early-stage AI company. Took products from first test version to live use.",
@@ -148,8 +148,8 @@ window.DECK = {
       statement: "Our value proposition: we give an expert the AI co-founder their idea needs. Then we fund and coach the pair until investors can back the company.",
       lead: "We are gardeners. A strong plant needs three things:",
       yes: [
-        ["Two strong roots", "We build the pair around the expert's idea."],
-        ["Time to grow", "Both are co-founders with a share of the company. We only earn when the company lasts."],
+        ["Strong roots", "We build the pair around the expert's idea."],
+        ["Built to last", "Both are co-founders with a share of the company. We only earn when the company lasts."],
         ["Water and a trellis", "Funding in steps, plus coaching."]
       ]
     },
@@ -159,7 +159,7 @@ window.DECK = {
       columns: ["Where they start", "Whose idea", "Finding the co-founder", "Money and terms"],
       rows: [
         ["Self-serve site: Y Combinator Co-Founder Matching", "Anyone looking for a co-founder can join.", "Each person makes a profile. A matching tool shows profiles that fit.", "Free. No promises, no share of the company."],
-        ["Group program: Entrepreneur First", "Individuals join. No team needed first.", "Through EF's matching process, during a three-month program in San Francisco.", "$125K for 8% as a SAFE (shares promised for later). Optional $125K, no price cap, best-terms promise (U.S.)."],
+        ["Group program: Entrepreneur First", "Individuals join. No team needed first.", "Through EF's matching process, during a three-month program in San Francisco.", "$125K for 8%, plus an optional second $125K (U.S.)."],
         ["Startup studio: FreeFlow Venture Studio", "The studio's own idea, or one it builds with others.", "Hires a lead founder or founding team after a quick test of the idea.", "Large share of the company: the studio pays and builds."],
         ["Common Ground", "Always the expert's. Maya brings the idea.", "Daniel applies to our builder group. We introduce him to Maya's idea. Both must say yes.", "Up to $250K in three steps. Our share grows to 12–18% by the last step. Coaching included."]
       ],
@@ -178,7 +178,7 @@ window.DECK = {
         ["Both say yes", "Nobody is paired without a yes from both. The pair starts a company. Common Ground takes a share."]
       ],
       note: "Any field works, if the company it becomes is mostly software. Why the rights check matters: at MIT, for example, the university owns ideas made with MIT funds, with some exceptions (MIT Technology Licensing Office, n.d.).",
-      solves: "Solves: experts and builders who never meet. Supports our promise: two strong roots.",
+      solves: "Solves: experts and builders who never meet. Supports our promise: strong roots.",
       story: "Maya applies, passes the screen and clears her university's rights to the idea. Daniel, from our builder group, is introduced. Both say yes. Soilgrowth is planted."
     },
     /* 14 */ {
@@ -206,7 +206,7 @@ window.DECK = {
       evidence: [
         "Precedent: at Creative Destruction Lab, participants often invest in ventures that show a record of reaching their goals (Creative Destruction Lab, n.d.)."
       ],
-      solves: "Solves: the people problems that sink startups. Supports our promise: time to grow.",
+      solves: "Solves: the people problems that sink startups. Supports our promise: built to last.",
       story: "Maya and Daniel disagree about launching in one county or three. Their coach, an experienced founder of farm software, helps them choose."
     },
     /* 16 */ {
@@ -236,7 +236,7 @@ window.DECK = {
       type: "ask", section: "VI. Conclusion", illustrative: true,
       headline: "The ask: help us plant our first ten pairs",
       pitch: "Investors can't back Maya on an idea alone. We back her early and get her ready for investors. Patient with the people. Strict with the money.",
-      story: "Maya had the idea. Daniel had the skills. Neither could start alone. Planted together, funded and coached, they grew Soilgrowth from a first demo to its first paying customers.",
+      story: "Maya had the idea. Daniel had the skills. Neither could start alone. Planted together, funded and coached, they grew Soilgrowth from a first working version to its first paying customers.",
       bullets: [
         "The evidence: 40% of new doctorate holders with jobs now head to academia, down from 56% (NCSES, 2026). AI made developers 55.8% faster (Peng et al., 2023). And 645 million people faced hunger in 2025 (FAO, 2026b).",
         "Common Ground starts with the expert, finds the AI builder, plants the two together, funds only the pairs that reach their goals, and coaches them through the hard parts.",

@@ -13,7 +13,7 @@ Last updated: 2026-12-24 by Sheldon (Claude Code): SCDC content pass done (name 
 
 ## Current phase
 
-**Dec 24 content pass done:** new name (Common Ground), growth theme, plain words on all 20 slides; mapping approved in deck/scdc-plan.md; NORTH_STAR.md updated (Sheldon cleared it). Export: deck/CommonGround-scdc-deck.pdf, self-check passes. Not changed: design (red and cream until Advik's art), fallback .pptx (district version), title-slide date (still Dec 6, needs the SCDC date). Next: green restyle after Advik's art, cold reads by Jan 7.
+**Dec 24 content pass done:** new name (Common Ground), growth theme, plain words on all 20 slides; mapping approved in deck/scdc-plan.md; NORTH_STAR.md updated (Sheldon cleared it). Export: deck/CommonGround-scdc-deck.pdf, self-check passes. Not changed: design (red and cream until Advik's art), fallback .pptx (district version), title-slide date (now Jan 11, 2027). Next: green restyle after Advik's art, cold reads by Jan 7.
 
 **SCDC prep.** The district round was submitted Dec 6. New direction for state (growth theme, two roots and a flower, one minimal slideshow first, website later): [deck/scdc-plan.md](deck/scdc-plan.md). The district deck stays as-is in web/ and deck/ for reference.
 
