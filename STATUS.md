@@ -1,6 +1,6 @@
 # Status
 
-Last updated: 2026-12-24, by Sheldon (Claude Code): plain-language pass finished (second pass: leaner slides, payback and 80/20 on 16 and 17, flower ending)
+Last updated: 2026-12-24, by Sheldon (Claude chat): checked all 20 slides after the lean pass; fixes prompt ready
 
 ## Deadlines
 
@@ -16,9 +16,11 @@ Last updated: 2026-12-24, by Sheldon (Claude Code): plain-language pass finished
 
 ## Current phase
 
+**Dec 24, next:** run [prompts/2026-12-24-accuracy-and-flower-fixes.md](prompts/2026-12-24-accuracy-and-flower-fixes.md). It fixes a few claims that lost their qualifiers in the cuts, slide 5, the money flow on slides 16 and 17, and the flower.
+
 **Dec 24, second pass done** (prompts/2026-12-24-plain-language-pass.md is DONE). One deck now: body text cut to about 50 to 100 words a slide, every cut line saved in [deck/speaker-notes.md](deck/speaker-notes.md). Slide 7 lost the 19% statistic (and Brynjolfsson et al. left the bibliography; S4 stays in sources.md). Slides 16 and 17 carry the payback line and the 80/20 example ($6.4M to your firm on a $50M sale; an example, not a forecast). The branch flowers: bud on 17, open flower on 18, smaller on 19 and 20. Export passes the self-check; all 20 pages viewed. Weakest slides: 12, 15 and 16 (still the densest), 10 (two blocks plus a picture). Open: Advik agrees the 80/20 split; whether to simplify slide 3's descriptions.
 
-**Dec 24, latest: three decisions from Sheldon.** (1) Pictures carry the garden, words stay plain. (2) Your firm is paid back first, then we split the profit; the split is still open. (3) The branch along the bottom flowers on slide 18. Also, one deck instead of two, because Jan 11 is expected to be only a submission deadline. All of it is in [prompts/2026-12-24-plain-language-pass.md](prompts/2026-12-24-plain-language-pass.md), ready to run. The deck itself hasn't changed yet.
+**Dec 24, three decisions from Sheldon (all applied):** (1) pictures carry the garden, words stay plain; (2) your firm is paid back first, then profit is split 80% to your firm and 20% to us (Advik still to agree); (3) the branch along the bottom flowers on slide 18. Also, one deck instead of two, because Jan 11 is expected to be only a submission deadline.
 
 **Dec 24 plain-language pass done** (prompts/2026-12-24-plain-language-pass.md, approved by Sheldon): the words no longer use the garden metaphor; pictures and the names Common Ground, Seed, Sprout and Bloom carry it. Slides 1, 4, 5, 7 to 18 and 20 rewritten; 2, 3, 6 and 19 unchanged. Net words down on every slide the prompt named. Slide 12 uses the new question columns with FreeFlow "Not stated on its site". The first pass left out payback terms and the split; the second pass adds them (see the Dec 24 decisions above). Open: whether to simplify slide 3's descriptions and slide 6's statistics wording (Advik suggested; not in the prompt).
 
