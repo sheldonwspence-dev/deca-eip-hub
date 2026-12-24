@@ -192,3 +192,13 @@ Format:
 - Asked: Run prompts/2026-12-24-accuracy-and-flower-fixes.md (approved by Sheldon).
 - Produced: All six sections. Claims: slide 8 root cause reworded to the S51 wording; "on average" back on slides 6 and 17; slide 18 evidence now the coding-task and team-diversity lines. FreeFlow: reopened the studio page (read by a fetch helper, not by me): it describes support (operator pods build the V1, tech, legal and ops handled centrally) and "High Equity," but gives no amounts or percentages, so slide 12 now says so and S15 is updated. Slide 5 restored (statement, five rows, about 90 words). Slide 11 plain "Not", lead "What we promise the expert:". Slide 16 roles 1 and 3, payback and last line per prompt, no side bar. Slide 17: three figures with arrows, closer kept above the divider. Slide 18: new side-view flower (about 150 px), larger closing line, same flower smaller on 19 and 20. Slide 14 stage names on two lines, larger pictures and amounts; slides 4 and 13 spaced evenly. Cut lines saved in deck/speaker-notes.md. Export and self-check pass; changed slides viewed.
 - Files: [web/content.js](web/content.js), [web/deck.js](web/deck.js), [web/deck.css](web/deck.css), [deck/speaker-notes.md](deck/speaker-notes.md), [research/sources.md](research/sources.md), [STATUS.md](STATUS.md), [ADVIK_NOW.md](ADVIK_NOW.md)
+
+### 2026-12-24 — Advik — ChatGPT (relayed by Sheldon)
+- Asked: Continue his tasks.
+- Produced: Reports a rubric pass on all 20 pages, tasks 2 and 3 complete, and growth-1.png ready for review. His push was blocked (403), so none of the files are in the repo yet and nothing has been checked.
+- Files: [outputs/advik/2026-12-24-rubric-pass-and-growth-1.md](outputs/advik/2026-12-24-rubric-pass-and-growth-1.md)
+
+### 2026-12-24 — Sheldon — Claude (chat)
+- Asked: Match the calm and the small visual touches of the Lumen deck; keep all communication in GitHub.
+- Produced: Compared the two decks (similar word counts; Lumen has one visual and far fewer kinds of text per slide). Built an eight-slide mock and wrote the lean-look prompt (not run). Added CLAUDE.md rule 9. Rewrote Advik's tasks: send the two missing files, answer on the split, larger frameless art, one deck only. No deck changes.
+- Files: [deck/mock/lean-look.png](deck/mock/lean-look.png), [prompts/2026-12-24-lean-look.md](prompts/2026-12-24-lean-look.md), [ADVIK_NOW.md](ADVIK_NOW.md), [STATUS.md](STATUS.md), [CLAUDE.md](CLAUDE.md), [deck/scdc-plan.md](deck/scdc-plan.md)

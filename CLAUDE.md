@@ -10,12 +10,13 @@ This repo is the shared hub for Sheldon and Advik's DECA 2026-27 Innovation Plan
 6. On a merge conflict, stop and ask Sheldon.
 7. No passwords, keys, or personal info in the repo.
 8. After any work, update [ADVIK_NOW.md](ADVIK_NOW.md) so it always shows Advik's current tasks.
+9. All communication goes through this repo (Sheldon, Dec 24). Prompts are saved in `prompts/`, Advik's tasks in ADVIK_NOW.md, and his updates in `outputs/advik/`, before anyone is sent anything. Chat messages only point to those files.
 
 Also:
 - Never edit NORTH_STAR.md. Propose changes under "Proposed north-star changes" in STATUS.md.
 - LOG.md is append-only, newest at the bottom.
 - The website is the deck. Words, numbers and sources: edit `web/content.js` only. Colors, fonts, spacing: edit `web/theme.css` only. Layout lives in `web/deck.css` and `web/deck.js`.
-- After any deck change, run `cd tools && npm run export-pdf`: it fails on any outside request or overflow, then writes `deck/ACSSpartners-district-deck.pdf`. Look at the pages before you report.
+- After any deck change, run `cd tools && npm run export-pdf`: it fails on any outside request or overflow, then writes `deck/CommonGround-scdc-deck.pdf`. Look at the pages before you report.
 - Ownership: Sheldon and Claude Code own the build, words, numbers and sources. Advik and ChatGPT own design direction, sent as a HUB UPDATE; Claude Code applies it in `web/theme.css`. Wording changes go through Sheldon.
 - `deck/build_deck.py` is a fallback .pptx only. If you rebuild it, copy the wording from `web/content.js` first.
 - Save Sheldon's drafts to `outputs/sheldon/`, prompts to `prompts/` with a status line, deck files to `deck/`.

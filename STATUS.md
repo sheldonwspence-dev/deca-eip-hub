@@ -1,6 +1,6 @@
 # Status
 
-Last updated: 2026-12-24, by Sheldon (Claude chat): checked all 20 slides after the lean pass; fixes prompt ready
+Last updated: 2026-12-24, by Sheldon (Claude chat): lean-look mock and prompt ready; Advik's rubric-pass update saved, files still missing
 
 ## Deadlines
 
@@ -18,7 +18,7 @@ Last updated: 2026-12-24, by Sheldon (Claude chat): checked all 20 slides after 
 
 **Dec 24, accuracy and flower fixes done** (prompts/2026-12-24-accuracy-and-flower-fixes.md is DONE). Slides 6, 8, 17 and 18 no longer claim more than their sources; slide 12 FreeFlow cells now say what its studio page says (support described, no amounts or percentage listed; S15 updated); slide 5 restored to explain the idea (about 90 words); slide 11 has plain "Not" and "What we promise the expert:"; slide 16 roles and payback reworded, no side bar; slide 17 shows $50M, $7.5M, $6.4M; slide 18 has a new side-view flower and a larger closing line; slides 4, 13 and 14 spaced and enlarged. Open: slide 17 closer is kept (it fits above the divider).
 
-**Dec 24, next:** run [prompts/2026-12-24-accuracy-and-flower-fixes.md](prompts/2026-12-24-accuracy-and-flower-fixes.md). It fixes a few claims that lost their qualifiers in the cuts, slide 5, the money flow on slides 16 and 17, and the flower.
+**Dec 24, next: the lean look.** Sheldon wants the calm of his Lumen deck: one idea, one picture and a lot of empty space per slide. Target: [deck/mock/lean-look.png](deck/mock/lean-look.png). Prompt: [prompts/2026-12-24-lean-look.md](prompts/2026-12-24-lean-look.md) (not run; running it is Sheldon's approval).
 
 **Dec 24, second pass done** (prompts/2026-12-24-plain-language-pass.md is DONE). One deck now: body text cut to about 50 to 100 words a slide, every cut line saved in [deck/speaker-notes.md](deck/speaker-notes.md). Slide 7 lost the 19% statistic (and Brynjolfsson et al. left the bibliography; S4 stays in sources.md). Slides 16 and 17 carry the payback line and the 80/20 example ($6.4M to your firm on a $50M sale; an example, not a forecast). The branch flowers: bud on 17, open flower on 18, smaller on 19 and 20. Export passes the self-check; all 20 pages viewed. Weakest slides: 12, 15 and 16 (still the densest), 10 (two blocks plus a picture). Open: Advik agrees the 80/20 split; whether to simplify slide 3's descriptions.
 
@@ -71,7 +71,8 @@ See [ADVIK_NOW.md](ADVIK_NOW.md). In short: (1) the eight growth drawings, by Ja
 
 | Task | Owner | Notes |
 |---|---|---|
-| Run the accuracy and flower fixes prompt | Sheldon | By Dec 27 |
+| Look at the lean-look mock, then run its prompt | Sheldon | By Dec 27 |
+| Send growth-1.png and 2026-12-24-scdc-rubric.md to Sheldon, who adds them here | Advik | Now; the repo doesn't have them |
 | Read the leaner deck aloud once; flag any slide that is still too heavy (12, 15, 16, 10) | Sheldon | By Jan 3 |
 | Growth drawings 1-8 | Advik | By Jan 3 |
 | Agree the profit split (80/20 is now on slides 16 and 17) | Both | See Open decisions |
