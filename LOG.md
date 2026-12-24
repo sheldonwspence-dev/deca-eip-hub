@@ -247,3 +247,4 @@ Format:
 - Asked: Bring in the finished art; month-18 goals agreed.
 - Produced: All seven drawings swapped in (tools/make_growth_art.py). Slides 14 and 15 resized so nothing is cropped or past the margins; "Our share so far" now fits on one line. No wording changed. Export and self-check pass. Tagged pre-new-art first. Recorded the month-18 goals and a conflict with slide 20. New tasks for both: interviews, evidence for 10-6-4, read aloud.
 - Files: [tools/make_growth_art.py](tools/make_growth_art.py), [web/deck.css](web/deck.css), [web/deck.js](web/deck.js), [deck/CommonGround-scdc-deck.pdf](deck/CommonGround-scdc-deck.pdf), [ADVIK_NOW.md](ADVIK_NOW.md), [STATUS.md](STATUS.md)
+- Correction: the pre-new-art tag could not be pushed. The version before the new art is commit ac25ccc.

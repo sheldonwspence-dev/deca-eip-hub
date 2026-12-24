@@ -16,7 +16,7 @@ Last updated: 2026-12-24, by Sheldon (Claude chat): all seven of Advik's drawing
 
 ## Current phase
 
-**Dec 24, latest: Advik's art is in.** All seven drawings are on slides 5, 9, 10, 14 and 15 (made by tools/make_growth_art.py; restore point: tag pre-new-art). Slide 13 is "How it works." The design is settled; from here the work is evidence, the script and practice.
+**Dec 24, latest: Advik's art is in.** All seven drawings are on slides 5, 9, 10, 14 and 15 (made by tools/make_growth_art.py; restore point: commit ac25ccc). Slide 13 is "How it works." The design is settled; from here the work is evidence, the script and practice.
 
 **Dec 24, how-it-works prompt done** (prompts/2026-12-24-how-it-works.md is DONE, slides-only version). Slide 13 is now "How it works: six steps from idea to return": a root line, five sprouts and the flower, the six labels, and the closing line "One page in. One company out." No web address or link; a comment in web/content.js marks where the website demo goes later. The old slide 13 lines are in deck/speaker-notes.md. Small fixes: picture backgrounds are transparent (tools/make_transparent.mjs; run it again after make_photos.py rebuilds the pictures); slide 7 closing line; closing line at one height on every slide; slide 14 "Our share so far"; slide 17 caption under $6.4M and source line; slide 18 gap between closing line and flower measured at about 75px. The 80/20 terms are now in NORTH_STAR.md. Export passes the self-check; changed slides viewed. Not done: Advik's new drawings (they go in together once all seven are here); the parked page was left alone.
 
