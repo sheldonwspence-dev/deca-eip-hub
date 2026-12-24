@@ -130,3 +130,10 @@ Model: Sheldon's Lumen deck. One idea, one picture and a lot of empty space per 
 ## Lean look applied (Dec 24)
 
 Approved by Sheldon; built from prompts/2026-12-24-lean-look.md and deck/mock/lean-look.png. One idea, one picture, a lot of empty space per slide (slides 4 to 18): two-color headline, one sentence, one visual, one closing line, one source line; about 60 words or fewer a slide (12 and 14 up to 85). Removed from every slide: "Their story" lines, "Solves / Supports our promise" tags (the Solves sentence now sits under the headline on slides 13 to 15), "Why it matters", sprigs (slide 2 keeps one) and packet frames. Slide 6 is 100 sprouts (60 lit; 40 in academia, 44 in 2004, from S1); slide 7 is two bars (55.8% is the cut in completion time, checked in Peng et al., so the AI bar is 44%); slide 17 is two numbers (645M and $6.4M, with the 15% assumption in the source line). Competitor descriptions left slides 8 and 11 (slide 12 carries them). Mentor details, partner VCs, the soil chain, the $50M and $7.5M steps and the MIT note are in deck/speaker-notes.md. Slide 20 role labels are now plain names. Tag `pre-lean-look` is the deck before this pass.
+
+## How it works (Sheldon, Dec 24)
+
+- Slide 13 becomes "How it works": the short version. A live page, [web/how/index.html](../web/how/index.html), shows the detail. This replaces the earlier plan to leave the website as a placeholder.
+- The page follows Maya and Daniel through six steps: Apply, Check, Pair, Fund, Guide, Return. It runs with no internet.
+- In the pitch, show two steps (Pair and Return), about two and a half minutes. Keep the rest for questions.
+- **Details on the page that still need Sheldon's and Advik's OK:** the four application questions; how each of the three checks is done; Advik's five fit checks (his proposal; no evidence yet that they predict success); a no on a check stops the idea or sends it back.

@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How Common Ground works</title>
+<!--
+  How it works: the live walkthrough opened from slide 13.
+  Runs with no internet: open this file straight from the laptop. No outside requests, no libraries.
+  Colors and fonts come from ../theme.css. Words live in this file.
+  Move with the arrow keys, the step names, or Back and Next. Link to a step with #1 to #6.
+-->
+<link rel="stylesheet" href="../theme.css">
+<style>
+*{box-sizing:border-box;margin:0;font-variant-numeric:lining-nums!important}
+html,body{height:100%;overflow:hidden;background:var(--cream)}
+#stage{position:absolute;left:50%;top:50%;width:1280px;height:720px;transform-origin:0 0;font-family:var(--font);color:var(--ink);font-size:23px;line-height:1.35;font-variant-numeric:lining-nums}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;text-align:left}
+button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid var(--leaf);outline-offset:4px;border-radius:6px}
+.brand{position:absolute;left:64px;top:26px;display:flex;align-items:center;gap:14px;font:800 26px var(--font-display);color:var(--forest)}
+.brand img{height:46px}
+.tag{position:absolute;right:64px;top:38px;font-weight:700;font-size:19px;color:var(--root)}
+/* path */
+#path{position:absolute;left:64px;top:92px;width:1152px;height:92px}
+#path svg{position:absolute;left:0;top:0}
+#path button{position:absolute;top:0;width:150px;height:92px;margin-left:-75px;text-align:center;font-weight:700;font-size:20px;color:var(--muted)}
+#path button span{position:absolute;left:0;right:0;bottom:0}
+#path button.on{color:var(--forest)}
+#path button[aria-current]{font:800 24px var(--font-display)}
+/* steps */
+.step{position:absolute;left:64px;right:64px;top:214px;height:408px;display:none;grid-template-columns:430px 1fr;gap:64px;align-items:center}
+.step.show{display:grid}
+h1{font:800 44px/1.12 var(--font-display);color:var(--forest)}
+h1 i{color:var(--root);display:inline-block}
+.lead{margin-top:18px;font-size:24px;color:var(--ink)}
+.small{margin-top:16px;font-size:19px;color:var(--muted)}
+h2{font:800 27px/1.2 var(--font-display);color:var(--forest)}
+.rows{display:flex;flex-direction:column;gap:20px}
+.rows p b{display:block;color:var(--root);font-size:20px}
+.pick{display:grid;grid-template-columns:200px 1fr;gap:28px;align-items:start}
+.pick .list{display:flex;flex-direction:column;gap:6px}
+.pick .list button{padding:12px 18px;font-weight:600;border-radius:22px 0 22px 0}
+.pick .list button.sel{background:var(--forest);color:var(--cream)}
+.pick .out{min-height:290px;background:var(--tint,#eef2df);border-radius:70px 0 70px 0;padding:38px 36px}
+.out b.k{display:block;margin-top:16px;color:var(--root);font-size:20px}
+.stages{display:flex;gap:10px;margin-bottom:10px}
+.stages button{flex:1;text-align:center;padding:10px;font:800 25px var(--font-display);color:var(--forest);border-radius:22px 0 22px 0}
+.stages button.sel{background:var(--forest);color:var(--cream)}
+.fund{display:grid;grid-template-columns:220px 1fr;gap:26px;align-items:end}
+.fund .plant{height:270px;display:flex;align-items:flex-end;justify-content:center}
+.fund .plant img{transition:height .5s ease}
+.num{font:900 74px/1 var(--font-display);color:var(--forest)}
+.pair{display:flex;gap:44px;margin-top:20px}
+.pair b,.lab{display:block;font-size:20px;color:var(--root);font-weight:700}
+.pair strong{font:800 31px var(--font-display);color:var(--forest)}
+.choice{display:flex;gap:14px;margin-bottom:18px}
+.choice button{flex:1;padding:14px 20px;text-align:center;font:800 25px var(--font-display);color:var(--forest);background:var(--tint,#eef2df);border-radius:26px 0 26px 0}
+.choice button.sel{background:var(--forest);color:var(--cream)}
+.calc label{display:grid;grid-template-columns:200px 1fr 90px;align-items:center;gap:18px;font-weight:600;margin-bottom:12px}
+.calc output{font:800 27px var(--font-display);color:var(--forest);text-align:right}
+input[type=range]{width:100%;accent-color:var(--forest);height:30px}
+.sum{display:grid;grid-template-columns:1fr auto;gap:5px 20px;margin-top:10px;font-size:22px}
+.sum span:nth-child(even){text-align:right;font-weight:700}
+.tot{display:flex;align-items:baseline;gap:20px;margin-top:14px}
+.tot .num{color:var(--forest);font-size:84px}
+/* foot */
+.foot{position:absolute;left:64px;right:64px;bottom:26px;display:flex;justify-content:space-between;align-items:center;font-weight:700}
+.foot a,.foot button{color:var(--forest);text-decoration:none;padding:10px 4px;font-size:21px}
+.foot .next{background:var(--forest);color:var(--cream);padding:12px 30px;border-radius:24px 0 24px 0}
+.foot div{display:flex;gap:26px;align-items:center}
+[hidden]{visibility:hidden;display:block}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<main id="stage">
+  <div class="brand"><img src="../art/logo-mark.png" alt="">How it works</div>
+  <div class="tag">Illustrative example</div>
+  <nav id="path" aria-label="Steps"></nav>
+
+  <section class="step">
+    <div><h1>Maya sends <i>one page.</i></h1><p class="lead">She needs no team and no pitch deck. She answers four questions.</p></div>
+    <div class="rows">
+      <p><b>Who has the problem?</b>Farmers losing harvests to worn-out soil.</p>
+      <p><b>What do you know about it?</b>Years of soil research, after growing up around those farms.</p>
+      <p><b>What would the software do?</b>Turn a soil test into advice on raising yields.</p>
+      <p><b>What are you missing?</b>Someone who can build it.</p>
+    </div>
+  </section>
+
+  <section class="step">
+    <div><h1>We check it <i>before we spend.</i></h1><p class="lead">Three questions. A no on any of them stops the idea or sends it back.</p></div>
+    <div class="pick" data-pick="check"><div class="list"></div><div class="out" aria-live="polite"></div></div>
+  </section>
+
+  <section class="step">
+    <div><h1>We test the pair <i>before there is one.</i></h1><p class="lead">Builders apply to us too. Maya and Daniel work through five checks on a small trial project.</p><p class="small">Then each says yes or no in private. If a check fails, we pause or introduce someone else.</p></div>
+    <div class="pick" data-pick="fit"><div class="list"></div><div class="out" aria-live="polite"></div></div>
+  </section>
+
+  <section class="step">
+    <div><h1>Money comes <i>in three steps.</i></h1><p class="lead">Each step has a goal. Reach it, and the pair can earn the next one.</p><p class="small">Later steps also depend on the money available.</p></div>
+    <div><div class="stages" id="stages"></div><div class="fund"><div class="plant"><img id="plant" alt=""></div><div aria-live="polite"><span class="lab">This step</span><div class="num" id="amt"></div><div class="pair"><p><b>Total so far</b><strong id="total"></strong></p><p><b>Our total share</b><strong id="share"></strong></p></div><p style="margin-top:16px"><span class="lab">The goal</span><span id="goal"></span></p></div></div></div>
+  </section>
+
+  <section class="step">
+    <div><h1>They disagree. <i>A mentor helps.</i></h1><p class="lead">Soilgrowth is ready to launch. Maya wants one county. Daniel wants three. You choose.</p></div>
+    <div><div class="choice" id="choice"><button>One county</button><button>Three counties</button></div><div class="pick" style="display:block"><div class="out" id="mentor" aria-live="polite"></div></div></div>
+  </section>
+
+  <section class="step">
+    <div><h1>A company sells. <i>You're paid first.</i></h1><p class="lead">Your $2.0M comes back first. After that, 80% of the profit is yours and 20% is ours.</p><p class="small">One company only. An example, not a forecast, before costs and later investors. First pick on the next round is separate.</p></div>
+    <div class="calc">
+      <label>Sale price<input type="range" id="sale" min="5" max="200" step="5" value="50"><output id="saleO"></output></label>
+      <label>Our share<input type="range" id="pct" min="12" max="18" step="1" value="15"><output id="pctO"></output></label>
+      <div class="sum"><span>Common Ground receives</span><span id="cg"></span><span>Your $2.0M back first</span><span id="back"></span><span>Then 80% of the rest</span><span id="rest"></span></div>
+      <div class="tot" aria-live="polite"><div class="num" id="firm"></div><div><span class="lab">to your firm</span><span id="mult"></span></div></div>
+    </div>
+  </section>
+
+  <div class="foot"><a href="../index.html#14">Back to the slides</a><div><button id="prev">Back</button><button id="next" class="next">Next</button></div></div>
+</main>
+<script>
+"use strict";
+const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
+const NAMES = ["Apply", "Check", "Pair", "Fund", "Guide", "Return"];
+const PICKS = {
+  check: [
+    ["The need", "We ask real farmers what they do today and what it costs them.", "Farmers describe the problem without being led to it."],
+    ["The software", "Our team sketches the simplest version that would help.", "The company would be mostly software."],
+    ["The rights", "We review who owns the research. MIT, for example, owns ideas made with MIT funds, with some exceptions (MIT Technology Licensing Office, n.d.).", "Any permission she needs is in writing."]
+  ],
+  fit: [
+    ["Same problem", "We ask each of them, apart, who the first customer is and what the product helps that person decide.", "Both describe the same farmer and the same problem."],
+    ["Skills that fit", "Maya brings a soil test with a known answer. Daniel builds a small demo from it.", "Both can explain the result and name one limit."],
+    ["Time", "Each writes down hours, duties and limits.", "One calendar, with an owner and a real date for every task."],
+    ["Disagreement", "They choose between a small launch and a wide one.", "Each can restate the other's worry. They write down one decision."],
+    ["Clear terms", "We go over shares, rights and what happens if someone leaves, with each of them alone.", "Both describe the same terms, and both say yes."]
+  ]
+};
+const STAGES = [
+  ["Seed", 50, 50, "2–6%", "A working first version", "seed", 150],
+  ["Sprout", 75, 125, "7–9%", "Users who keep using it", "sprout", 205],
+  ["Bloom", 125, 250, "12–18%", "Paying customers", "bloom", 262]
+];
+const MENTOR = [
+  ["Cheaper, and faster to learn from.", "One county's soil may not speak for the rest."],
+  ["More proof, sooner.", "Two people could be spread too thin."]
+];
+let step = 0;
+
+/* path: a root line that grows with each step and flowers at the end */
+const X = NAMES.map((_, i) => 76 + i * 200);
+function drawPath() {
+  const wave = (to) => { let d = "M0,34"; for (let x = 0; x < to; x += 50) d += ` Q${x + 25},${34 + (x / 50 % 2 ? -5 : 5)} ${Math.min(x + 50, to)},34`; return d; };
+  const node = (x, i) => i > step ? `<circle cx="${x}" cy="34" r="9" fill="#fffaf0" stroke="#d3c7aa" stroke-width="4"/>`
+    : i === 5 ? `<g transform="translate(${x},34)">${[-72, 72, -38, 38, 0].map((a, k) => `<path transform="rotate(${a})" d="M0,2 C-11,-10 -9,-26 0,-33 C9,-26 11,-10 0,2 Z" fill="${k < 2 || k === 4 ? "#126438" : "#649c40"}"/>`).join("")}<circle r="6" fill="#84522f"/></g>`
+    : `<g transform="translate(${x},32)"><path d="M0,0 V-10" stroke="#84522f" stroke-width="4"/><path d="M0,-8 C-4,-20 -16,-23 -23,-19 C-20,-8 -9,-4 0,-8 Z" fill="#126438"/><path d="M0,-9 C3,-23 15,-29 24,-25 C23,-13 12,-5 0,-9 Z" fill="#649c40"/></g>`;
+  $("#path svg")?.remove();
+  $("#path").insertAdjacentHTML("afterbegin", `<svg width="1152" height="60" fill="none" stroke-linecap="round" aria-hidden="true"><path d="${wave(1152)}" stroke="#e4dbc3" stroke-width="5"/><path d="${wave(X[step])}" stroke="#6a4024" stroke-width="7"/>${X.map(node).join("")}</svg>`);
+  $$("#path button").forEach((b, i) => { b.classList.toggle("on", i <= step); i === step ? b.setAttribute("aria-current", "step") : b.removeAttribute("aria-current"); });
+}
+function go(n, push = true) {
+  step = Math.max(0, Math.min(5, n));
+  $$(".step").forEach((s, i) => s.classList.toggle("show", i === step));
+  $("#prev").hidden = step === 0;
+  $("#next").hidden = step === 5;
+  drawPath();
+  if (push) history.replaceState(null, "", "#" + (step + 1));
+}
+NAMES.forEach((n, i) => { const b = document.createElement("button"); b.innerHTML = `<span>${n}</span>`; b.style.left = X[i] + "px"; b.onclick = () => go(i); $("#path").append(b); });
+
+$$("[data-pick]").forEach((box) => {
+  const items = PICKS[box.dataset.pick], list = $(".list", box), out = $(".out", box);
+  const show = (i) => { $$("button", list).forEach((b, k) => { b.classList.toggle("sel", k === i); b.setAttribute("aria-pressed", k === i); }); out.innerHTML = `<h2>${items[i][0]}</h2><b class="k">What we do</b>${items[i][1]}<b class="k">What a pass looks like</b>${items[i][2]}`; };
+  items.forEach((it, i) => { const b = document.createElement("button"); b.textContent = it[0]; b.onclick = () => show(i); list.append(b); });
+  show(0);
+});
+
+function stage(i) {
+  const [, amt, tot, share, goal, art, h] = STAGES[i];
+  $$("#stages button").forEach((b, k) => { b.classList.toggle("sel", k === i); b.setAttribute("aria-pressed", k === i); });
+  $("#amt").textContent = `$${amt},000`; $("#total").textContent = `$${tot},000`; $("#share").textContent = share; $("#goal").textContent = goal;
+  $("#plant").src = `../art/icon-${art}.svg`; $("#plant").style.height = h + "px";
+}
+STAGES.forEach((s, i) => { const b = document.createElement("button"); b.textContent = s[0]; b.onclick = () => stage(i); $("#stages").append(b); });
+stage(0);
+
+function mentor(i) {
+  $$("#choice button").forEach((b, k) => { b.classList.toggle("sel", k === i); b.setAttribute("aria-pressed", k === i); });
+  $("#mentor").innerHTML = i == null
+    ? `<h2>Their mentor has made this call before.</h2><p style="margin-top:14px">An experienced farm-software founder sits down with both of them. Pick a side to see what they would weigh.</p>`
+    : `<b class="k" style="margin-top:0">The case for it</b>${MENTOR[i][0]}<b class="k">The risk</b>${MENTOR[i][1]}<b class="k">What the mentor asks them to write down</b>The decision, who owns it, and what would change it.`;
+}
+$$("#choice button").forEach((b, i) => { b.onclick = () => mentor(i); });
+mentor(null);
+
+/* your firm is paid back first, then 80% of what is left */
+function payout(sale, pct) { const cg = sale * pct / 100, back = Math.min(2, cg), rest = (cg - back) * .8; return { cg, back, rest, firm: back + rest }; }
+const m = (v) => "$" + (Math.round(v * 10 + 1e-9) / 10).toFixed(1) + "M";
+function calc() {
+  const s = +$("#sale").value, p = +$("#pct").value, r = payout(s, p);
+  $("#saleO").textContent = `$${s}M`; $("#pctO").textContent = p + "%";
+  $("#cg").textContent = m(r.cg); $("#back").textContent = m(r.back); $("#rest").textContent = m(r.rest); $("#firm").textContent = m(r.firm);
+  $("#mult").textContent = r.firm < 2 - 1e-9 ? "less than the $2.0M you put in" : `${(r.firm / 2).toFixed(1)} times the $2.0M you put in`;
+}
+$("#sale").oninput = $("#pct").oninput = calc; calc();
+
+$("#prev").onclick = () => go(step - 1);
+$("#next").onclick = () => go(step + 1);
+addEventListener("keydown", (e) => {
+  if (e.target.matches("input")) return;
+  if (["ArrowRight", "PageDown"].includes(e.key)) go(step + 1);
+  if (["ArrowLeft", "PageUp"].includes(e.key)) go(step - 1);
+});
+const fit = () => { const k = Math.min(innerWidth / 1280, innerHeight / 720); $("#stage").style.transform = `scale(${k}) translate(-50%,-50%)`; };
+addEventListener("resize", fit); fit();
+addEventListener("hashchange", () => go((parseInt(location.hash.slice(1), 10) || 1) - 1, false));
+go((parseInt(location.hash.slice(1), 10) || 1) - 1, false);
+</script>
+</body>
+</html>

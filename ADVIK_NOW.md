@@ -8,21 +8,24 @@ Last updated: 2026-12-24, by Sheldon (Claude chat). Full plan: [deck/scdc-plan.m
 
 ## Your tasks
 
-**The deck in this repo is the only deck.** Please don't edit or export your own copy; it will fall out of date within hours. Send notes and files to Sheldon and they get added here. (The GitHub 403 is expected: ChatGPT can read this repo but not write to it.)
+Your research, your five fit checks and growth-1.png are in the repo now ([outputs/advik/](outputs/advik/)). The checks are on the new live page, [How it works](https://deca-eip-hub.vercel.app/how/) (code: [web/how/index.html](web/how/index.html)), step 3. **This repo's deck is the only deck;** please don't edit or export your own copy.
 
-1. **Send Sheldon two files from your last update.** They haven't reached the repo:
-   - growth-1.png
-   - 2026-12-24-scdc-rubric.md (with your answers on whether experts want to start companies and how we judge fit, if they are in it)
+1. **growth-1.png is the reference for the set, with four fixes.** The skin tones stay: Maya and Daniel now look like real people. Change only this:
+   - Daniel's hair: the same very dark green as Maya's (#264123), not bright green.
+   - All the greens: match forest #126438 and leaf #649c40. His sweater is now #2f6d2e, which looks yellow next to the deck.
+   - Maya's skin and the pot: less orange, closer to root brown #84522f mixed with cream.
+   - Background: fully transparent (PNG), including the gaps between the figures.
+2. **Then draw six more to match, by Jan 3.** Same faces, same line weight, transparent background, no frame, no text, no red, nothing romantic. Few details, readable from across a room.
+   - growth-2: Maya in the field
+   - growth-3: Daniel at his laptop
+   - growth-5: the pair at a whiteboard
+   - growth-6: a farmer testing on a phone, with the pair
+   - growth-7: celebrating by a tall crop
+   - growth-8: a mentor at a table with the pair
 
-   No need to send the bundle, PDF or PowerPoint.
-2. **Agree or push back on the profit split.** Your firm (the judge) gets its $2.0M back first, then 80% of the profit goes to your firm and 20% to us. Math in [deck/after-districts.md](deck/after-districts.md). One line is enough.
-3. **Wait for a yes on growth-1.png before drawing the other seven, then finish by Jan 3.** The pictures will now be much larger and sit straight on the slide with no frame, as in [deck/mock/lean-look.png](deck/mock/lean-look.png), slide 5. So for every scene:
-   - background is flat cream #fffaf0, or transparent, with no border and no scenery touching the edges;
-   - forest green #126438, leaf green #649c40 and root brown #84522f only; no red, no text, no hearts, nothing romantic;
-   - few details and clear shapes that read from across a room;
-   - Maya and Daniel look the same in every picture.
-
-   The scenes: (1) the pair side by side, (2) Maya in the field, (3) Daniel at his laptop, (4) handshake, (5) whiteboard, (6) a farmer testing on a phone, (7) celebrating by a tall crop, (8) a mentor at a table with the pair. Name them growth-1.png to growth-8.png.
+   (growth-4, the handshake, is dropped.) Send growth-1 and growth-2 together first, so we can check they match before you do the rest.
+3. **Answer one question: is 80/20 a yes?** Your firm (the judge) gets its $2.0M back first, then 80% of the profit goes to your firm and 20% to us. This answers the open question in your last update; we need your yes or your counteroffer.
+4. **Click through How it works** and send up to five notes: anything confusing, wrong, or not how you'd explain it.
 
 ## Rules for ChatGPT
 

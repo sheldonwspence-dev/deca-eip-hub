@@ -67,3 +67,21 @@ Slide 17's example: one company sells for $50M, Common Ground owns 15%, so Commo
 The percentages in the table are examples, not decisions. They leave out first pick, which is a separate investment with its own return. Sheldon and Advik decide; an adult with investing experience should check the terms.
 
 Other questions from Advik's toddler test that the deck doesn't answer: how we judge fit, why 10 pairs become 6 and then 4, why mentors who don't invest would help, whether experts want to start companies, what happens when a company fails, and how long until Common Ground earns money.
+
+## Do experts actually want to start companies? (Dec 24, from Advik's research)
+
+**Short answer for a judge:** "Most don't, and we don't need most. In a survey of about 4,200 STEM PhD candidates, 11% expected to found a company. We need ten." (S46)
+
+- Say it is a 2010 survey of expectations, not results, if asked.
+- 46% in the same survey were interested in joining a startup as an employee. That does not show they would join us as co-founders.
+- This doesn't show demand for our terms. Only real conversations will: ask 5 to 10 PhD students to look at our actual offer and say yes or no.
+
+## Rules for showing the live page (official 2026-27 EIP guidelines, read Dec 24)
+
+- 15 minutes at most, **including set-up and the judge's questions**.
+- No power and no internet are supplied, so we need a charged device and the page saved on it.
+- Visual aids must be easy to carry by hand, and we set them up ourselves.
+- Things may be handed to the judge. Items of monetary value may be handed over but not left. So we can hand the judge a tablet to move the sale-price slider.
+- The judge may refer to the pitch deck during the presentation, so assume they have it.
+- The guidelines don't mention laptops or showing something that isn't in the submitted deck. **Ask Mr. Goodman.**
+- Source: https://cdn.prod.website-files.com/635c470cc81318fc3e9c1e0e/6a3c727b824720be717aa59f_HS_EIP_Guidelines.pdf
