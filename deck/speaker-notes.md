@@ -326,7 +326,13 @@ Added here by hand (not from the old slides):
 - Why it matters: the expert keeps the idea, and your firm sees teams that have reached goals.
 - Sources: Y Combinator (n.d.); Entrepreneur First (n.d.); FreeFlow Ventures (n.d.).
 
-## Slide 13
+## Slide 13 (replaced Dec 24 by "How it works"; old lines below)
+- Old headline: "Key feature 1: the right partner, tested first." Old sentence: "Solves: experts and builders who rarely meet."
+- Old five steps: Maya sends her idea / We check customers need it / We check she can use the research / We introduce builders we tested / Both agree. They start Soilgrowth.
+- The handshake picture (pic-handshake.webp) is no longer used on a slide.
+- Six steps on the new slide: Apply, Check, Pair, Fund, Guide, Return. Longer wording for each step is on the parked page, parked/how/index.html.
+
+## Slide 13 (older cut lines)
 - Key feature 1: we pair each expert with a tested builder
 - Maya sends her idea.
 - Check the need

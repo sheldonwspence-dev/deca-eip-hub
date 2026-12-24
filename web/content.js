@@ -68,7 +68,7 @@ window.DECK = {
       headline: "Urgency: AI made builders faster. *Experts still need one.*",
       sub: "One controlled experiment: developers with AI finished a coding task in 44% of the time.",
       bars: [["Without AI", 100, "Same task"], ["With AI", 44, "55.8% faster"]],
-      punch: "57% of researchers name a lack of guidelines and training as a main barrier to using AI more.",
+      punch: "A main barrier for 57% of researchers: *not enough guidelines and training.*",
       src: "Peng et al., 2023; Research Information, 2025"
     },
     /* 8 */ {
@@ -126,20 +126,21 @@ window.DECK = {
       src: "Y Combinator, n.d.; Entrepreneur First, n.d.; FreeFlow Ventures, n.d."
     },
     /* 13 */ {
-      type: "lean", kind: "steps", section: "V. Solution", illustrative: true,
-      headline: "Key feature 1: *the right partner, tested first.*",
-      sub: "Solves: experts and builders who rarely meet.",
-      steps: ["Maya sends her idea", "We check customers need it", "We check she can use the research", "We introduce builders we tested", "Both agree. They start Soilgrowth"],
-      stamp: "handshake"
+      /* Website demo goes here later: swap the closing line for the link. */
+      type: "lean", kind: "how", section: "V. Solution", illustrative: true,
+      headline: "How it works: *six steps from idea to return.*",
+      sub: "Key feature 1: a partner tested first. Solves: experts and builders who rarely meet.",
+      how: [["Apply", "Maya sends one page"], ["Check", "Need, software, rights"], ["Pair", "Five tests, then two yeses"], ["Fund", "$50K, $75K, $125K"], ["Guide", "A mentor for the hard calls"], ["Return", "You're paid first"]],
+      punch: "One page in. *One company out.*"
     },
     /* 14 */ {
       type: "lean", kind: "ladder", section: "V. Solution", illustrative: true,
       headline: "Key feature 2: money in steps. *Seed, Sprout, Bloom.*",
       sub: "Solves: no money before there's a team. Later steps depend on results.",
       stages: [
-        { name: "Seed", amount: "$50,000", goal: "Goal: a working first version", share: "Our total share at that point: 2–6%", pic: "whiteboard", icon: "seed" },
-        { name: "Sprout", amount: "$75,000", goal: "Goal: users who keep using it", share: "Our total share at that point: 7–9%", pic: "farmer", icon: "sprout" },
-        { name: "Bloom", amount: "$125,000", goal: "Goal: paying customers", share: "Our total share at that point: 12–18%", pic: "party", icon: "bloom" }
+        { name: "Seed", amount: "$50,000", goal: "Goal: a working first version", share: "Our share so far: 2–6%", pic: "whiteboard", icon: "seed" },
+        { name: "Sprout", amount: "$75,000", goal: "Goal: users who keep using it", share: "Our share so far: 7–9%", pic: "farmer", icon: "sprout" },
+        { name: "Bloom", amount: "$125,000", goal: "Goal: paying customers", share: "Our share so far: 12–18%", pic: "party", icon: "bloom" }
       ]
     },
     /* 15 */ {
@@ -160,8 +161,8 @@ window.DECK = {
       type: "lean", kind: "twonum", section: "VI. Conclusion", illustrative: true,
       headline: "Why it's worth pursuing: *it matters, and it pays.*",
       sub: "What is at stake, for one pair.",
-      nums: [["645M", "people faced hunger in 2025. Soil grows more than 95% of our food."], ["$6.4M", "to your firm if one company sells for $50M. You put in $2.0M."]],
-      src: "FAO, 2026a, 2026b. An example, not a forecast: Common Ground owns 15%, before costs and later investors."
+      nums: [["645M", "people faced hunger in 2025. Soil grows more than 95% of our food."], ["$6.4M", "to your firm if one company sells for $50M and we own 15%. You put in $2.0M."]],
+      src: "FAO, 2026a, 2026b. An example, not a forecast, before costs and later investors."
     },
     /* 18 */ {
       type: "lean", kind: "ask", section: "VI. Conclusion",

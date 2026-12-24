@@ -1,6 +1,6 @@
 # Status
 
-Last updated: 2026-12-24, by Sheldon (Claude chat): 80/20 agreed by both; first two drawings approved; slides-only confirmed
+Last updated: 2026-12-24, by Claude Code: slide 13 "How it works" built (slides only); small fixes done; 80/20 added to NORTH_STAR.md
 
 ## Deadlines
 
@@ -16,7 +16,9 @@ Last updated: 2026-12-24, by Sheldon (Claude chat): 80/20 agreed by both; first 
 
 ## Current phase
 
-**Dec 24, next: slide 13 becomes "How it works."** One finished-looking slide that holds the place for a website demo later. **The website is paused** (Sheldon); a first version is parked in [parked/how/](parked/how/index.html). Prompt, slides only: [prompts/2026-12-24-how-it-works.md](prompts/2026-12-24-how-it-works.md) (not run). Advik's research and first drawing are in [outputs/advik/](outputs/advik/).
+**Dec 24, how-it-works prompt done** (prompts/2026-12-24-how-it-works.md is DONE, slides-only version). Slide 13 is now "How it works: six steps from idea to return": a root line, five sprouts and the flower, the six labels, and the closing line "One page in. One company out." No web address or link; a comment in web/content.js marks where the website demo goes later. The old slide 13 lines are in deck/speaker-notes.md. Small fixes: picture backgrounds are transparent (tools/make_transparent.mjs; run it again after make_photos.py rebuilds the pictures); slide 7 closing line; closing line at one height on every slide; slide 14 "Our share so far"; slide 17 caption under $6.4M and source line; slide 18 gap between closing line and flower measured at about 75px. The 80/20 terms are now in NORTH_STAR.md. Export passes the self-check; changed slides viewed. Not done: Advik's new drawings (they go in together once all seven are here); the parked page was left alone.
+
+**Dec 24, next:** Advik draws the last five pictures (growth-3, 5, 6, 7, 8); all seven go in together. The website stays paused.
 
 **Dec 24, lean look done** (prompts/2026-12-24-lean-look.md is DONE; tag `pre-lean-look` marks the deck before it). Slides 1 and 4 to 18 rebuilt to the mock in deck/mock/lean-look.png: headline in two colors, one sentence, one picture, one closing line, one source line; no story lines, "Solves" tags, packet frames or sprigs (slide 2 keeps one). Slides 6, 7, 8, 11, 16, 17, 18 are new pictures (100 sprouts, two bars, roots that do not meet, money loop, two numbers, the ask leaf). Everything cut is in deck/speaker-notes.md. Bibliography down to the ten sources a slide cites. Numerals are lining. Open: Advik's growth-1 to growth-8 art replaces the current pictures when it arrives (picture sizes are set in deck.css, so they swap in directly); Sheldon to read slides 6, 7 and 17 aloud for claims.
 
@@ -92,7 +94,6 @@ See [ADVIK_NOW.md](ADVIK_NOW.md). In short: (1) the eight growth drawings, by Ja
 
 ## Proposed north-star changes
 
-- (Claude chat, 2026-12-24) Add to the ask: your firm gets its $2.0M back first, then profit is split. Then 80% of the profit goes to your firm and 20% to us. Both agreed on Dec 24. Not applied yet.
 
 - (Claude Code, 2026-12-06) NORTH_STAR says body text is never red. The restyle prompt asked for red bold text on slide 5 (the ask row) and slide 12 (our row), so the self-check now allows red only when bold. Proposal: add "except bold red for the ask and our own row." Not applied.
 

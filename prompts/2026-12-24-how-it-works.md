@@ -1,6 +1,6 @@
 # "How it works": placeholder slide, plus small fixes
 
-Status: READY, not run. Updated Dec 24: **slides only.** Sheldon has paused the website, so do not build, link to or mention a live page. The first version of the page is parked in parked/how/; leave it alone.
+Status: DONE (Claude Code, 2026-12-24, slides-only version). Updated Dec 24: **slides only.** Sheldon has paused the website, so do not build, link to or mention a live page. The first version of the page is parked in parked/how/; leave it alone.
 
 ## 0. If you already built the older version (website included)
 

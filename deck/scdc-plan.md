@@ -131,12 +131,14 @@ Model: Sheldon's Lumen deck. One idea, one picture and a lot of empty space per 
 
 Approved by Sheldon; built from prompts/2026-12-24-lean-look.md and deck/mock/lean-look.png. One idea, one picture, a lot of empty space per slide (slides 4 to 18): two-color headline, one sentence, one visual, one closing line, one source line; about 60 words or fewer a slide (12 and 14 up to 85). Removed from every slide: "Their story" lines, "Solves / Supports our promise" tags (the Solves sentence now sits under the headline on slides 13 to 15), "Why it matters", sprigs (slide 2 keeps one) and packet frames. Slide 6 is 100 sprouts (60 lit; 40 in academia, 44 in 2004, from S1); slide 7 is two bars (55.8% is the cut in completion time, checked in Peng et al., so the AI bar is 44%); slide 17 is two numbers (645M and $6.4M, with the 15% assumption in the source line). Competitor descriptions left slides 8 and 11 (slide 12 carries them). Mentor details, partner VCs, the soil chain, the $50M and $7.5M steps and the MIT note are in deck/speaker-notes.md. Slide 20 role labels are now plain names. Tag `pre-lean-look` is the deck before this pass.
 
-## How it works (Sheldon, Dec 24)
+## How it works (Sheldon, Dec 24; slide built, closing line "One page in. One company out.")
 
-- Slide 13 becomes "How it works": six steps on one branch. It is a placeholder for a website demo later, but it must look finished and make sense without one.
+- Slide 13 is now "How it works" (built Dec 24): six steps on one branch. It is a placeholder for a website demo later, but it must look finished and make sense without one.
 - **The website is paused.** Focus is the slideshow. A first version of the page is parked in [parked/how/](../parked/how/index.html), off the live site.
 - When the website starts again: settle the details on that page that we haven't agreed (the application questions, how each check is done), ask Mr. Goodman whether we may show something that isn't in the submitted deck, and read the presentation rules in [after-districts.md](after-districts.md).
 
 ## Drawings (Dec 24)
 
 growth-1 and growth-2 are approved and set the style: real skin tones, dark green hair, our greens and browns, clear background. Five more are coming (3, 5, 6, 7, 8; the handshake is dropped). All seven go into the deck in one swap.
+
+- Dec 24 (Claude Code): investor terms (your firm paid back $2.0M first, then 80/20) added to NORTH_STAR.md. Slide 7, 14, 17, 18 small fixes applied; picture backgrounds made transparent.

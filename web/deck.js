@@ -52,6 +52,13 @@
     three: (s) => `<div class="three3">${s.items.map(([h, t, f], i) => `<div class="${i === s.hi ? "hi" : ""}">${art(f, 130, "ic")}<h2>${rich(h)}</h2><p>${rich(t)}</p></div>`).join("")}</div>`,
     table: (s) => `<table class="ltable"><thead><tr>${s.columns.map((c) => `<th>${rich(c)}</th>`).join("")}</tr></thead><tbody>${s.rows.map((r, i) => `<tr${i === s.rows.length - 1 ? ' class="mine"' : ""}>${r.map((c) => `<td>${rich(c)}</td>`).join("")}</tr>`).join("")}</tbody></table>`,
     steps: (s) => `<div class="steps5">${s.steps.map((t, i) => `<div><b>${i + 1}</b><p>${rich(t)}</p></div>`).join("")}</div>${art(`pic-${s.stamp}.webp`, 250, "pic")}`,
+    how: (s) => {
+      const cx = (i) => 96 + i * 191, wave = "M0,92 C60,78 110,108 170,92 S280,76 340,94 S460,108 520,90 S650,76 710,94 S830,108 890,90 S1010,78 1070,94 S1130,100 1150,92";
+      const sp = (i) => `<g transform="translate(${cx(i)},92)"><path d="M0,0 C-3,-18 3,-32 0,-46" class="hs"/><path d="M0,-40 C-6,-56 -26,-58 -34,-52 C-29,-36 -12,-32 0,-40 Z" class="hf1"/><path d="M0,-44 C4,-66 26,-74 38,-68 C36,-48 18,-36 0,-44 Z" class="hf2"/></g>`;
+      const fl = `<g transform="translate(${cx(5)},92)"><path d="M0,0 C-4,-24 4,-44 0,-62" class="hs"/>${[0, 72, 144, 216, 288].map((a) => `<ellipse cx="0" cy="-92" rx="15" ry="26" transform="rotate(${a} 0 -62) translate(0 0)" class="hf3"/>`).join("")}<circle cx="0" cy="-62" r="12" class="hc"/></g>`;
+      return `<div class="how6"><svg width="1150" height="182" viewBox="0 -64 1150 182" aria-hidden="true"><path d="${wave}" class="hroot"/>${[0, 1, 2, 3, 4].map(sp).join("")}${fl}</svg>
+        <div class="hrow">${s.how.map(([h, t], i) => `<div><b>${i + 1}</b><h3>${rich(h)}</h3><p>${rich(t)}</p></div>`).join("")}</div></div>`;
+    },
     ladder: (s) => `<div class="lad">${s.stages.map((g) => `<div>${art(`pic-${g.pic}.webp`, 190, "pic")}<h3>${art(`icon-${g.icon}.svg`, 44, "sic")}${rich(g.name)}</h3><div class="amt">${rich(g.amount)}</div><p>${rich(g.goal)}</p><p class="sh">${rich(g.share).replace(/: ([\d–]+%)$/, ':<br>$1')}</p></div>`).join("")}</div>`,
     loop: (s) => `<div class="loop"><div class="lflow">${s.nodes.map(([h, t, f], i) => `${i ? art("arrow-hand.svg", 30, "ar") : ""}<div>${art(f, 104, "ic")}<h2>${rich(h)}</h2><p>${rich(t)}</p></div>`).join("")}</div>
       <svg class="back" width="1000" height="74" viewBox="0 0 1000 74" fill="none" stroke="#649c40" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M985,6 C960,66 820,62 500,62 C180,62 50,66 18,12"/><path d="M8,30 L17,9 L36,22"/></svg></div>`,

@@ -94,6 +94,10 @@ VII. Bibliography: 19. VIII. Appendix: 20 How we got to $2.0M.
   - Loud slides (hearts in the margins plus stamps, oval or flourish): 1, 4, 9, 10, 11, 13, 14, 15, 18. Calm slides (cream, red accents, at most one corner flourish): 2, 3, 5, 6, 7, 8, 12, 16, 17, 19, 20. The bibliography keeps its compact layout and gets no art.
   - Hearts never sit behind text. Cream text on red only at headline size. Minimum 14 pt. One slide per printed page.
 
+## Locked decisions added 2026-12-24 (cleared by Sheldon)
+
+- Investor terms: Your firm gets its $2.0M back first. After that, profit is split 80% to your firm and 20% to Common Ground. Agreed by Sheldon and Advik, 2026-12-24.
+
 ## Story
 
 Follow one illustrative pair, clearly labeled as illustrative, from separate ambitions to a working founding team. Every section is a chapter of their story and ties back to the studio, so the reader never mistakes the pair's startup for our business. Milestone logic lives inside Solution.

@@ -795,7 +795,7 @@ table.cmp td { padding-top: 4px; padding-bottom: 4px; }
 .lflow { gap: 14px; }
 .lflow .ar { width: 70px; }
 .slide, .slide * { font-variant-numeric: lining-nums !important; }
-.lean .lpunch.long { top: 556px; left: 120px; right: 120px; }
+.lean .lpunch.long { top: 584px; left: 120px; right: 120px; }
 .lad .nb { white-space: nowrap; }
 .lad .pic { height: 165px; }
 .lean .lpunch.end { top: 548px; font-size: 42px; }
@@ -806,3 +806,17 @@ table.cmp td { padding-top: 4px; padding-bottom: 4px; }
 .lean .lpunch.end { font-size: 40px; }
 .lean .lpunch { left: 40px; right: 40px; }
 .lean .lpunch.long { left: 40px; right: 40px; }
+
+/* 13: how it works (root line, five sprouts, flower) + closing line as a link */
+.how6 { width: 1150px; }
+.how6 svg { display: block; }
+.hroot { fill: none; stroke: var(--root); stroke-width: 11; stroke-linecap: round; }
+.hs { fill: none; stroke: var(--forest); stroke-width: 5; stroke-linecap: round; }
+.hf1 { fill: var(--forest); } .hf2 { fill: var(--leaf); } .hf3 { fill: var(--leaf); } .hc { fill: var(--root); }
+.hrow { display: flex; margin-top: 8px; }
+.hrow > div { width: 191px; text-align: center; padding: 0 6px; }
+.hrow b { display: none; }
+.hrow h3 { font: 800 30px/1.1 var(--font-display); color: var(--forest); }
+.hrow p { font-size: 22px; line-height: 1.25; margin-top: 6px; }
+/* 18: keep the closing line at least 40px clear of the flower */
+.lean .lpunch.end { right: 150px; }
