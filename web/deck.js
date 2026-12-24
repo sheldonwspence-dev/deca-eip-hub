@@ -21,7 +21,7 @@
   const dash = () => `<img class="dashpath" src="art/arrow-dash.svg" alt="" aria-hidden="true">`;
   const notH = (h) => rich(h);
 
-  // in-flow illustration in a seed-packet frame (art/pic-<name>.webp, made by tools/make_photos.py)
+  // in-flow illustration in a seed-packet frame (art/pic-<name>.webp, made by tools/make_growth_art.py)
   const stamp = (name, cls, style) => `<div class="deco in packet ${cls || ""}"${style ? ` style="${style}"` : ""} aria-hidden="true"><i class="fold"></i><img src="art/pic-${name}.webp" alt=""></div>`;
 
   // ---------- lean look (slides 1, 4-18): one idea, one picture, a lot of empty space ----------
@@ -59,7 +59,7 @@
       return `<div class="how6"><svg width="1150" height="182" viewBox="0 -64 1150 182" aria-hidden="true"><path d="${wave}" class="hroot"/>${[0, 1, 2, 3, 4].map(sp).join("")}${fl}</svg>
         <div class="hrow">${s.how.map(([h, t], i) => `<div><b>${i + 1}</b><h3>${rich(h)}</h3><p>${rich(t)}</p></div>`).join("")}</div></div>`;
     },
-    ladder: (s) => `<div class="lad">${s.stages.map((g) => `<div>${art(`pic-${g.pic}.webp`, 190, "pic")}<h3>${art(`icon-${g.icon}.svg`, 44, "sic")}${rich(g.name)}</h3><div class="amt">${rich(g.amount)}</div><p>${rich(g.goal)}</p><p class="sh">${rich(g.share).replace(/: ([\d–]+%)$/, ':<br>$1')}</p></div>`).join("")}</div>`,
+    ladder: (s) => `<div class="lad">${s.stages.map((g) => `<div>${art(`pic-${g.pic}.webp`, 190, "pic")}<h3>${art(`icon-${g.icon}.svg`, 44, "sic")}${rich(g.name)}</h3><div class="amt">${rich(g.amount)}</div><p>${rich(g.goal)}</p><p class="sh">${rich(g.share)}</p></div>`).join("")}</div>`,
     loop: (s) => `<div class="loop"><div class="lflow">${s.nodes.map(([h, t, f], i) => `${i ? art("arrow-hand.svg", 30, "ar") : ""}<div>${art(f, 104, "ic")}<h2>${rich(h)}</h2><p>${rich(t)}</p></div>`).join("")}</div>
       <svg class="back" width="1000" height="74" viewBox="0 0 1000 74" fill="none" stroke="#649c40" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M985,6 C960,66 820,62 500,62 C180,62 50,66 18,12"/><path d="M8,30 L17,9 L36,22"/></svg></div>`,
     twonum: (s) => `<div class="two2">${s.nums.map(([n, t], i) => `<div><div class="bignum${i ? " lf" : ""}">${rich(n)}</div><p>${rich(t)}</p></div>`).join("")}</div>`,

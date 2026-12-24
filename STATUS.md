@@ -1,6 +1,6 @@
 # Status
 
-Last updated: 2026-12-24, by Claude Code: slide 13 "How it works" built (slides only); small fixes done; 80/20 added to NORTH_STAR.md
+Last updated: 2026-12-24, by Sheldon (Claude chat): all seven of Advik's drawings are in the deck
 
 ## Deadlines
 
@@ -15,6 +15,8 @@ Last updated: 2026-12-24, by Claude Code: slide 13 "How it works" built (slides 
 | **Feb 26-28, 2027** | **SCDC** |
 
 ## Current phase
+
+**Dec 24, latest: Advik's art is in.** All seven drawings are on slides 5, 9, 10, 14 and 15 (made by tools/make_growth_art.py; restore point: tag pre-new-art). Slide 13 is "How it works." The design is settled; from here the work is evidence, the script and practice.
 
 **Dec 24, how-it-works prompt done** (prompts/2026-12-24-how-it-works.md is DONE, slides-only version). Slide 13 is now "How it works: six steps from idea to return": a root line, five sprouts and the flower, the six labels, and the closing line "One page in. One company out." No web address or link; a comment in web/content.js marks where the website demo goes later. The old slide 13 lines are in deck/speaker-notes.md. Small fixes: picture backgrounds are transparent (tools/make_transparent.mjs; run it again after make_photos.py rebuilds the pictures); slide 7 closing line; closing line at one height on every slide; slide 14 "Our share so far"; slide 17 caption under $6.4M and source line; slide 18 gap between closing line and flower measured at about 75px. The 80/20 terms are now in NORTH_STAR.md. Export passes the self-check; changed slides viewed. Not done: Advik's new drawings (they go in together once all seven are here); the parked page was left alone.
 
@@ -77,13 +79,17 @@ See [ADVIK_NOW.md](ADVIK_NOW.md). In short: (1) the eight growth drawings, by Ja
 
 | Task | Owner | Notes |
 |---|---|---|
-| Finish the How it works slide (slides only) and six small fixes | Sheldon | By Dec 27 |
-| Draw growth-3, 5, 6, 7 and 8 | Advik | By Jan 3; all seven go in together |
-| Read the lean deck aloud once and check each claim on slides 6, 7, 8 and 17 | Sheldon | By Jan 3 |
+| Read the whole deck out loud once; note every stumble | Both | By Dec 31 |
+| Talk to 5 computer science students or new graduates (would you join a pair as a co-founder?) | Sheldon | By Jan 7; no names in the repo |
+| Talk to 5 PhD students or recent graduates (would you apply?) | Advik | By Jan 7; no names in the repo |
+| Evidence for 10 pairs, then 6, then 4 | Advik | By Jan 7 |
+| Script for the 15 minutes, split between us | Sheldon | Draft by Jan 3 |
+| One adult who doesn't know the idea reads the deck | Sheldon | By Jan 7 |
 | Ask Mr. Goodman: can we change the deck after Jan 11? | Sheldon | Before Jan 7 |
 
 ## Open decisions
 
+- [ ] **What we prove by month 18.** Sheldon agreed (Dec 24): 4 pairs with paying customers and at least 1 that has raised outside money. **One catch:** slide 20 has only 4 pairs reaching Bloom, and paying customers is Bloom's goal, so this needs every Bloom pair to succeed. Suggested instead: 4 pairs at Bloom, at least 2 with paying customers, at least 1 with outside money. Goes on slide 18 once settled.
 - [x] **Investor terms:** your firm gets its $2.0M back first, then profit is split 80% to your firm and 20% to us (Sheldon and Advik, Dec 24).
 - [x] Plain words, garden pictures (Sheldon, Dec 24).
 - [ ] How we judge that an expert and a builder fit: Advik proposed five checks ([his file](outputs/advik/2026-12-24-scdc-rubric.md)). Sheldon to agree.

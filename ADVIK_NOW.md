@@ -1,6 +1,6 @@
 # ADVIK_NOW: Advik's current tasks
 
-Last updated: 2026-12-24, by Claude Code (slide 13 built; your tasks unchanged). Full plan: [deck/scdc-plan.md](deck/scdc-plan.md). Full rules: [NORTH_STAR.md](NORTH_STAR.md).
+Last updated: 2026-12-24, by Sheldon (Claude chat). Full plan: [deck/scdc-plan.md](deck/scdc-plan.md). Full rules: [NORTH_STAR.md](NORTH_STAR.md).
 
 **Final draft due Mon Jan 11, 2027, 11:59pm. SCDC is Feb 26-28.** Live deck: https://deca-eip-hub.vercel.app. PDF: [deck/CommonGround-scdc-deck.pdf](deck/CommonGround-scdc-deck.pdf).
 
@@ -8,28 +8,19 @@ Last updated: 2026-12-24, by Claude Code (slide 13 built; your tasks unchanged).
 
 ## Your tasks
 
-**Done, thank you:** growth-1 and growth-2 are approved and in the repo ([growth-1.png](outputs/advik/growth-1.png), [growth-2.png](outputs/advik/growth-2.png)). Your yes to 80/20 is recorded, so the split is settled. Your research and five fit checks are in [outputs/advik/](outputs/advik/); the checks are the "Pair" step on slide 13.
+**The art is done, and it's in the deck.** All seven drawings are on slides 5, 9, 10, 14 and 15: https://deca-eip-hub.vercel.app. Thank you. Please send Sheldon art-prompts.md from your zip so we can match the style later.
 
 **This repo's deck is the only deck.** Please don't edit or export your own copy.
 
-1. **Draw the last five, matching growth-1 and growth-2.** By Jan 3; sooner is better, because all seven go into the deck together.
+1. **Talk to 5 PhD students or recent PhD graduates, by Jan 7.** This is the biggest gap in our pitch: we have no proof that experts want this. A message or a 10-minute call is enough. Ask each one the same four questions:
+   1. Have you ever had an idea from your research that could become a company?
+   2. If yes, what stopped you?
+   3. Here is our offer: a tested AI builder as your co-founder, up to $250K in three steps, and a mentor. We would own 12-18% by the last step. Would you apply? Why or why not?
+   4. What would have to change for you to say yes?
 
-   | File | Scene | Where it goes |
-   |---|---|---|
-   | growth-3.png | Daniel at his laptop, facing left | Large, on the right of slide 10 |
-   | growth-5.png | Maya and Daniel at a whiteboard | One of three across slide 14 |
-   | growth-6.png | A farmer testing on a phone, with the pair | One of three across slide 14 |
-   | growth-7.png | The three of them celebrating by a tall crop | One of three across slide 14 |
-   | growth-8.png | A mentor at a table with the pair | Large, on the left of slide 15 |
-
-   Keep the same in every picture:
-   - **Maya:** hair shape from growth-1 (long, loose waves), white coat, green top, same skin tone.
-   - **Daniel:** short curly dark hair, green sweater, same skin tone.
-   - **The farmer** looks the same in 6 and 7.
-   - The colors, line weight, and clear background of growth-1 and growth-2. No text, red or frames.
-
-   The three for slide 14 sit side by side and small: wide pictures, waist up, people at the same size, very little background.
-2. **Send art-prompts.md with them**, so we can make a matching picture later if we need one.
+   Tell them it is for a school DECA project. Write down what they actually say, including every no. **No names, emails or universities in this repo:** use "PhD student, biology" and so on.
+2. **Find evidence for our 10 to 6 to 4 plan.** We assume 6 of 10 pairs reach Sprout and 4 reach Bloom. Look for one or two real sources on how many very early startups make it from one stage to the next. Give the exact wording, who was counted and the year. If the real numbers are worse than ours, say so.
+3. **Read the deck out loud once, as a judge who has never heard of us.** Send up to five notes by slide number: anything you stumbled on or couldn't explain.
 
 ## Rules for ChatGPT
 

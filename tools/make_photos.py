@@ -1,4 +1,5 @@
 """
+RETIRED (Dec 24): the deck now uses Advik's drawings from tools/make_growth_art.py. Running this would overwrite them.
 Recolors the illustrations in tools/art-originals/ (gpt1-8.png, 1536 px wide,
 red on cream) to forest green on cream and saves them as web/art/pic-<name>.webp.
 The seed-packet frame around each picture is drawn in CSS (deck.css, .packet),

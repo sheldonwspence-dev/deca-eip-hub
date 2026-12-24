@@ -237,3 +237,13 @@ Format:
 - Asked: Run prompts/2026-12-24-how-it-works.md (slides-only version, with step 0; approved by Sheldon, including the NORTH_STAR.md edit).
 - Produced: Discarded my earlier website work (page edits, test, export hook, page-only color tokens); kept the slide work. Slide 13 is now "How it works" (root line, five sprouts, flower, six labels; closing line "One page in. One company out."; no link). Old slide 13 lines saved in deck/speaker-notes.md. Picture backgrounds made transparent (new tools/make_transparent.mjs). Slide 7 closing line, same closing-line height on every slide, slide 14 "Our share so far", slide 17 caption and source line, slide 18 closing line moved left (gap measured about 75px). Added the 80/20 investor terms to NORTH_STAR.md and removed them from the proposed changes in STATUS.md. Export passes the self-check; slides 5, 7, 9, 10, 13, 14, 15, 17 and 18 viewed. Not done: Advik's new drawings (wait for all seven); parked/how/ untouched.
 - Files: [web/content.js](web/content.js), [web/deck.js](web/deck.js), [web/deck.css](web/deck.css), [web/art/](web/art/), [tools/make_transparent.mjs](tools/make_transparent.mjs), [NORTH_STAR.md](NORTH_STAR.md), [STATUS.md](STATUS.md), [deck/speaker-notes.md](deck/speaker-notes.md), [deck/scdc-plan.md](deck/scdc-plan.md), [ADVIK_NOW.md](ADVIK_NOW.md), [deck/CommonGround-scdc-deck.pdf](deck/CommonGround-scdc-deck.pdf)
+
+### 2026-12-24 — Advik — ChatGPT (relayed by Sheldon)
+- Asked: Draw the last five scenes to match.
+- Produced: growth-3, 5, 6, 7 and 8. The set is complete.
+- Files: [outputs/advik/2026-12-24-all-seven-drawings.md](outputs/advik/2026-12-24-all-seven-drawings.md)
+
+### 2026-12-24 — Sheldon — Claude (chat)
+- Asked: Bring in the finished art; month-18 goals agreed.
+- Produced: All seven drawings swapped in (tools/make_growth_art.py). Slides 14 and 15 resized so nothing is cropped or past the margins; "Our share so far" now fits on one line. No wording changed. Export and self-check pass. Tagged pre-new-art first. Recorded the month-18 goals and a conflict with slide 20. New tasks for both: interviews, evidence for 10-6-4, read aloud.
+- Files: [tools/make_growth_art.py](tools/make_growth_art.py), [web/deck.css](web/deck.css), [web/deck.js](web/deck.js), [deck/CommonGround-scdc-deck.pdf](deck/CommonGround-scdc-deck.pdf), [ADVIK_NOW.md](ADVIK_NOW.md), [STATUS.md](STATUS.md)

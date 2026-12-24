@@ -139,6 +139,6 @@ Approved by Sheldon; built from prompts/2026-12-24-lean-look.md and deck/mock/le
 
 ## Drawings (Dec 24)
 
-growth-1 and growth-2 are approved and set the style: real skin tones, dark green hair, our greens and browns, clear background. Five more are coming (3, 5, 6, 7, 8; the handshake is dropped). All seven go into the deck in one swap.
+growth-1 and growth-2 are approved and set the style: real skin tones, dark green hair, our greens and browns, clear background. All seven are done and in the deck (slides 5, 9, 10, 14, 15). The handshake was dropped.
 
 - Dec 24 (Claude Code): investor terms (your firm paid back $2.0M first, then 80/20) added to NORTH_STAR.md. Slide 7, 14, 17, 18 small fixes applied; picture backgrounds made transparent.

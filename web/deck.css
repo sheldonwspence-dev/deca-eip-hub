@@ -820,3 +820,8 @@ table.cmp td { padding-top: 4px; padding-bottom: 4px; }
 .hrow p { font-size: 22px; line-height: 1.25; margin-top: 6px; }
 /* 18: keep the closing line at least 40px clear of the flower */
 .lean .lpunch.end { right: 150px; }
+
+/* Advik's drawings (Dec 24): never cropped, never past the margins */
+.pers .pic { height: auto; max-height: 350px; max-width: 540px; border-radius: 0; }
+.lad .pic { height: 172px; object-fit: contain; object-position: center bottom; border-radius: 0; }
+.pr p, .ptext p, .ov .side p { text-wrap: balance; }

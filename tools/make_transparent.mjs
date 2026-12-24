@@ -1,3 +1,4 @@
+// RETIRED (Dec 24): the deck now uses Advik's drawings from tools/make_growth_art.py. Running this would change them.
 // Makes the cream background of the illustrations (web/art/pic-*.webp) transparent, so no faint box shows on the slide.
 // Flood-fills inward from the picture's edge over pixels close to the picture's own corner cream; everything the fill
 // cannot reach (the drawing itself) is untouched. Run again after make_photos.py rebuilds the pictures:
