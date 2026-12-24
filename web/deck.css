@@ -546,3 +546,34 @@ table.money tr.head td { color: var(--forest); border-top-color: var(--leaf); bo
 .bigicon { width: 84px; height: 84px; }
 .impact .chain .harrow { margin-top: 30px; }
 .impact .closer { font-size: 38px; }
+
+/* ---------- Dec 24 plain-language pass ---------- */
+.cover .logo-big { height: 330px; }
+.cover .name { font-size: 86px; }
+.cover .tagline { font-size: 36px; max-width: 880px; margin-top: 26px; }
+.cover .line { font-size: 26px; max-width: 880px; }
+.ask .askright { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 10px; }
+.ask .askright .pitch { font-size: 30px; }
+table.cmp td:first-child { width: 190px; }
+table.cmp th, table.cmp td { padding-left: 10px; padding-right: 10px; }
+.cover .logo-big { height: 270px; }
+.cover .name { font-size: 80px; }
+.cover .tagline { max-width: 740px; font-size: 36px; margin-top: 22px; }
+.cover .line { max-width: 760px; font-size: 25px; }
+table.cmp td { padding-top: 4px; padding-bottom: 4px; }
+.table .body { gap: 6px; }
+.ladder .rungs { grid-template-columns: 1fr 40px 1fr 40px 1fr; }
+.dashpath { width: 40px; }
+.path .step { font-size: 22px; }
+.path .step h3 { font-size: 26px; }
+.path .body > .note { font-size: 21px; }
+.impact .chain .link { font-size: 25px; }
+.impact .chain .link h3 { font-size: 42px; }
+.impact .profit, .impact .profit p { font-size: 23px; }
+.bigicon { width: 108px; height: 108px; }
+.impact .chain .harrow { margin-top: 48px; }
+.impact .closer { font-size: 44px; margin-top: 14px; }
+.ask .story.asks { font-size: 32px; line-height: 1.3; }
+.slide.cover { justify-content: flex-start; padding-top: 84px; }
+.deco.packet:not(.in) { position: absolute; }
+.slide.cover { padding-top: 100px; }

@@ -32,27 +32,29 @@ Started Dec 24, 2026. The district round is done: we submitted our final distric
 - **No district feedback** was returned, so there are no judge comments to work from.
 - **Deadlines:** final draft due **Mon Jan 11, 2027, 11:59pm**; **SCDC is Feb 26–28, 2027**.
 - **Full swap:** every dating and matchmaker element goes (red and cream, hearts, couples therapists, dating stage names, "not an open relationship").
-- **Metaphor:** we are the gardeners, the startups are the plants, and VCs are the water and nutrients. The two founders are the two roots of each plant.
+- **Metaphor (updated Dec 24):** the garden lives in the pictures and the names; the words are plain. See the corrected mapping below.
 - **Keep Maya, Daniel and Soilgrowth.** Add a line showing the model works in any field, so the deck doesn't read as farming-only.
 - **Build on Vercel** (the web deck), and export a PDF for submission.
 - **New name: Common Ground** (replaces ACSSpartners).
 - **Advik:** same split as before; his ChatGPT still has no write access, so we keep relaying HUB UPDATEs.
 
-## Theme mapping (approved by Sheldon, Dec 24; applied to web/content.js the same day)
+## Theme mapping (corrected Dec 24: the pictures carry the garden, the words say the business plainly)
 
-| Piece | Growth version |
-|---|---|
-| ACSSpartners | Common Ground |
-| Matchmaker | The gardener: we plant two roots together and tend them |
-| Expert and builder | The two roots of one plant |
-| The startup | The plant |
-| Stages 1, 2, 3 | Seed ($50K), Sprout ($75K), Bloom ($125K) |
-| Studio's stage funding | Watering each plant, a little at a time |
-| Your firm (the judge) | The water supply for the whole garden; first pick of every harvest |
-| Partner VCs and angels | Nutrients for the next growth spurt (the next round) |
-| Coaches (old "couples therapists") | The trellis: support while it grows |
-| Competitors | Not scattering seeds and hoping (self-serve), not transplanting (studios grow the idea, then plant a founder in it), not a three-month greenhouse (cohorts) |
-| "We only win when the match lasts" | "We only win when it blooms" |
+**Plain-words decision, approved by Sheldon on Dec 24:** the words never use planting, tending, scattering, transplanting, greenhouse, trellis, water or nutrients, "when it blooms" or harvest-as-results. The garden stays in the pictures and in the names Common Ground, Seed, Sprout and Bloom. This replaces the earlier gardener mapping.
+
+| Piece | Words in the deck | In the pictures |
+|---|---|---|
+| ACSSpartners | Common Ground | Logo: two roots growing into one plant |
+| Matchmaker | We find the partner, fund the pair and guide them | Two roots into one sprout |
+| Expert and builder | Expert and AI builder (Maya, Daniel) | The two roots |
+| The startup | The company (Soilgrowth) | The plant |
+| Stages 1, 2, 3 | Seed ($50K), Sprout ($75K), Bloom ($125K); "our total share at that point" | Seed, sprout, bloom icons |
+| Funding | Three steps of funding | Watering can |
+| Your firm (the judge) | Your firm: invests in us, picks first on next rounds | Water tank |
+| Partner VCs and angels | Pick second on next rounds | Bag of plant food |
+| Coaches | Experienced mentors | n/a |
+| Competitors | Self-serve sites, studios that own the idea, group programs | Seeds, plant moved to a pot, greenhouse |
+| "We only win when it blooms" | "Patient with the people. Strict with the money." | n/a |
 
 ## Logo and palette (locked Dec 24; updated: no red)
 
@@ -95,3 +97,7 @@ No red in the deck. Slide 8, 16 and 17 got garden drawings and icons (tools/make
 ## Proposed, not approved (Dec 24): plain words, garden pictures
 
 From Advik's toddler test. The garden stays in the name, logo, drawings and stage names (Seed, Sprout, Bloom). The words explain the business directly, so trellis, transplanting, greenhouse, scattering seeds, nutrients and "planting" people go. This would replace part of the theme mapping above. Sheldon approves it by running [prompts/2026-12-24-plain-language-pass.md](../prompts/2026-12-24-plain-language-pass.md).
+
+## Plain-language pass done (Dec 24)
+
+Run from prompts/2026-12-24-plain-language-pass.md. Slide 12 now asks who brings the idea, who finds the partner, who gives money and guidance, and what share they take; FreeFlow's share and money are "Not stated on its site" (S15). Slide 16 states no percentage or payback for the $2.0M. Slide 17 shows $50M x 15% = $7.5M as Common Ground's share only. Dropped from slide 17: the "about two-thirds of that cropland is below 2%" figure, to keep one sentence. Kept as written: the value-proposition statement on slide 11 (it still says "coach") and Maya's "expert root" line on slide 9.

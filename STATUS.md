@@ -16,6 +16,8 @@ Last updated: 2026-12-24, by Sheldon (Claude chat): toddler test saved; deadline
 
 ## Current phase
 
+**Dec 24 plain-language pass done** (prompts/2026-12-24-plain-language-pass.md, approved by Sheldon): the words no longer use the garden metaphor; pictures and the names Common Ground, Seed, Sprout and Bloom carry it. Slides 1, 4, 5, 7 to 18 and 20 rewritten; 2, 3, 6 and 19 unchanged. Net words down on every slide the prompt named. Slide 12 uses the new question columns with FreeFlow "Not stated on its site". No percentage or payback terms for the $2.0M. Open: whether to simplify slide 3's descriptions and slide 6's statistics wording (Advik suggested; not in the prompt).
+
 **Dec 24, latest: Advik's toddler test is in** ([outputs/advik/2026-12-24-toddler-test.md](outputs/advik/2026-12-24-toddler-test.md)). Main point: the garden wording gets in the way of the business. Proposed, waiting for Sheldon's OK: pictures carry the garden, words stay plain. The prompt that would apply it is [prompts/2026-12-24-plain-language-pass.md](prompts/2026-12-24-plain-language-pass.md) (not run). Nothing in the deck has changed yet.
 
 **Dec 24 red removed and weak slides fixed:** no red anywhere in the deck (the --bloom color is gone; the ask and the key numbers are bold forest green; strike is root brown; PDF pixel scan finds no red or pink). Slide 8 has seed, greenhouse and transplant drawings plus a two-roots-one-sprout drawing by the banner; slide 16 has a water tank, watering can and plant-food bag; slide 17's chain is bigger with seed, sprout and harvest icons and the closing line right under it; the root line is thicker and darker. Old strips in web/versions/ still show the red looks on purpose (history).

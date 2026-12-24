@@ -95,17 +95,16 @@
     impact: (s) => `
       <div class="row">
         <div class="chain">${s.chain.map(([h, t], i) => `${i ? harrow("chevarrow") : ""}<div class="link"><img class="bigicon" src="art/icon-${["seed", "sprout", "harvest"][i]}.svg" alt="" aria-hidden="true"><h3>${rich(h)}</h3>${P(t)}</div>`).join("")}</div>
-        <div class="profit"><h3>The profit side</h3>${P(s.profit)}</div>
+        <div class="profit"><h3>${rich(s.profitTitle || "The profit side")}</h3>${P(s.profit)}</div>
       </div>
       <div class="closer">${rich(s.closer)}</div>
       <div class="note caveat">${rich(s.caveat)}</div>`,
     ask: (s) => `
       <div class="askrow">
-        <div class="askleft"><div class="story asks">${rich(s.story)}</div>
-          ${s.pitch ? `<div class="pitch">${rich(s.pitch)}</div>` : ""}</div>
+        <div class="askleft"><div class="story asks">${rich(s.story)}</div></div>
         <div class="leaf-ask"><img src="art/leaf-ask.svg" alt="" aria-hidden="true"><div class="asktext"><h3>Our ask</h3>${P(s.ask)}</div></div>
       </div>
-      <div class="askbottom">${stamp("party", "")}${bullets(s.bullets)}</div>`,
+      <div class="askbottom">${stamp("party", "")}<div class="askright">${bullets(s.bullets)}${s.pitch ? `<div class="pitch">${rich(s.pitch)}</div>` : ""}</div></div>`,
     bibliography: (s) => `<div class="bib">${s.entries.map((e) => P(e)).join("")}</div>`,
     money: (s) => `
       <table class="money"><tbody>${s.rows.map((r) => `<tr${r[3] ? ' class="head"' : ""}><td>${rich(r[0])}</td><td>${rich(r[1])}</td><td>${rich(r[2])}</td></tr>`).join("")}</tbody></table>
@@ -117,7 +116,7 @@
   // From slide 4 on, a root line along the bottom grows longer: short on slide 4, full width from slide 18.
   const img = (file, style, cls) => `<img class="deco${cls ? " " + cls : ""}" src="art/${file}" alt="" aria-hidden="true" style="${style}">`;
   const SPRIGS = {
-    1: img("sprig-a.svg", "right:56px;top:34px;width:210px") + `<div class="deco packet tiltr" style="left:836px;top:404px;width:370px" aria-hidden="true"><i class="fold"></i><img src="art/pic-pair.webp" alt=""></div>`,
+    1: img("sprig-a.svg", "right:56px;top:34px;width:210px") + `<div class="deco packet tiltr" style="left:900px;top:430px;width:310px" aria-hidden="true"><i class="fold"></i><img src="art/pic-pair.webp" alt=""></div>`,
     2: img("sprig-a.svg", "left:64px;top:40px;width:190px;transform:scaleX(-1)") + img("sprig-b.svg", "right:70px;bottom:76px;width:140px"),
     3: img("sprig-b.svg", "left:56px;bottom:74px;width:108px"),
     4: img("sprig-b.svg", "right:60px;bottom:78px;width:130px"),

@@ -1,6 +1,6 @@
 # Plain-language pass (from Advik's toddler test)
 
-Status: READY, not run. Sheldon approves the change below by running this prompt.
+Status: DONE (Dec 24, 2026). Sheldon approved the change by running this prompt.
 
 **The change being approved:** the pictures carry the garden; the words say the business plainly. This replaces part of the theme mapping in deck/scdc-plan.md.
 
