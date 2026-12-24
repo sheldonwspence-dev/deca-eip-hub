@@ -1,6 +1,6 @@
 # Plain-language pass (from Advik's toddler test)
 
-Status: First pass done, second pass in progress. Approved by Sheldon Dec 24 (plain words, paid back first, flower ending).
+Status: DONE (first pass and second pass, Dec 24, 2026). Approved by Sheldon Dec 24 (plain words, paid back first, flower ending).
 
 **The approved change:** the pictures carry the garden; the words say the business plainly. This replaces part of the theme mapping in deck/scdc-plan.md.
 

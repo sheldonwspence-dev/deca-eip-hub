@@ -90,6 +90,7 @@
       <div class="lanes">${s.roles.map((r, i) => `<div class="lane"><div class="rtag"><img class="roleicon" src="art/icon-${["tank", "can", "food"][i]}.svg" alt="" aria-hidden="true">${rich(r.tag)}</div>
         <div class="node">${rich(r.from)}</div>${harrow()}
         <div class="node">${rich(r.to)}</div><div class="ltext">${rich(r.text)}</div></div>`).join("")}</div>
+      ${s.payback ? `<div class="payback">${rich(s.payback)}</div>` : ""}
       ${s.feasible ? `<div class="feasible">${rich(s.feasible)}</div>` : ""}
       <div class="outline">${rich(s.note)}</div>`,
     impact: (s) => `
@@ -98,7 +99,7 @@
         <div class="profit"><h3>${rich(s.profitTitle || "The profit side")}</h3>${P(s.profit)}</div>
       </div>
       <div class="closer">${rich(s.closer)}</div>
-      <div class="note caveat">${rich(s.caveat)}</div>`,
+      ${s.caveat ? `<div class="note caveat">${rich(s.caveat)}</div>` : ""}`,
     ask: (s) => `
       <div class="askrow">
         <div class="askleft"><div class="story asks">${rich(s.story)}</div></div>
@@ -120,11 +121,11 @@
     2: img("sprig-a.svg", "left:64px;top:40px;width:190px;transform:scaleX(-1)") + img("sprig-b.svg", "right:70px;bottom:76px;width:140px"),
     3: img("sprig-b.svg", "left:56px;bottom:74px;width:108px"),
     4: img("sprig-b.svg", "right:60px;bottom:78px;width:130px"),
-    20: img("sprig-b.svg", "right:80px;bottom:70px;width:96px")
+    20: img("sprig-b.svg", "left:56px;bottom:44px;width:96px")
   };
   const roots = (n) => {
     if (n < 4) return "";
-    const W = n >= 18 ? 1280 : Math.round(150 + (n - 4) / 14 * 1130);
+    const W = n >= 18 ? 1280 : Math.round(150 + (n - 4) / 13 * 1000);   // 150 px on slide 4 to 1150 px on slide 17, full width from 18
     const rnd = (k) => { const x = Math.sin(k * 127.1) * 43758.5453; return x - Math.floor(x); };
     let d = "M0,18", x = 0, k = 1, side = "";
     while (x < W - 30) {
@@ -136,11 +137,24 @@
       }
       x = nx; k++;
     }
-    const e = W - 18;                                          // the growing tip: a tiny sprout
+    const e = W - 18;                                          // the growing tip: a tiny sprout, a closed bud on slide 17, nothing from 18 (the flower stands on the line)
     const sprout = `<path d="M${e},17 q4,-6 3,-13 q-9,3 -3,13 z" fill="#649c40"/><path d="M${e},17 q-4,-5 -12,-6 q3,9 12,6 z" fill="#126438"/>`;
-    return `<svg class="deco roots" width="${W}" height="26" viewBox="0 0 ${W} 26" aria-hidden="true"><path d="${d}" fill="none" stroke="#6a4024" stroke-width="5.5" stroke-linecap="round"/>${side}${sprout}</svg>`;
+    const bud = `<path d="M${e},17 L${e},4" stroke="#6a4024" stroke-width="4" stroke-linecap="round" fill="none"/><path d="M${e},2 C${e - 11},-4 ${e - 10},-17 ${e},-24 C${e + 10},-17 ${e + 11},-4 ${e},2 z" fill="#126438"/><path d="M${e},2 C${e - 4},-5 ${e - 4},-14 ${e},-20 C${e + 4},-14 ${e + 4},-5 ${e},2 z" fill="#649c40"/>`;
+    const tip = n === 17 ? bud : n >= 18 ? "" : sprout;
+    return `<svg class="deco roots" width="${W}" height="26" viewBox="0 0 ${W} 26" style="overflow:visible" aria-hidden="true"><path d="${d}" fill="none" stroke="#6a4024" stroke-width="5.5" stroke-linecap="round"/>${side}${tip}</svg>`;
   };
-  const artFor = (n) => (SPRIGS[n] || "") + (n > 1 ? img("logo-mark.png", "", "logomark") : "") + roots(n);
+  // The flower the branch opens into (slides 18-20): the bud from slide 17, opened. Original art, same palette as the logo.
+  // Its own small element (not part of the root line) so the self-check can test it against the text.
+  const flower = (n) => {
+    if (n < 18) return "";
+    const k = n === 18 ? 1 : 0.62, W = 110, H = Math.round(124 * k), cx = W / 2, by = H - 9;   // by: the line's height above the slide edge
+    const petals = [0, 60, 120, 180, 240, 300].map((a, i) => `<ellipse cx="0" cy="-23" rx="12" ry="21" transform="rotate(${a})" fill="${i % 2 ? "#649c40" : "#126438"}"/>`).join("");
+    const art = `<path d="M0,0 C-3,-22 5,-40 0,-62" stroke="#6a4024" stroke-width="5" stroke-linecap="round" fill="none"/>`
+      + `<path d="M0,-18 q-6,-3 -17,-1 q4,10 17,1 z" fill="#126438"/><path d="M0,-30 q5,-3 16,-2 q-4,10 -16,2 z" fill="#649c40"/>`
+      + `<g transform="translate(0,-62)">${petals}<circle r="10" fill="#6a4024"/></g>`;
+    return `<svg class="deco flower" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" style="left:1030px;bottom:0" aria-hidden="true"><g transform="translate(${cx},${by}) scale(${k})">${art}</g></svg>`;
+  };
+  const artFor = (n) => (SPRIGS[n] || "") + (n > 1 ? img("logo-mark.png", "", "logomark") : "") + roots(n) + flower(n);
 
   D.slides.forEach((sl, i) => { if (sl.type === "persona") sl.stamp = i === 8 ? "maya" : "daniel"; });
 
@@ -197,7 +211,7 @@
       sl.querySelectorAll("*").forEach((el) => {
         const b = el.getBoundingClientRect();
         if (!b.width && !b.height) return;
-        if ((b.bottom > r.bottom - 6 + 0.5 && !el.closest(".roots")) || b.right > r.right + 0.5 || b.left < r.left - 0.5 || b.top < r.top - 0.5) {
+        if ((b.bottom > r.bottom - 6 + 0.5 && !el.closest(".roots, .flower")) || b.right > r.right + 0.5 || b.left < r.left - 0.5 || b.top < r.top - 0.5) {
           problems.push(`slide ${i + 1}: <${el.tagName.toLowerCase()} class="${el.className}"> extends past the slide`);
         }
         if (el.scrollHeight > el.clientHeight + 1 && getComputedStyle(el).overflow !== "visible") {

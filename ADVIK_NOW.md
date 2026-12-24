@@ -1,12 +1,12 @@
 # ADVIK_NOW: Advik's current tasks
 
-Last updated: 2026-12-24, by Sheldon (Claude chat). Full plan: [deck/scdc-plan.md](deck/scdc-plan.md). Full rules: [NORTH_STAR.md](NORTH_STAR.md).
+Last updated: 2026-12-24, by Sheldon (Claude Code). Full plan: [deck/scdc-plan.md](deck/scdc-plan.md). Full rules: [NORTH_STAR.md](NORTH_STAR.md).
 
 **Final draft due Mon Jan 11, 2027, 11:59pm. SCDC is Feb 26-28.** Live deck: https://deca-eip-hub.vercel.app. PDF: [deck/CommonGround-scdc-deck.pdf](deck/CommonGround-scdc-deck.pdf).
 
 **Done:** the logo, and the toddler test (saved in [outputs/advik/](outputs/advik/2026-12-24-toddler-test.md)). Sheldon approved its main proposal: pictures carry the garden, words stay plain.
 
-**Please agree or push back:** Sheldon decided your firm (the judge) gets its $2.0M back first, and then we split the profit. The suggested split is 80% to your firm and 20% to us, the common fund split (S59). Math in [deck/after-districts.md](deck/after-districts.md).
+**Please agree or push back:** Sheldon decided your firm (the judge) gets its $2.0M back first, and then we split the profit, 80% to your firm and 20% to us (the common fund split, S59). It is now on slides 16 and 17 of the deck. Math in [deck/after-districts.md](deck/after-districts.md). Also new: the deck is leaner (about 50 to 100 words a slide) and the bottom branch now flowers on slide 18. Tell Sheldon if a slide feels too thin or the flower looks wrong.
 
 ## Your tasks
 

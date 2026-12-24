@@ -1,13 +1,13 @@
 # Status
 
-Last updated: 2026-12-24, by Sheldon (Claude chat): plain words approved, paid back first, flower ending, one deck
+Last updated: 2026-12-24, by Sheldon (Claude Code): plain-language pass finished (second pass: leaner slides, payback and 80/20 on 16 and 17, flower ending)
 
 ## Deadlines
 
 | When | What |
 |---|---|
 | Sun Dec 6, 2026 | District round. **Submitted.** |
-| Dec 27 | Plain-language pass done |
+| Dec 27 | Plain-language pass done (finished Dec 24) |
 | Jan 3, 2027 | New art in, design pass |
 | Jan 7 | Cold reads done, including one adult who doesn't know the idea |
 | Jan 10 | Submit (our target) |
@@ -15,6 +15,8 @@ Last updated: 2026-12-24, by Sheldon (Claude chat): plain words approved, paid b
 | **Feb 26-28, 2027** | **SCDC** |
 
 ## Current phase
+
+**Dec 24, second pass done** (prompts/2026-12-24-plain-language-pass.md is DONE). One deck now: body text cut to about 50 to 100 words a slide, every cut line saved in [deck/speaker-notes.md](deck/speaker-notes.md). Slide 7 lost the 19% statistic (and Brynjolfsson et al. left the bibliography; S4 stays in sources.md). Slides 16 and 17 carry the payback line and the 80/20 example ($6.4M to your firm on a $50M sale; an example, not a forecast). The branch flowers: bud on 17, open flower on 18, smaller on 19 and 20. Export passes the self-check; all 20 pages viewed. Weakest slides: 12, 15 and 16 (still the densest), 10 (two blocks plus a picture). Open: Advik agrees the 80/20 split; whether to simplify slide 3's descriptions.
 
 **Dec 24, latest: three decisions from Sheldon.** (1) Pictures carry the garden, words stay plain. (2) Your firm is paid back first, then we split the profit; the split is still open. (3) The branch along the bottom flowers on slide 18. Also, one deck instead of two, because Jan 11 is expected to be only a submission deadline. All of it is in [prompts/2026-12-24-plain-language-pass.md](prompts/2026-12-24-plain-language-pass.md), ready to run. The deck itself hasn't changed yet.
 
@@ -65,14 +67,14 @@ See [ADVIK_NOW.md](ADVIK_NOW.md). In short: (1) the eight growth drawings, by Ja
 
 | Task | Owner | Notes |
 |---|---|---|
-| Run the plain-language prompt | Sheldon | By Dec 27 |
+| Read the leaner deck aloud once; flag any slide that is still too heavy (12, 15, 16, 10) | Sheldon | By Jan 3 |
 | Growth drawings 1-8 | Advik | By Jan 3 |
-| Agree the profit split (80/20 suggested) | Both | See Open decisions |
+| Agree the profit split (80/20 is now on slides 16 and 17) | Both | See Open decisions |
 | Ask Mr. Goodman: do judges read the Jan 11 file before we present, and can we change it afterwards? | Sheldon | Before Jan 7 |
 
 ## Open decisions
 
-- [ ] **The profit split after your firm is paid back.** Paid back first is decided (Sheldon, Dec 24). Math in [deck/after-districts.md](deck/after-districts.md).
+- [ ] **The profit split after your firm is paid back.** Paid back first is decided (Sheldon, Dec 24). 80% to your firm, 20% to us is now on slides 16 and 17; Advik still needs to agree. Math in [deck/after-districts.md](deck/after-districts.md).
 - [x] Plain words, garden pictures (Sheldon, Dec 24).
 - [ ] How we judge that an expert and a builder fit.
 - [ ] Why 10 pairs become 6 and then 4.

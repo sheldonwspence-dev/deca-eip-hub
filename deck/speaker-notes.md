@@ -1,0 +1,185 @@
+# Speaker notes: lines cut from the slides
+
+Every line cut from a slide in the plain-language pass is saved here under its slide number, with its citation, word for word. Say them out loud or use them in Q&A. Nothing is lost. The sources are still in research/sources.md.
+
+Two groups of lines:
+
+- **Cut in the second pass (Dec 24):** taken out to bring each slide to about 50 words.
+- **Cut in the first pass (Dec 24, found in git history, commit f113a77):** lines the first pass removed outright. Lines that were only reworded to drop the garden metaphor are not listed.
+
+Slides 2, 3, 19 and 20 were not cut.
+
+---
+
+## Slide 1
+
+No cuts.
+
+## Slide 4: Who we are
+
+Second pass:
+- Sheldon: "Former AI engineer at an early-stage AI company. Took products from first test version to live use." (the "early-stage AI company" detail)
+- Sheldon: "Built a network of software engineers, AI researchers and future technical founders."
+- Advik: "Built a network of PhD candidates, recent PhD graduates and researchers in many fields."
+- Advik: "Leads expert recruiting, research opportunity checks and pairing founders." (the "research opportunity checks" duty)
+- Sheldon: "Leads builder recruiting, vetting and technical checks." (the "vetting" detail)
+
+First pass:
+- "One of us brings the builders. The other brings the experts. Both of us bring the investors. We are two roots ourselves."
+
+## Slide 5: Overview
+
+Second pass:
+- The idea: "An expert, such as a new PhD, brings an idea. We find an AI builder for it, fund the pair in three steps and guide them. We own a share of their company, so we earn when it succeeds."
+- Our customers: "Experts who know a problem worth solving, and AI builders who can build the answer."
+- The problem: "The people who know the problems and the people who can build with AI rarely meet. When they do, they rarely team up."
+- Why it's worth pursuing: "AI helped developers finish a task 55.8% faster (Peng et al., 2023). The experts exist. The builders can move fast."
+- The ask: "Your firm invests $2.0M in Common Ground for a first group of 10 pairs over 18 months, with first pick on each company's next round."
+- Statement: "Common Ground pairs an expert who has a business idea with an AI builder who can build it, then funds and guides them as their company grows."
+
+First pass:
+- "AI tools are everywhere. The people who know which problems are worth solving mostly can't build with them. The people who can build need problems worth solving."
+
+## Slide 6: Scope
+
+Second pass:
+- Story: "Her fieldwork showed farmers losing crops to soil they don't fully understand. She knows this problem from the inside. She has no partner who can build software, and no money to start. Investors keep saying: come back when you have a team."
+- Side stat: "1 in 8 engineering PhD graduates gets a professor job on the permanent track, on average (Roy et al., 2024)." (the words "on average")
+
+## Slide 7: Urgency
+
+Second pass:
+- **The 19% statistic (moved here from the slide, wording unchanged):** "Fewer first jobs. Jobs for 22- to 25-year-olds in AI-exposed work are 19% lower than if they had kept pace with less-exposed jobs (Brynjolfsson et al., 2026). More young engineers have reason to build." (S4 in research/sources.md; the authors call it descriptive, not causal. Brynjolfsson et al. is off the slide 19 bibliography because no slide cites it now.)
+- "84% of researchers now use AI tools." (kept on the slide as "84% of researchers use AI tools")
+- Story: "Daniel can build fast with AI but has nothing he cares about building. Maya has used AI chat tools but can't turn her idea into software. Each has what the other is missing."
+- Slide 10's old challenge line "Fewer entry-level jobs" was also cut. It leaned on the 19% statistic. If asked: that is the Brynjolfsson finding above, and it is descriptive, not causal.
+
+## Slide 8: Root cause and relevance
+
+Second pass (the full descriptions of the three models; slide 12 carries the comparison):
+- Self-serve sites: "Y Combinator's Co-Founder Matching is free for anyone looking for a co-founder. You make a profile. A matching tool shows profiles that fit what you want (Y Combinator, n.d.)."
+- Group programs: "Entrepreneur First backs people who don't need a team yet. It helps them find a co-founder through its matching process during a three-month program (Entrepreneur First, n.d.)."
+- Startup studios: "FreeFlow's Venture Studio owns the rights to the first idea. It finds ideas, runs a quick test, then hires a lead founder or founding team to run it (FreeFlow Ventures, n.d.)."
+- Root cause: "teams of similarly talented people with different specialties build bigger, more productive and longer-lived firms. Yet founders with different skills are less likely to start firms together (Acabbi et al., 2026)." (the "bigger, more productive and longer-lived" detail)
+- Relevance: "when an expert and a builder never meet, your firm never gets the chance to fund their company."
+- Banner: "Each model solves part of the problem. Common Ground starts with the expert's idea, finds the builder it needs, then funds and guides the pair."
+
+## Slide 9: Customer segment 1, Maya
+
+Second pass:
+- Behaviors: "Uses AI chat tools in her research but can't build software with them. Asks for funding and is told to come back with a technical co-founder."
+- Challenges: "Investors want a team. Her safest option on paper is a postdoc (a short research job)." (the postdoc definition is on slide 6)
+- "Our customers already want to start a company instead of entering academia, but lack the money, the team and the AI know-how." (Say this only as the definition of the segment. We have no evidence yet that PhDs leaving academia want to start companies. Do not claim it.)
+- "Maya is one example. A public-health PhD or a materials scientist could be the expert root just as easily."
+- "Any field qualifies if the company would be mostly software: a soil scientist and a historian both could."
+- "Why we chose them: they know a real problem from the inside, the hardest part of a startup. Many new PhDs are heading outside academia (slide 6). We bring the builder, the money and the guidance."
+
+First pass:
+- "They want to start a company instead of entering academia. They lack the money, the team and the AI know-how."
+- Why we chose this segment: "Most are leaving academia anyway (slide 6)." (The first pass dropped "most".)
+
+## Slide 10: Customer segment 2, Daniel
+
+Second pass:
+- Wants: "...instead of carrying out someone else's ideas" (the end of the line)
+- Needs: "A problem worth solving and the field knowledge behind it."
+- Challenges: "Fewer entry-level jobs, and nothing he'd want to spend years building." (see slide 7 note on the 19% statistic)
+- "Skilled and ambitious, but without a problem worth solving."
+- "They apply to our builder group and join each pair as co-founders with a share of the company, not as hired contractors."
+- "Why they need us: a checked problem from a real expert, plus funding from day one."
+- "Why we chose them: AI lets one builder do what used to take a team (slide 7). We give them a checked problem and a co-founder's share." (The first pass reworded this; the study (Peng et al., 2023) shows speed, not team size, so the "one builder does a team's work" claim is not made on the slide.)
+- "Recent computer science graduates from programs like Stanford and Berkeley, plus engineers from AI companies." (Stanford)
+
+First pass:
+- "Why they need us: a checked problem from a real expert, plus funding from day one, is hard to find alone."
+
+## Slide 11: Value proposition
+
+Second pass (the competitor lines, with their citations; slides 8 and 12 cite the same sources):
+- "Not a self-serve site: You search for a co-founder yourself, as on Y Combinator's free Co-Founder Matching (Y Combinator, n.d.)."
+- "Not a studio that owns the idea: The studio owns the first idea, then hires a founder, as at FreeFlow's Venture Studio (FreeFlow Ventures, n.d.)."
+- "Not a group program: Individuals spend three months finding a co-founder, as at Entrepreneur First (Entrepreneur First, n.d.)."
+- "With Common Ground you get three things:" (now "With Common Ground you get:")
+- "Your idea: The expert brings it, and keeps it."
+- "Our support: Funding and guidance as the company grows."
+
+## Slide 12: Compared with other options
+
+Second pass:
+- Y Combinator: "Members: anyone looking for a co-founder can join."
+- Entrepreneur First, who brings the idea: "Individuals join. No team needed first."
+- Entrepreneur First, who finds the partner: "Entrepreneur First, through its matching process in a three-month program in San Francisco."
+- FreeFlow: "The studio, which owns the first idea." / "The studio hires a lead founder or founding team after a quick test of the idea."
+- Common Ground: "The expert. Maya brings the idea." / "We introduce builders we have tested. Both must say yes." / "Up to $250K in three steps, plus guidance from experienced mentors." / "Our total share reaches 12–18% by the last step."
+- Why it matters: "the expert keeps their idea, the builder gets a real problem and a share, and your firm sees teams that have reached goals."
+
+First pass:
+- FreeFlow's share: "Large share of the company: the studio pays and builds." Cut because S15 gives no percentage. Say "Not stated on its site."
+
+## Slide 13: Key feature 1
+
+Second pass:
+- "Any field works, if the company it becomes is mostly software."
+- Step 2: "We check that customers need it and software can solve it."
+- Step 3: "We check she has the rights to use the research."
+- Step 5: "Both agree, and they start Soilgrowth."
+
+First pass:
+- "Maya applies, passes the screen and clears her university's rights to the idea. Daniel, from our builder group, is introduced. Both say yes."
+- "Nobody is paired without a yes from both. The pair starts a company. Common Ground takes a share."
+- "We introduce the expert to AI builders who applied to our group and passed our checks."
+
+## Slide 14: Key feature 2
+
+Second pass:
+- Story: "Soilgrowth's first working version turns a soil test into advice on raising crop yields in a field. Next, a group of farms tries an early version."
+- Note: "Money here flows from Common Ground to the pair (role 2). Each share is our total at that point, not an addition, and depends on the company, its partners and its stage."
+- Stage names: "Stage 1: Seed (the pair forms and starts building)", "Stage 2: Sprout (real users try it)", "Stage 3: Bloom (first paying customers)".
+
+## Slide 15: Key feature 3
+
+Second pass:
+- "Guide each pair through co-founder disagreements and big early choices: roles, ownership splits, when to change direction."
+- "They are not Common Ground's investors, and they are not your firm."
+- "Experienced mentors: partner VCs and experienced founders."
+
+## Slide 16: Feasibility
+
+Second pass:
+- Role 1: "You invest $2.0M in us. You own a share of Common Ground, not of each company directly."
+- Role 2: "We invest up to $250,000 in each pair, in three steps. Our total share reaches 12–18% by Bloom. Later steps are selective."
+- Role 3: "Strong companies raise more money, and your firm picks first. Partner VCs and angels pick second with their own money, including small stakes under 1%. Our mentors come from this group."
+- "Why it's feasible: there is no new technology to invent. $50,000 first checks limit the risk on any one pair. Our recruiting pipelines and our own networks fill the first group. The full budget is in the appendix (slide 20)."
+- "This first round proves the model with group one. A later, bigger round scales it."
+- Common Ground earns "mostly" from sales to bigger companies: "Common Ground earns when its companies are sold, mostly to bigger companies."
+
+## Slide 17: Why it's worth pursuing
+
+Second pass:
+- **Soil-carbon detail:** "On average, corn and wheat yields are higher in soil with more organic carbon, up to about 2% (Oldfield et al., 2019)." The gains level off near 2%.
+- **Soil-carbon detail, cut in the first pass:** "About two-thirds of that cropland is below 2% (Oldfield et al., 2019)."
+- "About 2.1 billion were moderately or severely short of food (food insecure) (FAO, 2026b)." (645 million faced hunger in 2025; the 2.1 billion figure is the wider measure.)
+- Caveat: "Soilgrowth is one small, illustrative startup. This shows what is at stake, not what it will achieve."
+- The example's reasoning, in full: a company is bought for $50M and Common Ground owns 15%, so $7.5M comes to Common Ground. Your firm gets its $2.0M back first. The remaining $5.5M is split 80% to your firm ($4.4M) and 20% to us ($1.1M). Your firm's total is $6.4M, 3.2x its $2.0M. This is an example, not a forecast, before costs and later investors, and it is not what we expect. The 80/20 split is the common fund split (S59); see deck/after-districts.md.
+
+First pass:
+- "We invested $2.0M in the whole studio." (from the old profit line)
+
+## Slide 18: The ask
+
+Second pass:
+- "Investors can't back Maya on an idea alone. We back her early and help her get ready for them."
+- "AI made developers 55.8% faster (Peng et al., 2023)" is kept; the full evidence line is shortened.
+
+First pass:
+- "Maya had the idea. Daniel had the skills. Neither could start alone. Planted together, funded and coached, they grew Soilgrowth from a first working version to its first paying customers."
+- "Common Ground starts with the expert, finds the AI builder, plants the two together, funds only the pairs that reach their goals, and coaches them through the hard parts."
+- "We only win when it blooms."
+
+## Slide 19: Bibliography
+
+Removed from the slide: Brynjolfsson, E., Chandar, B., & Chen, R. (2026, August 12). *Canaries in the coal mine? Six facts about the recent employment effects of artificial intelligence* [Working paper]. Stanford Digital Economy Lab. https://digitaleconomy.stanford.edu/publication/canaries-in-the-coal-mine/ (No slide cites it now; it is still S4 in research/sources.md. Add it back if a slide cites it again.)
+
+## Slide 20: Appendix
+
+No cuts.

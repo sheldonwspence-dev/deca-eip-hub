@@ -577,3 +577,60 @@ table.cmp td { padding-top: 4px; padding-bottom: 4px; }
 .slide.cover { justify-content: flex-start; padding-top: 84px; }
 .deco.packet:not(.in) { position: absolute; }
 .slide.cover { padding-top: 100px; }
+
+/* ---------- slide 16: the payback line ---------- */
+.flow .payback { font-family: var(--font-display); font-weight: 900; font-size: 28px; line-height: 1.2; color: var(--forest); border-left: 6px solid var(--leaf); padding: 2px 0 2px 18px; }
+
+/* ---------- second pass: fewer words per slide, so the type goes up where the room is ---------- */
+.slide.team .half ul.bullets { font-size: 29px; line-height: 1.3; }
+.slide.team .half .role { font-size: 25px; }
+.slide.team .half h3 { font-size: 40px; }
+.slide.team .footer { font-size: 32px; font-weight: 800; color: var(--forest); }
+.slide.summary .statement { font-size: 36px; line-height: 1.22; color: var(--forest); font-weight: 800; }
+.slide.summary .srow { font-size: 28px; }
+.slide.summary .srow h3 { font-size: 28px; }
+.slide.bigstat .hero .t { font-size: 29px; }
+.slide.bigstat .sideitem { font-size: 26px; }
+.slide.bigstat .story, .slide.statrows .story { font-size: 30px; }
+.slide.statrows .srow > div:last-child { font-size: 27px; }
+.slide.statrows .srow h3 { font-size: 32px; }
+.slide.gap .grow-rows .g { font-size: 26px; }
+.slide.gap .label { font-size: 30px; }
+.slide.gap .evidence { font-size: 25px; }
+.slide.gap .relevance { font-size: 28px; }
+.slide.gap .banner { font-size: 30px; }
+.slide.persona dd { font-size: 24px; }
+.slide.persona .grow li { font-size: 25px; line-height: 1.3; }
+.slide.persona .grow h3 { font-size: 28px; }
+.slide.nots .vp { font-size: 30px; }
+.slide.nots .not { font-size: 25px; }
+.slide.nots .not h3 { font-size: 28px; }
+.slide.nots .three .num3 { font-size: 25px; }
+.slide.nots .three .num3 h3 { font-size: 28px; }
+.slide.table table.cmp td { font-size: 23px; }
+.slide.table .matters { font-size: 26px; }
+.slide.path .step { font-size: 24px; }
+.slide.path .step h3 { font-size: 28px; }
+.slide.path .body > .note { font-size: 25px; }
+.slide.path .solves, .slide.ladder .solves, .slide.coaches .solves { font-size: 25px; }
+.slide.ladder .rung { font-size: 22px; }
+.slide.ladder .rung h3 { font-size: 25px; }
+.slide.ladder .body > .note { font-size: 25px; }
+.slide.coaches .quote { font-size: 32px; }
+.slide.coaches .evidence { font-size: 24px; }
+.slide.coaches .four .col { font-size: 25px; }
+.slide.coaches .four .col h3 { font-size: 28px; }
+.slide.flow .ltext { font-size: 23px; }
+.slide.flow .payback { font-size: 26px; }
+.slide.flow .feasible, .slide.flow .outline { font-size: 25px; }
+.slide.impact .chain .link { font-size: 24px; }
+.slide.impact .profit { flex: 1.6; font-size: 24px; }
+.slide.impact .chain { flex: 2.6; }
+.slide.impact .closer { font-size: 40px; }
+.slide.ask .askbottom ul.bullets { font-size: 24px; }
+.slide.persona .grow li { font-size: 24px; }
+.slide.impact .row { flex-direction: column; gap: 12px; }
+.slide.impact .profit { flex: none; border-left: none; padding-left: 0; border-top: 1px solid var(--line); padding-top: 12px; font-size: 26px; }
+.slide.impact .profit h3 { font-size: 28px; margin-bottom: 4px; }
+.slide.impact .chain { flex: none; }
+.slide.ladder .rung { font-size: 21px; }
