@@ -117,3 +117,8 @@ Format:
 - Asked: Rubric words in the headlines, and strip the patterns that make the deck look AI-generated; keep numbers, sources, images, tags, colors, fonts, stamps, hearts and oval; don't touch deck/backup/.
 - Produced: New headlines for slides 5-17 and section labels back to the section name. Removed headline rules and flourishes, left accent bars, panels, boxes and the tag pill. New art in web/art/ (mini-heart, strike, arrow-hand, arrow-dash, from tools/make_art.py). Layouts varied per slide as listed in STATUS.md. Self-check updated: red text allowed only when bold (slide 5 ask row, slide 12 our row), cream text allowed at 26 px or more inside the oval on slide 18. PDF exported (6.6 MB), 20 pages viewed, self-check passes, no text on art. Fallback .pptx and deck/backup/ untouched.
 - Files: [web/](web/), [tools/make_art.py](tools/make_art.py), [deck/ACSSpartners-district-deck.pdf](deck/ACSSpartners-district-deck.pdf)
+
+### 2026-12-24 — Sheldon — Claude (chat)
+- Asked: Keep the ideas we have and record the SCDC pivot.
+- Produced: deck/scdc-plan.md (growth theme, two-roots-and-flower symbol, one slideshow now and a website later, CLEAN/DIRT/Toddler principles, carried-over and parked ideas). STATUS.md and ADVIK_NOW.md point to it.
+- Files: [deck/scdc-plan.md](deck/scdc-plan.md), [STATUS.md](STATUS.md), [ADVIK_NOW.md](ADVIK_NOW.md)

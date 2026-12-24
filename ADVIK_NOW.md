@@ -1,5 +1,7 @@
 # ADVIK_NOW: Advik's current tasks
 
+> **Dec 24: we are in SCDC prep.** The new direction (growth theme, two roots and a flower) is in [deck/scdc-plan.md](deck/scdc-plan.md). Tasks below are from the district round and are no longer current; new ones coming.
+
 Last updated: 2026-12-06, 2pm, by Sheldon (Claude chat). Full rules: [NORTH_STAR.md](NORTH_STAR.md).
 
 **Deadline: Sun Dec 6, 2026, 11:59pm. Our target is 8pm.**

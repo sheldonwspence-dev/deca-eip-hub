@@ -1,6 +1,6 @@
 # Status
 
-Last updated: 2026-12-06, afternoon, by Claude Code: rubric words in headlines; panels, boxes, accent bars and rules removed (restyle v2)
+Last updated: 2026-12-24 by Sheldon (Claude chat): district round submitted; SCDC prep started, see deck/scdc-plan.md
 
 ## Deadlines
 
@@ -13,7 +13,7 @@ Last updated: 2026-12-06, afternoon, by Claude Code: rubric words in headlines; 
 
 ## Current phase
 
-The website is the deck: [web/](web/), exported to [deck/ACSSpartners-district-deck.pdf](deck/ACSSpartners-district-deck.pdf) (20 pages, checklist all pass). The fallback is [deck/ACSSpartners-district-deck.pptx](deck/ACSSpartners-district-deck.pptx). **Live site: https://deca-eip-hub.vercel.app** (redeploys on each push). The red-and-cream restyle and the founder-role swap are done. Next: Advik's design notes and cold read, the video, and submission. Sunday plan below.
+**SCDC prep.** The district round was submitted Dec 6. New direction for state (growth theme, two roots and a flower, one minimal slideshow first, website later): [deck/scdc-plan.md](deck/scdc-plan.md). The district deck stays as-is in web/ and deck/ for reference.
 
 ## Sunday, Dec 6
 
