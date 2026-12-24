@@ -24,7 +24,7 @@ body { overflow: hidden; }
   position: absolute; top: 30px; right: var(--pad-x); font-size: var(--size-min); font-weight: 700;
   color: var(--heart); border: 2px solid var(--heart); border-radius: 999px; padding: 1px 14px; background: var(--paper);
 }
-.headline { font-family: var(--font-display); font-style: italic; font-weight: var(--display-weight); font-size: var(--size-headline);
+.headline { font-family: var(--font-display); font-weight: var(--display-weight); font-size: var(--size-headline);
   color: var(--accent); line-height: 1.12; margin: 4px 0 2px; max-width: 1060px; }
 .rule { width: 96px; height: 5px; background: var(--accent); border-radius: 3px; margin: 8px 0 20px; flex: none; }
 .flourish { display: block; width: 200px; height: 24px; margin: 8px 0 6px; flex: none; }
@@ -46,16 +46,12 @@ em { font-style: italic; }
 
 /* ---------- art (placed by deck.js; never behind text, checked in ?check) ---------- */
 .deco { position: absolute; pointer-events: none; display: block; }
-.stamp { filter: var(--stamp-shadow); transform: rotate(var(--stamp-tilt)); }
-.stamp.right { transform: rotate(calc(-1 * var(--stamp-tilt))); }
 
 /* ---------- 1 cover ---------- */
 .slide.cover { justify-content: center; }
-.cover .oval-wrap { position: relative; width: 600px; height: 340px; margin-left: -12px; flex: none; }
-.cover .oval-wrap img { position: absolute; inset: 0; width: 100%; height: 100%; }
 .cover .name { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; padding-bottom: 8px;
-  font-family: var(--font-display); font-style: italic; font-weight: var(--display-weight); font-size: 58px; color: var(--paper); }
-.cover .tagline { font-family: var(--font-display); font-style: italic; font-weight: 800; font-size: 36px; color: var(--accent);
+  font-family: var(--font-display); font-weight: var(--display-weight); font-size: 58px; color: var(--paper); }
+.cover .tagline { font-family: var(--font-display); font-weight: 800; font-size: 36px; color: var(--accent);
   margin-top: 14px; max-width: 680px; line-height: 1.15; }
 .cover .line { font-size: var(--size-lead); margin-top: 12px; max-width: 640px; }
 
@@ -70,12 +66,12 @@ em { font-style: italic; }
 /* ---------- 3 table of contents ---------- */
 .toc-list { width: 640px; margin-left: 120px; display: flex; flex-direction: column; gap: 10px; font-size: 28px; }
 .toc-list div { display: flex; justify-content: space-between; border-bottom: 2px dotted var(--rule); padding-bottom: 4px; }
-.toc-list b { font-family: var(--font-display); font-style: italic; color: var(--accent); }
+.toc-list b { font-family: var(--font-display); color: var(--accent); }
 
 /* ---------- 4 team ---------- */
 .team .halves { display: flex; gap: var(--gap); flex: 1; min-height: 0; }
 .team .half { flex: 1; }
-.team .half h3 { font-family: var(--font-display); font-style: italic; font-weight: 800; font-size: 30px; color: var(--accent); }
+.team .half h3 { font-family: var(--font-display); font-weight: 800; font-size: 30px; color: var(--accent); }
 .team .half .role { font-size: var(--size-body); color: var(--heart); font-weight: 700; margin-bottom: 12px; }
 .team .footer { font-size: var(--size-lead); font-weight: 700; max-width: 820px; }
 
@@ -87,14 +83,14 @@ em { font-style: italic; }
 /* ---------- 6 big stat ---------- */
 .bigstat .top { display: flex; gap: 36px; flex: 1; min-height: 0; }
 .bigstat .hero { flex: 1.25; }
-.bigstat .hero .v { font-family: var(--font-display); font-style: italic; font-weight: var(--display-weight); font-size: var(--size-hero); color: var(--accent); line-height: .95; }
+.bigstat .hero .v { font-family: var(--font-display); font-weight: var(--display-weight); font-size: var(--size-hero); color: var(--accent); line-height: .95; }
 .bigstat .hero .t { font-size: var(--size-lead); margin-top: 10px; }
 .bigstat .side { flex: 1; display: flex; flex-direction: column; gap: var(--gap); }
-.bigstat .side .v { font-family: var(--font-display); font-style: italic; font-weight: var(--display-weight); font-size: 46px; color: var(--accent); line-height: 1.05; }
+.bigstat .side .v { font-family: var(--font-display); font-weight: var(--display-weight); font-size: 46px; color: var(--accent); line-height: 1.05; }
 
 /* ---------- 7 stat rows ---------- */
 .statrows .srow { display: grid; grid-template-columns: 200px 1fr; gap: var(--gap); align-items: center; border-bottom: 2px solid var(--rule); padding-bottom: 10px; }
-.statrows .v { font-family: var(--font-display); font-style: italic; font-weight: var(--display-weight); font-size: var(--size-stat); color: var(--accent); line-height: 1; }
+.statrows .v { font-family: var(--font-display); font-weight: var(--display-weight); font-size: var(--size-stat); color: var(--accent); line-height: 1; }
 
 /* ---------- 8 gap ---------- */
 .gap .grow-rows { display: flex; flex-direction: column; gap: 10px; }
@@ -105,7 +101,7 @@ em { font-style: italic; }
 /* ---------- 9-10 persona ---------- */
 .persona .row { flex: 1; min-height: 0; }
 .persona .card { width: 440px; flex: none; }
-.persona .card .pname { font-family: var(--font-display); font-style: italic; font-weight: 800; font-size: 32px; color: var(--accent); margin-bottom: 8px; }
+.persona .card .pname { font-family: var(--font-display); font-weight: 800; font-size: 32px; color: var(--accent); margin-bottom: 8px; }
 .persona dl dt { font-size: var(--size-min); font-weight: 700; color: var(--heart); text-transform: uppercase; letter-spacing: .05em; }
 .persona dl dd { margin-bottom: 8px; }
 .persona .grow { padding-right: 180px; }
@@ -114,7 +110,7 @@ em { font-style: italic; }
 .nots .three { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--gap); }
 .nots .not { border: 2px dashed var(--rule); border-radius: var(--radius); padding: var(--panel-pad); font-size: var(--size-min); background: var(--paper); }
 .nots .not h3 { color: var(--muted); }
-.nots .lead { font-family: var(--font-display); font-style: italic; font-weight: 800; font-size: 28px; color: var(--accent); max-width: 860px; }
+.nots .lead { font-family: var(--font-display); font-weight: 800; font-size: 28px; color: var(--accent); max-width: 860px; }
 .nots .three .panel { font-size: var(--size-min); }
 
 /* ---------- 12 table ---------- */
@@ -128,7 +124,7 @@ table.cmp tr.mine td { background: var(--panel-strong); font-weight: 700; border
 .path .steps { display: grid; grid-template-columns: repeat(5, 1fr); gap: 0; position: relative; }
 .path .step { padding: 0 12px; position: relative; font-size: var(--size-min); }
 .path .dot { width: 54px; height: 54px; border-radius: 50%; background: var(--paper); border: 4px solid var(--accent); color: var(--accent);
-  font-family: var(--font-display); font-style: italic; font-weight: 900; font-size: 30px; display: flex; align-items: center; justify-content: center;
+  font-family: var(--font-display); font-weight: 900; font-size: 30px; display: flex; align-items: center; justify-content: center;
   margin-bottom: 10px; position: relative; z-index: 1; }
 .path .step:not(:last-child)::after { content: ""; position: absolute; top: 25px; left: 66px; right: -12px; height: 4px; background: var(--accent); }
 .path .body > .note, .path .story { max-width: 880px; }
@@ -139,7 +135,7 @@ table.cmp tr.mine td { background: var(--panel-strong); font-weight: 700; border
 .ladder .rung:nth-child(1) { min-height: 58%; }
 .ladder .rung:nth-child(2) { min-height: 79%; }
 .ladder .rung:nth-child(3) { min-height: 100%; }
-.ladder .amt { font-family: var(--font-display); font-style: italic; font-weight: 900; font-size: 42px; color: var(--accent); line-height: 1.1; margin: 4px 0; }
+.ladder .amt { font-family: var(--font-display); font-weight: 900; font-size: 42px; color: var(--accent); line-height: 1.1; margin: 4px 0; }
 .ladder .eq { font-weight: 700; }
 .ladder .test { font-size: var(--size-min); }
 
@@ -152,7 +148,7 @@ table.cmp tr.mine td { background: var(--panel-strong); font-weight: 700; border
 /* ---------- 16 flow ---------- */
 .flow .lanes { display: flex; flex-direction: column; gap: 14px; }
 .flow .lane { display: grid; grid-template-columns: 92px 215px 50px 215px 1fr; align-items: center; gap: 12px; }
-.flow .rtag { font-family: var(--font-display); font-style: italic; font-weight: 900; font-size: 26px; color: var(--accent); }
+.flow .rtag { font-family: var(--font-display); font-weight: 900; font-size: 26px; color: var(--accent); }
 .flow .node { background: var(--panel-strong); border: 2px solid var(--accent); border-radius: var(--radius); padding: 10px 14px; font-weight: 700; text-align: center; font-size: var(--size-min); }
 .flow .node.light { background: var(--paper); border-color: var(--heart); }
 .flow .arrow { height: 4px; background: var(--accent); position: relative; }
@@ -165,12 +161,12 @@ table.cmp tr.mine td { background: var(--panel-strong); font-weight: 700; border
 .impact .chain .panel { font-size: var(--size-min); }
 .impact .chev { align-self: center; justify-self: center; border-left: 18px solid var(--accent); border-top: 14px solid transparent; border-bottom: 14px solid transparent; }
 .impact .profit { flex: 1; font-size: var(--size-min); }
-.impact .closer { font-family: var(--font-display); font-style: italic; font-weight: 900; font-size: 32px; color: var(--accent); }
+.impact .closer { font-family: var(--font-display); font-weight: 900; font-size: 32px; color: var(--accent); }
 
 /* ---------- 18 ask ---------- */
 .ask .story::before { content: ""; }
 .ask .askbox { width: 470px; flex: none; background: var(--panel-strong); border: 3px solid var(--accent); border-radius: var(--radius); padding: 18px 24px; font-size: var(--size-lead); font-weight: 700; }
-.ask .askbox h3 { font-family: var(--font-display); font-style: italic; font-weight: 900; color: var(--accent); font-size: 38px; }
+.ask .askbox h3 { font-family: var(--font-display); font-weight: 900; color: var(--accent); font-size: 38px; }
 
 /* ---------- 19 bibliography (compact, calm, no art) ---------- */
 .slide.bibliography { padding-top: 26px; }
@@ -237,34 +233,26 @@ table.cmp td { padding: 13px 14px; }
 
 /* ---------- added Dec 6: picture stamps ---------- */
 .deco.in { position: static; }
-.stamp { transform: rotate(var(--stamp-tilt)); }
-.stamp.tiltr { transform: rotate(calc(-1 * var(--stamp-tilt))); }
 /* persona slides: the picture floats right and the text wraps around it */
 .persona .grow { padding-right: 0; }
 .persona .grow.wrap ul.bullets { display: block; }
 .persona .grow.wrap ul.bullets li { margin-bottom: 9px; }
-.persona .grow.wrap .stamp.float { float: right; width: 400px; margin: 6px 6px 18px 26px; }
 /* 13 */
 .path .row.lower { align-items: flex-start; gap: 36px; flex: 1; min-height: 0; }
 .path .row.lower .grow { max-width: 640px; display: flex; flex-direction: column; gap: 16px; }
-.path .row.lower .stamp { width: 350px; flex: none; margin: 10px 14px 0 auto; }
 .path .body > .note, .path .story { max-width: none; }
 /* 14: equal cards, a picture on top of each stage */
 .ladder .rungs { align-items: end; }
 .ladder .rung { min-height: 0 !important; border-radius: var(--radius) var(--radius) 0 0; }
-.ladder .rung .stamp { display: block; margin: 4px auto 20px; }
 /* 15 */
 .coaches .row.top { gap: 24px; align-items: center; }
 .coaches .row.top .grow { display: flex; flex-direction: column; gap: 14px; }
-.coaches .row.top .stamp { width: 280px; flex: none; margin: 4px 10px 4px 0; }
 .coaches .evidence, .coaches .story { max-width: none; }
 
 /* 18 */
 .ask .row.three { align-items: center; gap: 28px; flex: 1; min-height: 0; }
-.ask .row.three .stamp { width: 330px; flex: none; margin-left: 6px; }
 .ask .row.three .askbox { width: 410px; padding: 16px 22px; }
 .ask .row.three .askbox h3 { font-size: 34px; }
-.deco[src$="hearts-band.svg"] { opacity: .8; }
 .bigstat .hero .v { margin-top: 36px; }
 
 /* ---------- added Dec 6: rubric lines ---------- */
@@ -289,7 +277,6 @@ table.cmp td { padding: 13px 14px; }
 .gap .banner { font-size: 24px; padding: 14px 22px; }
 .gap .evidence { font-size: 19px; }
 .persona .card { font-size: 20px; }
-.persona .grow.wrap .stamp.float { width: 340px; }
 .persona dl dd { margin-bottom: 5px; }
 .nots .lead { font-size: 28px; }
 .nots .not, .nots .three .panel { font-size: 20px; padding: 12px 18px; }
@@ -306,8 +293,6 @@ table.cmp th { padding: 8px 12px; font-size: 21px; }
 .flow .outline { font-size: 21px; padding: 12px 20px; }
 .flow .rtag { font-size: 26px; }
 .feasible { font-size: 21px; }
-.coaches .row.top .stamp { width: 240px; }
-.ask .row.three .stamp { width: 290px; }
 .ask .row.three .askbox { padding: 12px 20px; }
 .ask .row.three .askbox h3 { font-size: 30px; }
 .summary .srow { padding: 6px 0; }
@@ -324,7 +309,7 @@ table.cmp th { padding: 8px 12px; font-size: 21px; }
 .headline { margin: 4px 0 22px; }
 .headline.long { font-size: 34px; }
 .slide.bibliography .headline { margin: 0 0 8px; }
-.tag { border: none; background: none; padding: 0; top: 36px; font-family: var(--font-display); font-style: italic; font-weight: 800; color: var(--heart); }
+.tag { border: none; background: none; padding: 0; top: 36px; font-family: var(--font-display); font-weight: 800; color: var(--heart); }
 
 /* no accent bars */
 .story, .intro, .coaches .quote, .relevance, .matters, .vp, .evidence, .pitch, .path .story, .coaches .story { border-left: none; padding-left: 0; }
@@ -334,9 +319,9 @@ table.cmp th { padding: 8px 12px; font-size: 21px; }
 .nots .not, .nots .three .panel { padding: 0; }
 
 /* "Their story": a handwritten-style aside */
-.story { font-family: var(--font-display); font-style: italic; font-weight: 800; color: var(--heart); font-size: 25px; line-height: 1.3; }
+.story { font-family: var(--font-display); font-weight: 800; color: var(--heart); font-size: 25px; line-height: 1.3; }
 .story::before { content: none; }
-.story .mh { display: inline-block; width: 24px; height: 22px; background: url(art/mini-heart.svg) no-repeat center / contain; margin-right: 8px; vertical-align: -3px; }
+.story .mh { display: inline-block; width: 24px; height: 22px; background: url(art/mini-sprout.svg) no-repeat center / contain; margin-right: 8px; vertical-align: -3px; }
 .coaches .story, .path .story, .ladder .story { font-size: 24px; }
 
 /* hairline columns */
@@ -348,7 +333,7 @@ table.cmp th { padding: 8px 12px; font-size: 21px; }
 /* 4: founders with a big ampersand */
 .team .halves { display: grid; grid-template-columns: 1fr 120px 1fr; align-items: start; gap: 0; }
 .team .half { padding: 0 8px; }
-.amp { font-family: var(--font-display); font-style: italic; font-weight: 900; font-size: 170px; color: var(--accent); line-height: .85; text-align: center; align-self: center; padding-bottom: 40px; }
+.amp { font-family: var(--font-display); font-weight: 900; font-size: 170px; color: var(--accent); line-height: .85; text-align: center; align-self: center; padding-bottom: 40px; }
 
 /* 5: hairline rows; the ask in red bold */
 .summary .srow { border-top: 2px solid var(--line); }
@@ -370,7 +355,7 @@ table.cmp th { padding: 8px 12px; font-size: 21px; }
 .strike { position: relative; display: inline-block; }
 .strike::after { content: ""; position: absolute; left: -6px; right: -6px; top: 42%; height: 14px; background: url(art/strike.svg) no-repeat center / 100% 100%; }
 .nots .three .num3 { display: grid; grid-template-columns: 54px 1fr; gap: 6px; align-items: start; font-size: 20px; }
-.nots .three .num3 b { font-family: var(--font-display); font-style: italic; font-weight: 900; font-size: 64px; line-height: .9; color: var(--accent); }
+.nots .three .num3 b { font-family: var(--font-display); font-weight: 900; font-size: 64px; line-height: .9; color: var(--accent); }
 .nots .three .num3 h3 { font-size: 23px; }
 .nots .not { font-size: 20px; }
 .nots .not h3 { color: var(--heart); font-size: 24px; }
@@ -382,7 +367,6 @@ table.cmp th { border-bottom: 2px solid var(--line); }
 /* 14: three stamps joined by a dashed path */
 .ladder .rungs { display: grid; grid-template-columns: 1fr 54px 1fr 54px 1fr; align-items: start; gap: 0; flex: none; }
 .ladder .rung { background: none; border: none; padding: 0 6px; min-height: 0 !important; }
-.ladder .rung .stamp { margin: 4px 0 14px; display: block; }
 .dashpath { width: 54px; height: auto; margin-top: 58px; display: block; }
 .ladder .rung .amt { font-size: 38px; }
 
@@ -395,7 +379,7 @@ table.cmp th { border-bottom: 2px solid var(--line); }
 
 /* 17: three big italic words joined by arrows; the profit side behind a hairline */
 .impact .chain { display: grid; grid-template-columns: 1fr 58px 1fr 58px 1fr; align-items: start; }
-.impact .chain .link h3 { font-family: var(--font-display); font-style: italic; font-weight: 900; font-size: 36px; color: var(--accent); line-height: 1.1; margin-bottom: 8px; }
+.impact .chain .link h3 { font-family: var(--font-display); font-weight: 900; font-size: 36px; color: var(--accent); line-height: 1.1; margin-bottom: 8px; }
 .impact .chain .link { font-size: var(--size-min); }
 .impact .chain .harrow { width: 58px; margin-top: 14px; }
 .impact .profit { border-left: 1px solid var(--line); padding-left: 24px; }
@@ -405,14 +389,11 @@ table.cmp th { border-bottom: 2px solid var(--line); }
 .ask .askleft { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 14px; }
 .ask .story.asks { font-size: 23px; }
 .ask .story.asks::before { content: none; }
-.ask .pitch { font-family: var(--font-display); font-style: italic; font-weight: 800; color: var(--accent); font-size: 28px; line-height: 1.25; max-width: none; }
-.oval-ask { position: relative; width: 560px; height: 318px; flex: none; }
-.oval-ask > img { position: absolute; inset: 0; width: 100%; height: 100%; }
+.ask .pitch { font-family: var(--font-display); font-weight: 800; color: var(--accent); font-size: 28px; line-height: 1.25; max-width: none; }
 .asktext { position: absolute; inset: 0; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; padding: 0 74px; color: var(--paper); }
-.asktext h3 { font-family: var(--font-display); font-style: italic; font-weight: 900; font-size: 38px; color: var(--paper); margin: 0 0 4px; }
+.asktext h3 { font-family: var(--font-display); font-weight: 900; font-size: 38px; color: var(--paper); margin: 0 0 4px; }
 .asktext p { font-size: 26px; font-weight: 700; line-height: 1.2; }
 .ask .askbottom { display: flex; gap: 28px; align-items: center; flex: none; }
-.ask .askbottom .stamp { width: 250px; flex: none; margin-left: 4px; }
 .ask .askbottom ul.bullets { font-size: 20px; flex: 1; }
 
 /* 20: appendix table */
@@ -427,7 +408,6 @@ table.money tr.head td { background: none; color: var(--accent); border-top: 3px
 .nots .three > * + * { border-left: 1px solid var(--line); }
 table.cmp td { padding: 6px 12px; }
 .table .body { gap: 8px; }
-.ladder .rung .stamp { width: 216px !important; }
 .dashpath { margin-top: 50px; }
 .coaches .four .col { font-size: 21px; }
 .coaches .four .col h3 { font-size: 25px; }
@@ -440,7 +420,6 @@ table.cmp td { padding: 6px 12px; }
 .impact .chain { flex: 2.4; }
 .path .steps { margin-bottom: -6px; }
 .path .row.lower .grow { gap: 10px; }
-.path .row.lower .stamp { width: 320px; }
 .strike::after { top: 30%; height: 18px; }
 .team .half ul.bullets { font-size: 24px; }
 .team .half h3 { font-size: 34px; }
@@ -453,3 +432,81 @@ table.cmp td { padding: 6px 12px; }
 .impact .chain .link { font-size: 22px; }
 .impact .profit { font-size: 22px; }
 .impact .chain .link h3 { font-size: 34px; }
+
+/* =====================================================================
+   Restyle v3 (Dec 24): the Common Ground growth look. Comes last on purpose
+   and overrides the rules above. Colors come from theme.css.
+   ===================================================================== */
+body.all #hint { display: none; }
+
+/* headings: upright display serif in forest green; labels in root brown */
+.section { color: var(--root); }
+.tag { right: 122px; top: 38px; color: var(--root); font-style: normal; font-family: var(--font); font-weight: 700; font-size: var(--size-min); }
+h3 { color: var(--forest); }
+.solves, .persona dl dt, .team .half .role { color: var(--root); }
+.gap .label, table.cmp th, .nots .not h3, .flow .node.light { color: var(--forest); }
+.num { bottom: 30px; }
+
+/* "Their story": italic, root brown, with a small sprout */
+.story { font-style: italic; color: var(--root); font-weight: 800; }
+.story .mh { background: url(art/mini-sprout.svg) no-repeat center / contain; }
+
+/* big numbers in leaf green (24 px and up); shapes in leaf green */
+.bigstat .hero .v, .bigstat .side .v, .statrows .v, .ladder .amt, .toc-list b, .amp, .nots .three .num3 b { color: var(--leaf); }
+ul.bullets li::before { background: var(--leaf); }
+.path .dot { border-color: var(--leaf); color: var(--forest); }
+.path .step:not(:last-child)::after { background: var(--leaf); }
+.impact .chev { border-left-color: var(--leaf); }
+.impact .chain .link h3 { color: var(--forest); }
+.flow .rtag { color: var(--forest); }
+/* the one bloom-red key number per slide, and the ask row on slide 5 */
+.bigstat .hero .v, .statrows .srow:first-child .v, .ladder .rung:last-child .amt { color: var(--bloom); }
+.summary .srow:last-child, .summary .srow:last-child h3 { color: var(--bloom); }
+.summary .srow:last-child { border-top-color: var(--leaf); }
+/* our row in the comparison table, and appendix totals, in forest */
+table.cmp tr.mine td { color: var(--forest); border-top-color: var(--leaf); border-bottom-color: var(--leaf); }
+table.money tr.head td { color: var(--forest); border-top-color: var(--leaf); border-bottom-color: var(--leaf); }
+.lead, .nots .lead, .pitch, .impact .closer { color: var(--forest); }
+.strike::after { background-image: url(art/strike.svg); }
+.team .half h3, .persona .card .pname { color: var(--forest); }
+
+/* ---------- seed-packet frames for illustrations ---------- */
+.deco.in { position: static; }
+.packet { background: #fffdf6; border: 3px solid var(--forest); border-radius: 3px; padding: 0 10px 8px; box-shadow: var(--packet-shadow); position: relative; }
+.packet .fold { display: block; height: 18px; margin: 0 -10px 8px; position: relative;
+  background: repeating-linear-gradient(90deg, var(--forest) 0 7px, #0f5430 7px 14px);
+  border-bottom: 3px solid var(--leaf); }
+.packet .fold::after { content: ""; position: absolute; right: -3px; bottom: -3px; width: 0; height: 0;
+  border-left: 18px solid var(--leaf); border-top: 18px solid transparent; }
+.packet img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; }
+.packet.tilt { transform: rotate(-1.6deg); }
+.packet.tiltr { transform: rotate(1.6deg); }
+
+/* ---------- 1 cover: logo beside the name ---------- */
+.cover .brand { display: flex; align-items: center; gap: 28px; margin-left: -6px; }
+.cover .logo-big { height: 236px; width: auto; display: block; flex: none; }
+.cover .name { position: static; display: block; font-size: 64px; font-weight: 800; color: var(--forest); line-height: 1.02; padding: 0; }
+.cover .tagline { font-style: normal; color: var(--forest); font-size: 34px; margin-top: 18px; max-width: 700px; font-weight: 800; }
+.cover .line { max-width: 700px; }
+
+/* ---------- corner logo mark (slides 2-20) ---------- */
+.logomark { position: absolute; right: 58px; top: 22px; height: 50px; width: auto; }
+
+/* ---------- root line: a progress bar along the bottom ---------- */
+.roots { position: absolute; left: 0; bottom: 0; height: 26px; display: block; pointer-events: none; }
+
+/* ---------- placements that changed with the packets ---------- */
+.persona .grow.wrap .packet.float { float: right; width: 330px; margin: 6px 6px 14px 26px; }
+.path .row.lower .packet { width: 340px; flex: none; margin: 10px 14px 0 auto; }
+.ladder .rung .packet { width: 172px !important; margin: 2px 0 6px; }
+.ladder .body { gap: 12px; }
+.ladder .stage-icon { display: block; height: 38px; width: 38px; margin: 0 0 2px; }
+.coaches .row.top .packet { width: 262px; flex: none; margin: 4px 10px 4px 0; }
+.ask .askbottom .packet { width: 276px; flex: none; margin-left: 4px; }
+
+/* ---------- 18: the ask on a forest-green leaf ---------- */
+.leaf-ask { position: relative; width: 560px; height: 318px; flex: none; }
+.leaf-ask > img { position: absolute; inset: 0; width: 100%; height: 100%; }
+.leaf-ask .asktext { padding: 24px 56px 24px 64px; color: var(--paper); }
+.asktext h3 { color: var(--paper); font-style: normal; }
+.ask .pitch { color: var(--forest); }

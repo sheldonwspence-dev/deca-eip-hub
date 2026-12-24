@@ -1,58 +1,41 @@
 """
-Turns the illustrations in tools/art-originals/ (gpt1-8.png, 1536 px wide) into
-postage-stamp frames in web/art/ (stamp-<name>.webp): each picture is resized to
-1100 px wide, set in a paper-colored stamp with perforated edges and a thin red
-inner border, and saved as a compressed WebP with transparency.
+Recolors the illustrations in tools/art-originals/ (gpt1-8.png, 1536 px wide,
+red on cream) to forest green on cream and saves them as web/art/pic-<name>.webp.
+The seed-packet frame around each picture is drawn in CSS (deck.css, .packet),
+not baked into the image. Replace this with Advik's growth-1..8.png when they arrive.
 
-Run:  python3 -I tools/make_photos.py   (needs Pillow)
+Run:  python3 -I tools/make_photos.py   (needs Pillow and numpy; originals are not in git)
 The file numbers do not match the order Advik listed them in, so NAMES maps each
 file by what it actually shows (checked by eye on Dec 6).
 """
 from pathlib import Path
-from PIL import Image, ImageDraw
+import numpy as np
+from PIL import Image
 
 SRC = Path(__file__).resolve().parent / "art-originals"
 OUT = Path(__file__).resolve().parent.parent / "web" / "art"
 NAMES = {"pair": 6, "maya": 7, "daniel": 2, "handshake": 4,
          "whiteboard": 1, "farmer": 3, "party": 5, "mentor": 8}
-PAPER, RED = (255, 253, 248), (200, 32, 43)
-PW = 1100        # picture width in the stamp
-M = 46           # paper margin around the picture
-SS = 2           # supersampling for the perforation mask
+W = 900
+# darkness 0 -> cream paper, 0.5 -> leaf green, 1 -> deep forest
+STOPS = [(0.0, (255, 250, 240)), (0.18, (231, 238, 214)), (0.55, (110, 168, 76)), (1.0, (14, 82, 46))]
 
 
-def stamp(src: Path) -> Image.Image:
-    pic = Image.open(src).convert("RGB")
-    ph = round(pic.height * PW / pic.width)
-    pic = pic.resize((PW, ph), Image.LANCZOS)
-    W, H = PW + 2 * M, ph + 2 * M
-    card = Image.new("RGB", (W, H), PAPER)
-    d = ImageDraw.Draw(card)
-    d.rectangle([M - 14, M - 14, W - M + 13, H - M + 13], outline=RED, width=4)
-    card.paste(pic, (M, M))
-    mask = Image.new("L", (W * SS, H * SS), 255)
-    md = ImageDraw.Draw(mask)
-    r = 14 * SS
-    def holes(length, fixed_along_x):
-        n = round(length / 46)
-        step = length / n
-        for i in range(n + 1):
-            p = i * step * SS
-            for edge in (0, 1):
-                e = (0 if edge == 0 else (H if fixed_along_x else W)) * SS
-                x, y = (p, e) if fixed_along_x else (e, p)
-                md.ellipse([x - r, y - r, x + r, y + r], fill=0)
-    holes(W, True)
-    holes(H, False)
-    mask = mask.resize((W, H), Image.LANCZOS)
-    out = card.convert("RGBA")
-    out.putalpha(mask)
-    return out
+def recolor(src: Path) -> Image.Image:
+    im = Image.open(src).convert("RGB")
+    im = im.resize((W, round(im.height * W / im.width)), Image.LANCZOS)
+    a = np.asarray(im).astype(float)
+    lum = 0.2126 * a[..., 0] + 0.7152 * a[..., 1] + 0.0722 * a[..., 2]
+    lo, hi = np.percentile(lum, 1), np.percentile(lum, 97)
+    d = np.clip((hi - lum) / (hi - lo), 0, 1)
+    xs = [s[0] for s in STOPS]
+    out = np.stack([np.interp(d, xs, [s[1][c] for s in STOPS]) for c in range(3)], axis=-1)
+    return Image.fromarray(out.astype("uint8"))
 
 
 if __name__ == "__main__":
     for name, n in NAMES.items():
-        im = stamp(SRC / f"gpt{n}.png")
-        p = OUT / f"stamp-{name}.webp"
-        im.save(p, "WEBP", quality=80, method=6)
+        im = recolor(SRC / f"gpt{n}.png")
+        p = OUT / f"pic-{name}.webp"
+        im.save(p, "WEBP", quality=82, method=6)
         print(p.name, im.size, p.stat().st_size // 1024, "KB")

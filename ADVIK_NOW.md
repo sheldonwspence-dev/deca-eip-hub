@@ -4,6 +4,7 @@
 >
 > - Same business idea, new theme: **growth**. New name: **Common Ground**. We are the gardeners, startups are the plants, VCs are the water and nutrients, and the two founders are two roots that grow into one plant. Every dating element is gone.
 > - **Done Dec 24:** the words are updated for Common Ground (growth theme, plain language, all 20 slides). The look is still red and cream until your art arrives. New PDF: deck/CommonGround-scdc-deck.pdf.
+> - **Design pass done Dec 24:** the deck is now green (forest, leaf, root brown) with the logo, a growing root line, leaf sprigs and seed-packet frames. The old Maya and Daniel art is recolored green as a placeholder. When growth-1.png to growth-8.png are ready, send them in a HUB UPDATE and Claude Code swaps them in. See every version at web/versions.html on the live site.
 > - Final draft due **Jan 11, 11:59pm**. SCDC is **Feb 26–28**.
 >
 > **Your tasks now**

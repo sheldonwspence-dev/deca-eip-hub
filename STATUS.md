@@ -1,6 +1,6 @@
 # Status
 
-Last updated: 2026-12-24 by Sheldon (Claude Code): SCDC content pass done (name Common Ground, growth theme, plain words); design pass next
+Last updated: 2026-12-24 by Sheldon (Claude Code): growth restyle applied (green palette, roots, seed packets); waiting on Advik's art
 
 ## Deadlines
 
@@ -12,6 +12,8 @@ Last updated: 2026-12-24 by Sheldon (Claude Code): SCDC content pass done (name 
 | Unknown | SCDC and ICDC dates. |
 
 ## Current phase
+
+**Dec 24 design pass done:** the red-and-cream dating look is gone. New look: forest/leaf green, root brown, bloom red only for the ask and one key number, upright serif headlines, logo on the cover and as a corner mark, a root line along the bottom that grows from slide 4 to slide 18, leaf sprigs in corners, seed-packet frames, seed/sprout/bloom icons on slide 14, the ask on a green leaf. Illustrations are the old ones recolored to forest green until Advik's growth-1 to growth-8 arrive. Self-check now also tests contrast (4.5:1, 3:1 from 24 px). Version history: web/versions.html (strips in web/versions/, added on every export; skip with NO_VERSION=1). Weakest slides: 17, 8, 16 (see LOG).
 
 **Dec 24 content pass done:** new name (Common Ground), growth theme, plain words on all 20 slides; mapping approved in deck/scdc-plan.md; NORTH_STAR.md updated (Sheldon cleared it). Export: deck/CommonGround-scdc-deck.pdf, self-check passes. Not changed: design (red and cream until Advik's art), fallback .pptx (district version), title-slide date (now Jan 11, 2027). Next: green restyle after Advik's art, cold reads by Jan 7.
 

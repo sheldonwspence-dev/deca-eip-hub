@@ -21,12 +21,12 @@
   const dash = () => `<img class="dashpath" src="art/arrow-dash.svg" alt="" aria-hidden="true">`;
   const notH = (h) => rich(h).replace(/^Not /, '<span class="strike">Not</span> ');
 
-  // in-flow stamp picture (art/stamp-<name>.webp, made by tools/make_photos.py)
-  const stamp = (name, cls, style) => `<img class="deco in stamp ${cls || ""}" src="art/stamp-${name}.webp" alt="" aria-hidden="true"${style ? ` style="${style}"` : ""}>`;
+  // in-flow illustration in a seed-packet frame (art/pic-<name>.webp, made by tools/make_photos.py)
+  const stamp = (name, cls, style) => `<div class="deco in packet ${cls || ""}"${style ? ` style="${style}"` : ""} aria-hidden="true"><i class="fold"></i><img src="art/pic-${name}.webp" alt=""></div>`;
 
   const L = {
     cover: (s) => `
-      <div class="oval-wrap"><img src="art/oval.svg" alt=""><div class="name">${rich(s.name)}</div></div>
+      <div class="brand"><img class="logo-big" src="art/common-ground-logo.png" alt=""><div class="name">${rich(s.name)}</div></div>
       <div class="tagline">${rich(s.tagline)}</div>
       <div class="line">${rich(s.line)}</div>`,
     title: (s) => `
@@ -78,7 +78,7 @@
       <div class="steps">${s.steps.map(([h, t], i) => `<div class="step"><div class="dot">${i + 1}</div><h3>${rich(h)}</h3>${P(t)}</div>`).join("")}</div>
       <div class="row lower"><div class="grow">${P(s.note, "note")}${story(s.story)}${solves(s)}</div>${stamp("handshake", "tiltr")}</div>`,
     ladder: (s) => `
-      <div class="rungs">${s.stages.map((g, i) => `${i ? dash() : ""}<div class="rung">${stamp(["whiteboard", "farmer", "party"][i], i % 2 ? "tiltr" : "", "width:236px")}<h3>${rich(g.name)}</h3><div class="amt">${rich(g.amount)}</div>
+      <div class="rungs">${s.stages.map((g, i) => `${i ? dash() : ""}<div class="rung">${stamp(["whiteboard", "farmer", "party"][i], i % 2 ? "tiltr" : "tilt")}<img class="stage-icon" src="art/icon-${["seed", "sprout", "bloom"][i]}.svg" alt="" aria-hidden="true"><h3>${rich(g.name)}</h3><div class="amt">${rich(g.amount)}</div>
         <div class="test">${rich(g.test)}</div><div class="eq">${rich(g.equity)}</div></div>`).join("")}</div>
       ${P(s.note, "note")}${story(s.story)}${solves(s)}`,
     coaches: (s) => `
@@ -102,7 +102,7 @@
       <div class="askrow">
         <div class="askleft"><div class="story asks">${rich(s.story)}</div>
           ${s.pitch ? `<div class="pitch">${rich(s.pitch)}</div>` : ""}</div>
-        <div class="oval-ask"><img src="art/oval.svg" alt="" aria-hidden="true"><div class="asktext"><h3>Our ask</h3>${P(s.ask)}</div></div>
+        <div class="leaf-ask"><img src="art/leaf-ask.svg" alt="" aria-hidden="true"><div class="asktext"><h3>Our ask</h3>${P(s.ask)}</div></div>
       </div>
       <div class="askbottom">${stamp("party", "")}${bullets(s.bullets)}</div>`,
     bibliography: (s) => `<div class="bib">${s.entries.map((e) => P(e)).join("")}</div>`,
@@ -112,29 +112,35 @@
   };
 
   // ---------- artwork (original SVGs in art/, made by tools/make_art.py) ----------
-  // Loud slides get hearts in the margins plus stamps, the oval or the flourish.
-  // Calm slides get at most one small corner flourish. The bibliography gets none.
-  const LOUD = [1, 4, 9, 10, 11, 13, 14, 15, 18];
+  // Sprigs sit in empty corners, never behind text. Slides 2-20 carry the small logo mark.
+  // From slide 4 on, a root line along the bottom grows longer: short on slide 4, full width from slide 18.
   const img = (file, style, cls) => `<img class="deco${cls ? " " + cls : ""}" src="art/${file}" alt="" aria-hidden="true" style="${style}">`;
-  const band = img("hearts-band.svg", "left:0;top:0;width:1280px");
-  const margins = img("hearts-strip.svg", "left:9px;top:190px;width:44px") + img("hearts-strip.svg", "right:9px;top:320px;width:44px;transform:scaleX(-1)");
-  const botband = img("hearts-band.svg", "left:64px;bottom:8px;width:1090px");
-  const ART = {
-    1: img("stamp-pair.webp", "left:742px;top:150px;width:480px", "stamp tiltr") + img("hearts-a.svg", "right:70px;top:36px;width:170px") +
-       img("hearts-b.svg", "left:780px;bottom:46px;width:130px") + img("heart-loop.svg", "left:640px;top:84px;width:200px"),
-    4: img("heart-loop.svg", "right:110px;bottom:6px;width:170px"),
-    11: img("hearts-b.svg", "right:70px;top:28px;width:100px")
+  const SPRIGS = {
+    1: img("sprig-a.svg", "right:56px;top:34px;width:210px") + `<div class="deco packet tiltr" style="left:836px;top:404px;width:370px" aria-hidden="true"><i class="fold"></i><img src="art/pic-pair.webp" alt=""></div>`,
+    2: img("sprig-a.svg", "left:64px;top:40px;width:190px;transform:scaleX(-1)") + img("sprig-b.svg", "right:70px;bottom:76px;width:140px"),
+    3: img("sprig-b.svg", "left:56px;bottom:74px;width:108px"),
+    4: img("sprig-b.svg", "right:60px;bottom:78px;width:130px"),
+    20: img("sprig-b.svg", "right:80px;bottom:70px;width:96px")
   };
-  // Calm slides: a few hearts or a soft band in an empty corner, never behind text.
-  // Stamps with Maya or Daniel go only where the "Illustrative example" tag already is.
-  const CALM = {
-    2: img("hearts-a.svg", "right:70px;top:36px;width:170px") + img("hearts-b.svg", "left:70px;bottom:60px;width:130px"),
-    3: img("hearts-a.svg", "right:70px;top:36px;width:170px") + img("hearts-b.svg", "right:80px;bottom:60px;width:130px"),
-    5: botband,
-    7: botband,
-    20: botband + img("hearts-b.svg", "right:90px;top:585px;width:140px") + img("heart-loop.svg", "left:64px;top:600px;width:240px")
+  const roots = (n) => {
+    if (n < 4) return "";
+    const W = n >= 18 ? 1280 : Math.round(150 + (n - 4) / 14 * 1130);
+    const rnd = (k) => { const x = Math.sin(k * 127.1) * 43758.5453; return x - Math.floor(x); };
+    let d = "M0,18", x = 0, k = 1, side = "";
+    while (x < W - 30) {
+      const nx = Math.min(x + 40, W - 18), y = 17 + (rnd(k) - .5) * 4;
+      d += ` Q${x + 20},${y + (rnd(k + 9) - .5) * 6} ${nx},${y}`;
+      if (k % 2 === 0 && nx < W - 60) {                      // a small side root
+        const dy = 6 + rnd(k + 3) * 5, dx = 14 + rnd(k + 5) * 10;
+        side += `<path d="M${nx},${y} q${dx / 2},${dy / 2} ${dx},${dy}" fill="none" stroke="#84522f" stroke-width="1.8" stroke-linecap="round"/>`;
+      }
+      x = nx; k++;
+    }
+    const e = W - 18;                                          // the growing tip: a tiny sprout
+    const sprout = `<path d="M${e},17 q4,-6 3,-13 q-9,3 -3,13 z" fill="#649c40"/><path d="M${e},17 q-4,-5 -12,-6 q3,9 12,6 z" fill="#126438"/>`;
+    return `<svg class="deco roots" width="${W}" height="26" viewBox="0 0 ${W} 26" aria-hidden="true"><path d="${d}" fill="none" stroke="#84522f" stroke-width="3" stroke-linecap="round"/>${side}${sprout}</svg>`;
   };
-  const artFor = (n) => LOUD.includes(n) ? band + margins + (ART[n] || "") : (CALM[n] || "");
+  const artFor = (n) => (SPRIGS[n] || "") + (n > 1 ? img("logo-mark.png", "", "logomark") : "") + roots(n);
 
   D.slides.forEach((sl, i) => { if (sl.type === "persona") sl.stamp = i === 8 ? "maya" : "daniel"; });
 
@@ -191,7 +197,7 @@
       sl.querySelectorAll("*").forEach((el) => {
         const b = el.getBoundingClientRect();
         if (!b.width && !b.height) return;
-        if (b.bottom > r.bottom - 6 + 0.5 || b.right > r.right + 0.5 || b.left < r.left - 0.5 || b.top < r.top - 0.5) {
+        if ((b.bottom > r.bottom - 6 + 0.5 && !el.closest(".roots")) || b.right > r.right + 0.5 || b.left < r.left - 0.5 || b.top < r.top - 0.5) {
           problems.push(`slide ${i + 1}: <${el.tagName.toLowerCase()} class="${el.className}"> extends past the slide`);
         }
         if (el.scrollHeight > el.clientHeight + 1 && getComputedStyle(el).overflow !== "visible") {
@@ -212,24 +218,41 @@
         }
       });
     });
-    // artwork must not sit behind text; color rules from theme.css
-    const rgb = (v) => getComputedStyle(document.documentElement).getPropertyValue(v).trim().toLowerCase();
-    const hex2rgb = (h) => { const x = parseInt(h.slice(1), 16); return `rgb(${x >> 16}, ${(x >> 8) & 255}, ${x & 255})`; };
-    const RED = hex2rgb(rgb("--red")), CREAM = hex2rgb(rgb("--cream"));
+    // artwork must not sit behind text; every text color must have enough contrast; bloom red only where allowed
+    const css = (v) => getComputedStyle(document.documentElement).getPropertyValue(v).trim().toLowerCase();
+    const num = (c) => (c.match(/[\d.]+/g) || [0, 0, 0, 1]).map(Number);
+    const lin = (v) => ((v /= 255) <= 0.03928 ? v / 12.92 : Math.pow((v + 0.055) / 1.055, 2.4));
+    const lum = ([r, g, b]) => 0.2126 * lin(r) + 0.7152 * lin(g) + 0.0722 * lin(b);
+    const ratio = (a, b) => { const x = lum(a), y = lum(b); return (Math.max(x, y) + 0.05) / (Math.min(x, y) + 0.05); };
+    const hex = (h) => [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16));
+    const PAPER = hex(css("--paper")), FOREST = hex(css("--forest")), BLOOM = hex(css("--bloom")), LEAF = hex(css("--leaf"));
+    const same = (a, b) => a[0] === b[0] && a[1] === b[1] && a[2] === b[2];
+    const bgOf = (el) => {
+      if (el.closest(".asktext")) return FOREST;                  // the ask sits on the green leaf
+      for (let e = el; e; e = e.parentElement) {
+        const c = num(getComputedStyle(e).backgroundColor);
+        if (c.length > 3 && c[3] === 0) continue;
+        if (c[0] || c[1] || c[2] || c[3] === undefined || c[3] > 0) return c.slice(0, 3);
+      }
+      return PAPER;
+    };
+    const BLOOM_OK = ".slide.summary .srow:last-child, .slide.summary .srow:last-child *, .bigstat .hero .v, .statrows .srow:first-child .v, .ladder .rung:last-child .amt";
     slides.forEach((sl, i) => {
       const decos = [...sl.querySelectorAll(".deco, .flourish")].map((d) => d.getBoundingClientRect());
       const walker = document.createTreeWalker(sl, NodeFilter.SHOW_TEXT);
       let t;
       while ((t = walker.nextNode())) {
         if (!t.textContent.trim()) continue;
-        const el = t.parentElement;
-        const cs = getComputedStyle(el), px = parseFloat(cs.fontSize);
-        if (cs.color === RED && px < 26 && parseInt(cs.fontWeight, 10) < 600 && !el.closest(".section")) problems.push(`slide ${i + 1}: red body text "${t.textContent.trim().slice(0, 30)}"`);
-        if (cs.color === CREAM && px < 36 && !(el.closest(".oval-ask") && px >= 26)) problems.push(`slide ${i + 1}: cream text under headline size "${t.textContent.trim().slice(0, 30)}"`);
+        const el = t.parentElement, cs = getComputedStyle(el), px = parseFloat(cs.fontSize);
+        const fg = num(cs.color).slice(0, 3), need = px >= 24 ? 3 : 4.5, r = ratio(fg, bgOf(el));
+        const label = t.textContent.trim().slice(0, 30);
+        if (r < need) problems.push(`slide ${i + 1}: contrast ${r.toFixed(2)}:1 (needs ${need}:1) "${label}"`);
+        if (same(fg, LEAF) && px < 24) problems.push(`slide ${i + 1}: leaf green under 24px "${label}"`);
+        if (same(fg, BLOOM) && !el.matches(BLOOM_OK)) problems.push(`slide ${i + 1}: bloom red where it is not allowed "${label}"`);
         const rg = document.createRange(); rg.selectNodeContents(t);
         for (const b of rg.getClientRects()) for (const d of decos) {
           if (b.left < d.right && b.right > d.left && b.top < d.bottom && b.bottom > d.top) {
-            problems.push(`slide ${i + 1}: artwork overlaps text "${t.textContent.trim().slice(0, 30)}"`); break;
+            problems.push(`slide ${i + 1}: artwork overlaps text "${label}"`); break;
           }
         }
       }

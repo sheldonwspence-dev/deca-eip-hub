@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Deck versions — Common Ground</title>
+  <link rel="stylesheet" href="theme.css">
+  <style>
+    /* Internal page: not linked from the deck and not part of the PDF. */
+    body { background: var(--cream); color: var(--ink); font-family: var(--font); margin: 0; overflow: auto; }
+    main { max-width: 1320px; margin: 0 auto; padding: 36px 28px 64px; }
+    h1 { font-family: var(--font-display); font-weight: 800; color: var(--forest); font-size: 40px; margin: 0 0 6px; }
+    .sub { color: var(--muted); margin: 0 0 28px; font-size: 18px; }
+    article { margin: 0 0 34px; padding-top: 14px; border-top: 2px solid var(--line); }
+    h2 { font-size: 22px; margin: 0; color: var(--forest); }
+    .when { color: var(--root); font-weight: 700; font-size: 16px; letter-spacing: .04em; text-transform: uppercase; }
+    .msg { color: var(--muted); font-size: 17px; margin: 4px 0 10px; }
+    img { display: block; width: 100%; height: auto; border: 1px solid var(--line); background: #fff; }
+    a { color: var(--forest); }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Deck versions</h1>
+  <p class="sub">Newest first. Each strip shows all 20 slides as they looked at that export. <a href="index.html">Back to the deck</a></p>
+  <div id="list">Loading…</div>
+</main>
+<script>
+  (async () => {
+    const list = document.getElementById("list");
+    try {
+      const res = await fetch("versions/index.json", { cache: "no-store" });
+      const items = (await res.json()).slice().sort((a, b) => new Date(b.date) - new Date(a.date));
+      const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+      const fmt = (d) => new Date(d).toLocaleString("en-US", { dateStyle: "medium", timeStyle: "short" });
+      list.innerHTML = items.map((v) => `
+        <article>
+          <div class="when">${esc(fmt(v.date))}</div>
+          <h2>${esc(v.label || "Export")}</h2>
+          <p class="msg">Latest commit: ${esc(v.message || "")}</p>
+          <a href="versions/${encodeURIComponent(v.file)}"><img src="versions/${encodeURIComponent(v.file)}" alt="All ${v.slides} slides, ${esc(fmt(v.date))}"></a>
+        </article>`).join("") || "No versions yet.";
+    } catch (e) {
+      list.textContent = "Could not load versions/index.json. Open this page from the live site or a local web server, not as a file.";
+    }
+  })();
+</script>
+</body>
+</html>

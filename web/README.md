@@ -38,3 +38,7 @@ This writes `deck/CommonGround-scdc-deck.pdf`, one slide per page at 13.333 × 7
 ## Vercel
 
 In the Vercel project settings, set **Root Directory** to `web`. Leave Framework Preset as "Other" and leave the build command empty. There's nothing to build. The `tools/` folder sits outside `web/`, so Vercel never sees its `package.json`.
+
+## Versions page
+
+Every successful `npm run export-pdf` also saves a small contact sheet of all 20 slides to `web/versions/` and adds a line to `web/versions/index.json` (date, latest commit message). `web/versions.html` lists them newest first. It is not linked from the deck and not in the PDF. Set `NO_VERSION=1` to skip it, and `node versions.mjs --seed <git-ref> "label"` (in `tools/`) to add an older state from git.

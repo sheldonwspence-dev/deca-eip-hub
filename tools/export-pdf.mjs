@@ -9,10 +9,13 @@
 // 2. Runs the deck's built-in overflow check (?check) and stops if anything is cut off.
 // 3. Prints the PDF using the site's print stylesheet (one slide per page).
 // 4. Optionally saves a PNG of every slide to [png-dir] for a visual check.
+// 5. Adds a small contact sheet of all slides to web/versions/ (see versions.mjs; NO_VERSION=1 skips it).
 import { chromium } from "playwright";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import path from "node:path";
 import fs from "node:fs";
+import { execFileSync } from "node:child_process";
+import { saveVersion } from "./versions.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const site = pathToFileURL(path.join(root, "web", "index.html")).href;
@@ -59,6 +62,11 @@ if (pngDir) {
     await page.locator(`#s${i}`).screenshot({ path: path.join(pngDir, `slide-${String(i).padStart(2, "0")}.png`) });
   }
   console.log(`Saved ${n} PNGs to ${pngDir}`);
+}
+// 5. Versions page: a small contact sheet of all slides in web/versions/ (skip with NO_VERSION=1)
+if (!report.problems.length && !outside.length && !process.env.NO_VERSION) {
+  const message = execFileSync("git", ["log", "-1", "--format=%s"], { cwd: root, encoding: "utf8" }).trim();
+  await saveVersion(browser, site, { label: "Export", message });
 }
 await browser.close();
 process.exit(report.problems.length || outside.length ? 1 : 0);
