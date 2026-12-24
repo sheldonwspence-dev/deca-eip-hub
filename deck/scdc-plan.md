@@ -91,3 +91,7 @@ Growth look applied from the locked palette (theme.css, deck.css, deck.js, tools
 ## Red removed, weak slides fixed (Dec 24)
 
 No red in the deck. Slide 8, 16 and 17 got garden drawings and icons (tools/make_art.py). The root line along the bottom is thicker and darker.
+
+## Proposed, not approved (Dec 24): plain words, garden pictures
+
+From Advik's toddler test. The garden stays in the name, logo, drawings and stage names (Seed, Sprout, Bloom). The words explain the business directly, so trellis, transplanting, greenhouse, scattering seeds, nutrients and "planting" people go. This would replace part of the theme mapping above. Sheldon approves it by running [prompts/2026-12-24-plain-language-pass.md](../prompts/2026-12-24-plain-language-pass.md).

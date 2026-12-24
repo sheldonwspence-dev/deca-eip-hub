@@ -46,3 +46,21 @@ These are for the live presentation, not the district PDF.
   - a calculator for the ask: move the number of pairs and watch the $2.0M change;
   - the three roles of money drawn as an animated flow.
   Everything must run from the laptop with no internet, and the print version must stay 20 static slides.
+
+## What does your firm get for $2.0M? (open, Dec 24)
+
+The deck gives Common Ground's share of each company but not your firm's share of Common Ground. A judge playing a VC is likely to ask. It also changes whether our own example works.
+
+Slide 17's example: one company sells for $50M, Common Ground owns 15%, so Common Ground receives $7.5M (before costs, taxes and later investors). What your firm would receive from that sale:
+
+| If your firm gets | It receives | Against $2.0M invested |
+|---|---|---|
+| 20% of Common Ground | $1.5M | Loses $0.5M on this sale alone |
+| 26.7% | $2.0M | Breaks even |
+| 30% | $2.25M | Slight gain |
+| Paid back first, then 20% of the rest | $3.1M | 1.55x |
+| Paid back first, then 50% of the rest | $4.75M | 2.4x |
+
+These percentages are examples for the discussion, not decisions. They leave out first pick, which is a separate investment with its own return. Sheldon and Advik decide; an adult with investing experience should check the terms.
+
+Other questions from Advik's toddler test that the deck doesn't answer: how we judge fit, why 10 pairs become 6 and then 4, why mentors who don't invest would help, whether experts want to start companies, what happens when a company fails, and how long until Common Ground earns money.

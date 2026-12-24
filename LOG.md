@@ -157,3 +157,13 @@ Format:
 - Asked: Remove every trace of red; fix the weakest slides (8, 16, 17); make the root line readable.
 - Produced: removed --bloom from theme.css, deck.css and the self-check; the ask row and hero numbers are bold forest green; no red or pink in the SVGs, recolored illustrations, logo files (left as they were) or the PDF (pixel scan, 0 pixels). New SVGs in tools/make_art.py: draw-seeds, draw-greenhouse, draw-transplant, draw-roots-sprout (slide 8), icon-tank, icon-can, icon-food (slide 16), icon-harvest (slide 17). Slide 17 chain enlarged with the closing line under it. Root line stroke 3 to 5.5 px, color #6a4024. No wording changes.
 - Files: [web/deck.css](web/deck.css), [web/deck.js](web/deck.js), [tools/make_art.py](tools/make_art.py), [deck/CommonGround-scdc-deck.pdf](deck/CommonGround-scdc-deck.pdf)
+
+### 2026-12-24 — Advik — ChatGPT (relayed by Sheldon)
+- Asked: Toddler test of the Common Ground deck.
+- Produced: All 20 slides reviewed: plainer wording, a verdict on each garden metaphor, and 15 questions a new reader would still ask. Highest priority: slides 5, 7, 11, 12, 16, 17. A simulated read, not a real reader. Nothing applied to the deck.
+- Files: [outputs/advik/2026-12-24-toddler-test.md](outputs/advik/2026-12-24-toddler-test.md)
+
+### 2026-12-24 — Sheldon — Claude (chat)
+- Asked: Review the no-red deck and Advik's toddler test; keep the hub current.
+- Produced: Saved the toddler test. Wrote the plain-language prompt (not run; waiting for Sheldon). Brought STATUS.md deadlines and tasks up to date and rewrote ADVIK_NOW.md with three current tasks. Added the "what does your firm get for $2.0M" math to deck/after-districts.md. No deck changes.
+- Files: [prompts/2026-12-24-plain-language-pass.md](prompts/2026-12-24-plain-language-pass.md), [STATUS.md](STATUS.md), [ADVIK_NOW.md](ADVIK_NOW.md), [deck/scdc-plan.md](deck/scdc-plan.md), [deck/after-districts.md](deck/after-districts.md)

@@ -1,17 +1,22 @@
 # Status
 
-Last updated: 2026-12-24, 1pm, by Sheldon (Claude chat): final all-green logo swapped in; red cut from the palette
+Last updated: 2026-12-24, by Sheldon (Claude chat): toddler test saved; deadlines and tasks brought up to date
 
 ## Deadlines
 
 | When | What |
 |---|---|
-| **Sun Dec 6, 2026, 11:59pm** (our target: **8pm**) | Slide deck and 3-5 minute video due. This is the whole district round. One person submits (Sheldon). |
-| By Dec 18, 2026 | State (SCDC) qualifiers posted. |
-| Mid-January 2027 | Final draft due if we qualify. |
-| Unknown | SCDC and ICDC dates. |
+| Sun Dec 6, 2026 | District round. **Submitted.** |
+| Dec 27 | Plain-language pass done |
+| Jan 3, 2027 | New art in, design pass |
+| Jan 7 | Cold reads done, including one adult who doesn't know the idea |
+| Jan 10 | Submit (our target) |
+| **Sun Jan 11, 2027, 11:59pm** | **SCDC final draft due** |
+| **Feb 26-28, 2027** | **SCDC** |
 
 ## Current phase
+
+**Dec 24, latest: Advik's toddler test is in** ([outputs/advik/2026-12-24-toddler-test.md](outputs/advik/2026-12-24-toddler-test.md)). Main point: the garden wording gets in the way of the business. Proposed, waiting for Sheldon's OK: pictures carry the garden, words stay plain. The prompt that would apply it is [prompts/2026-12-24-plain-language-pass.md](prompts/2026-12-24-plain-language-pass.md) (not run). Nothing in the deck has changed yet.
 
 **Dec 24 red removed and weak slides fixed:** no red anywhere in the deck (the --bloom color is gone; the ask and the key numbers are bold forest green; strike is root brown; PDF pixel scan finds no red or pink). Slide 8 has seed, greenhouse and transplant drawings plus a two-roots-one-sprout drawing by the banner; slide 16 has a water tank, watering can and plant-food bag; slide 17's chain is bigger with seed, sprout and harvest icons and the closing line right under it; the root line is thicker and darker. Old strips in web/versions/ still show the red looks on purpose (history).
 
@@ -21,29 +26,9 @@ Last updated: 2026-12-24, 1pm, by Sheldon (Claude chat): final all-green logo sw
 
 **SCDC prep.** The district round was submitted Dec 6. New direction for state (growth theme, two roots and a flower, one minimal slideshow first, website later): [deck/scdc-plan.md](deck/scdc-plan.md). The district deck stays as-is in web/ and deck/ for reference.
 
-## Sunday, Dec 6
-
-| Time | What | Who |
-|---|---|---|
-| Morning | Cold read of the PDF; apply fixes and design notes | Advik reads, Sheldon applies |
-| 1pm | Record the video (4 minutes, no slides, professional dress) | Both |
-| By 6pm | Final checklist run on the PDF | Sheldon |
-| By 8pm | Submit deck and video (one person submits) | Sheldon |
-
 ## Advik's tasks
 
-Updated Sunday 2pm, after his HUB UPDATE.
-
-1. **Design notes and cold read, from the PDF.** ChatGPT couldn't open the live site, so upload [deck/ACSSpartners-district-deck.pdf](deck/ACSSpartners-district-deck.pdf) (district version, tag `district-final`) to ChatGPT instead (download it from GitHub). Send one HUB UPDATE with: up to 10 design notes by slide number, and every typo, confusing line or unfinished-looking spot by slide number.
-2. **Record the video with Sheldon.** Run-of-show is in his update; Sheldon is merging it into fewer, longer turns.
-
-**Done by Advik:** slide 4 lines proposed (Sheldon to apply), run-of-show drafted, recording setup recommended.
-
-**Moved to Sheldon:** the submission form check. The form link is in the Canvas announcement, which ChatGPT can't see.
-
-**After districts (state prep, not now)**
-- Quotes for S56 (Carta) and S57 (WilmerHale), which couldn't be opened, or we drop them.
-- First and second pick in detail, incentives for coaches who aren't investors, and compatibility criteria (see [deck/after-districts.md](deck/after-districts.md)).
+See [ADVIK_NOW.md](ADVIK_NOW.md). In short: (1) the eight growth drawings, by Jan 3; (2) research on whether experts want to start companies; (3) a proposal for how we judge that two people fit.
 
 ## Done
 
@@ -78,23 +63,18 @@ Updated Sunday 2pm, after his HUB UPDATE.
 
 | Task | Owner | Notes |
 |---|---|---|
-| Advik's tasks 1–5 (form, slide 4 lines, run-of-show, design notes, cold read) | Advik | See "Advik's tasks" above and ADVIK_NOW.md. |
-| Record video | Both | 1pm Sunday. |
-
-## Next up
-
-**Sheldon (Claude Code)**
-- Apply Advik's design notes and cold-read fixes
-- Final checklist on the PDF
-- Submit by 8pm Sunday
-
-**Advik (ChatGPT)**
-- See "Advik's tasks" above
-
-**Together**
-- Record the video at 1pm Sunday
+| Approve or change the plain-words proposal, then run the prompt | Sheldon | By Dec 27 |
+| Growth drawings 1-8 | Advik | By Jan 3 |
+| What your firm gets for $2.0M | Both | See Open decisions |
+| Ask Mr. Goodman whether the Jan 11 file is judged on its own | Sheldon | Decides how much text stays |
 
 ## Open decisions
+
+- [ ] **What the judge's firm gets for its $2.0M** (share of Common Ground, and whether it is paid back first). The deck doesn't say. Math in [deck/after-districts.md](deck/after-districts.md).
+- [ ] **Plain words, garden pictures** (Advik's toddler test). Waiting for Sheldon.
+- [ ] How we judge that an expert and a builder fit.
+- [ ] Why 10 pairs become 6 and then 4.
+- [ ] What mentors who don't invest get; what happens when a company fails; how long until Common Ground earns money.
 
 - [x] Final studio name: Common Ground (Sheldon, 2026-12-24). Replaces the ACSSpartners placeholder.
 
