@@ -2,6 +2,19 @@
 
 Status: READY, not run. Updated Dec 24: **slides only.** Sheldon has paused the website, so do not build, link to or mention a live page. The first version of the page is parked in parked/how/; leave it alone.
 
+## 0. If you already built the older version (website included)
+
+Sheldon chose the slides-only version. In this order:
+
+1. Throw away your local changes to web/how/index.html, tools/test-how.mjs, its hook in tools/export-pdf.mjs, and any color tokens that only the page used. Keep all your slide work, the transparent pictures and tools/make_transparent.mjs.
+2. Commit the slide work locally, then pull. The page is now in parked/how/; leave it alone.
+3. Slide 13: use the closing line below, with no link and no Enter shortcut.
+4. Slide 18: measure the gap between the closing line and the flower. It must be at least 40px.
+5. Finish the hub files you had not updated, and save old slide lines to deck/speaker-notes.md.
+6. Add the investor terms to NORTH_STAR.md (Sheldon cleared this by running this step): "Your firm gets its $2.0M back first. After that, profit is split 80% to your firm and 20% to Common Ground. Agreed by Sheldon and Advik, 2026-12-24." Then remove it from "Proposed north-star changes" in STATUS.md.
+
+Don't add Advik's new drawings yet. They go in together once all seven are here, so the deck never mixes two styles.
+
 **What it is:** slide 13 becomes one clear "How it works" slide. It holds the place where the website demo will go later, and it must look finished and make sense with no website, because this deck gets submitted.
 
 **Why slide 13:** the deck is at the 20-slide limit. Slide 13 already showed most of these steps, so this replaces it. "Key feature 1" stays in the sentence under the headline.

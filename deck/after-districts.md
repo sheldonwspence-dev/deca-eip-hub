@@ -47,7 +47,7 @@ These are for the live presentation, not the district PDF.
   - the three roles of money drawn as an animated flow.
   Everything must run from the laptop with no internet, and the print version must stay 20 static slides.
 
-## What does your firm get for $2.0M? (Dec 24: paid back first, then a split; split still open)
+## What does your firm get for $2.0M? (settled Dec 24: paid back first, then 80/20)
 
 The deck gives Common Ground's share of each company but not your firm's share of Common Ground. A judge playing a VC is likely to ask. It also changes whether our own example works.
 

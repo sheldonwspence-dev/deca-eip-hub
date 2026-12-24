@@ -8,23 +8,28 @@ Last updated: 2026-12-24, by Sheldon (Claude chat). Full plan: [deck/scdc-plan.m
 
 ## Your tasks
 
-Your research, your five fit checks and growth-1.png are in the repo now ([outputs/advik/](outputs/advik/)). Your five checks become the "Pair" step on slide 13. **This repo's deck is the only deck;** please don't edit or export your own copy.
+**Done, thank you:** growth-1 and growth-2 are approved and in the repo ([growth-1.png](outputs/advik/growth-1.png), [growth-2.png](outputs/advik/growth-2.png)). Your yes to 80/20 is recorded, so the split is settled. Your research and five fit checks are in [outputs/advik/](outputs/advik/); the checks are the "Pair" step on slide 13.
 
-1. **growth-1.png is the reference for the set, with four fixes.** The skin tones stay: Maya and Daniel now look like real people. Change only this:
-   - Daniel's hair: the same very dark green as Maya's (#264123), not bright green.
-   - All the greens: match forest #126438 and leaf #649c40. His sweater is now #2f6d2e, which looks yellow next to the deck.
-   - Maya's skin and the pot: less orange, closer to root brown #84522f mixed with cream.
-   - Background: fully transparent (PNG), including the gaps between the figures.
-2. **Then draw six more to match, by Jan 3.** Same faces, same line weight, transparent background, no frame, no text, no red, nothing romantic. Few details, readable from across a room.
-   - growth-2: Maya in the field
-   - growth-3: Daniel at his laptop
-   - growth-5: the pair at a whiteboard
-   - growth-6: a farmer testing on a phone, with the pair
-   - growth-7: celebrating by a tall crop
-   - growth-8: a mentor at a table with the pair
+**This repo's deck is the only deck.** Please don't edit or export your own copy.
 
-   (growth-4, the handshake, is dropped.) Send growth-1 and growth-2 together first, so we can check they match before you do the rest.
-3. **Answer one question: is 80/20 a yes?** Your firm (the judge) gets its $2.0M back first, then 80% of the profit goes to your firm and 20% to us. This answers the open question in your last update; we need your yes or your counteroffer.
+1. **Draw the last five, matching growth-1 and growth-2.** By Jan 3; sooner is better, because all seven go into the deck together.
+
+   | File | Scene | Where it goes |
+   |---|---|---|
+   | growth-3.png | Daniel at his laptop, facing left | Large, on the right of slide 10 |
+   | growth-5.png | Maya and Daniel at a whiteboard | One of three across slide 14 |
+   | growth-6.png | A farmer testing on a phone, with the pair | One of three across slide 14 |
+   | growth-7.png | The three of them celebrating by a tall crop | One of three across slide 14 |
+   | growth-8.png | A mentor at a table with the pair | Large, on the left of slide 15 |
+
+   Keep the same in every picture:
+   - **Maya:** hair shape from growth-1 (long, loose waves), white coat, green top, same skin tone.
+   - **Daniel:** short curly dark hair, green sweater, same skin tone.
+   - **The farmer** looks the same in 6 and 7.
+   - The colors, line weight, and clear background of growth-1 and growth-2. No text, red or frames.
+
+   The three for slide 14 sit side by side and small: wide pictures, waist up, people at the same size, very little background.
+2. **Send art-prompts.md with them**, so we can make a matching picture later if we need one.
 
 ## Rules for ChatGPT
 

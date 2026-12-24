@@ -102,7 +102,7 @@ From Advik's toddler test. The garden stays in the name, logo, drawings and stag
 ## What your firm gets for $2.0M (Sheldon, Dec 24)
 
 - **Paid back first, then we split the profit.** Your firm still owns a share of Common Ground and still gets first pick on next rounds.
-- **The split is open.** 80% to your firm and 20% to us is the common fund split (S59), so it is the easiest to defend. Math in [after-districts.md](after-districts.md). Advik needs to agree.
+- **The split is settled: 80% to your firm, 20% to us** (Sheldon and Advik, Dec 24). It is the common fund split (S59). Math in [after-districts.md](after-districts.md).
 
 ## Ending (Sheldon, Dec 24)
 
@@ -136,3 +136,7 @@ Approved by Sheldon; built from prompts/2026-12-24-lean-look.md and deck/mock/le
 - Slide 13 becomes "How it works": six steps on one branch. It is a placeholder for a website demo later, but it must look finished and make sense without one.
 - **The website is paused.** Focus is the slideshow. A first version of the page is parked in [parked/how/](../parked/how/index.html), off the live site.
 - When the website starts again: settle the details on that page that we haven't agreed (the application questions, how each check is done), ask Mr. Goodman whether we may show something that isn't in the submitted deck, and read the presentation rules in [after-districts.md](after-districts.md).
+
+## Drawings (Dec 24)
+
+growth-1 and growth-2 are approved and set the style: real skin tones, dark green hair, our greens and browns, clear background. Five more are coming (3, 5, 6, 7, 8; the handshake is dropped). All seven go into the deck in one swap.

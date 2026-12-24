@@ -1,6 +1,6 @@
 # Status
 
-Last updated: 2026-12-24, by Sheldon (Claude chat): website paused; slide 13 is a placeholder slide
+Last updated: 2026-12-24, by Sheldon (Claude chat): 80/20 agreed by both; first two drawings approved; slides-only confirmed
 
 ## Deadlines
 
@@ -26,7 +26,7 @@ Last updated: 2026-12-24, by Sheldon (Claude chat): website paused; slide 13 is 
 
 **Dec 24, second pass done** (prompts/2026-12-24-plain-language-pass.md is DONE). One deck now: body text cut to about 50 to 100 words a slide, every cut line saved in [deck/speaker-notes.md](deck/speaker-notes.md). Slide 7 lost the 19% statistic (and Brynjolfsson et al. left the bibliography; S4 stays in sources.md). Slides 16 and 17 carry the payback line and the 80/20 example ($6.4M to your firm on a $50M sale; an example, not a forecast). The branch flowers: bud on 17, open flower on 18, smaller on 19 and 20. Export passes the self-check; all 20 pages viewed. Weakest slides: 12, 15 and 16 (still the densest), 10 (two blocks plus a picture). Open: Advik agrees the 80/20 split; whether to simplify slide 3's descriptions.
 
-**Dec 24, three decisions from Sheldon (all applied):** (1) pictures carry the garden, words stay plain; (2) your firm is paid back first, then profit is split 80% to your firm and 20% to us (Advik still to agree); (3) the branch along the bottom flowers on slide 18. Also, one deck instead of two, because Jan 11 is expected to be only a submission deadline.
+**Dec 24, three decisions from Sheldon (all applied):** (1) pictures carry the garden, words stay plain; (2) your firm is paid back first, then profit is split 80% to your firm and 20% to us (agreed by both); (3) the branch along the bottom flowers on slide 18. Also, one deck instead of two, because Jan 11 is expected to be only a submission deadline.
 
 **Dec 24 plain-language pass done** (prompts/2026-12-24-plain-language-pass.md, approved by Sheldon): the words no longer use the garden metaphor; pictures and the names Common Ground, Seed, Sprout and Bloom carry it. Slides 1, 4, 5, 7 to 18 and 20 rewritten; 2, 3, 6 and 19 unchanged. Net words down on every slide the prompt named. Slide 12 uses the new question columns with FreeFlow "Not stated on its site". The first pass left out payback terms and the split; the second pass adds them (see the Dec 24 decisions above). Open: whether to simplify slide 3's descriptions and slide 6's statistics wording (Advik suggested; not in the prompt).
 
@@ -75,15 +75,14 @@ See [ADVIK_NOW.md](ADVIK_NOW.md). In short: (1) the eight growth drawings, by Ja
 
 | Task | Owner | Notes |
 |---|---|---|
-| Run the How it works slide prompt | Sheldon | By Dec 27 |
-| Fix growth-1.png, then draw the other six | Advik | By Jan 3 |
+| Finish the How it works slide (slides only) and six small fixes | Sheldon | By Dec 27 |
+| Draw growth-3, 5, 6, 7 and 8 | Advik | By Jan 3; all seven go in together |
 | Read the lean deck aloud once and check each claim on slides 6, 7, 8 and 17 | Sheldon | By Jan 3 |
-| Agree the profit split (80/20 is now on slides 16 and 17) | Both | See Open decisions |
 | Ask Mr. Goodman: can we change the deck after Jan 11? | Sheldon | Before Jan 7 |
 
 ## Open decisions
 
-- [ ] **The profit split after your firm is paid back.** Paid back first is decided (Sheldon, Dec 24). 80% to your firm, 20% to us is now on slides 16 and 17; Advik still needs to agree. Math in [deck/after-districts.md](deck/after-districts.md).
+- [x] **Investor terms:** your firm gets its $2.0M back first, then profit is split 80% to your firm and 20% to us (Sheldon and Advik, Dec 24).
 - [x] Plain words, garden pictures (Sheldon, Dec 24).
 - [ ] How we judge that an expert and a builder fit: Advik proposed five checks ([his file](outputs/advik/2026-12-24-scdc-rubric.md)). Sheldon to agree.
 - [ ] Why 10 pairs become 6 and then 4.
@@ -93,7 +92,7 @@ See [ADVIK_NOW.md](ADVIK_NOW.md). In short: (1) the eight growth drawings, by Ja
 
 ## Proposed north-star changes
 
-- (Claude chat, 2026-12-24) Add to the ask: your firm gets its $2.0M back first, then profit is split. Sheldon decided this; Advik still needs to agree. Not applied.
+- (Claude chat, 2026-12-24) Add to the ask: your firm gets its $2.0M back first, then profit is split. Then 80% of the profit goes to your firm and 20% to us. Both agreed on Dec 24. Not applied yet.
 
 - (Claude Code, 2026-12-06) NORTH_STAR says body text is never red. The restyle prompt asked for red bold text on slide 5 (the ask row) and slide 12 (our row), so the self-check now allows red only when bold. Proposal: add "except bold red for the ask and our own row." Not applied.
 

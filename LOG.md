@@ -222,3 +222,13 @@ Format:
 - Asked: Pause the website; just have a placeholder in the slideshow.
 - Produced: Moved the live page from web/how/ to parked/how/, so it is off the live site. Rewrote the slide 13 prompt to be slides only and updated the mock (no web address). Removed the website from Advik's tasks.
 - Files: [prompts/2026-12-24-how-it-works.md](prompts/2026-12-24-how-it-works.md), [deck/mock/slide-13-how-it-works.png](deck/mock/slide-13-how-it-works.png), [parked/how/index.html](parked/how/index.html), [deck/scdc-plan.md](deck/scdc-plan.md), [STATUS.md](STATUS.md), [ADVIK_NOW.md](ADVIK_NOW.md)
+
+### 2026-12-24 — Advik — ChatGPT (relayed by Sheldon)
+- Asked: Fix growth-1, start the set, answer on the profit split.
+- Produced: growth-1.png (fixed) and growth-2.png; yes to 80/20 after the firm gets its $2M back.
+- Files: [outputs/advik/2026-12-24-growth-1-and-2.md](outputs/advik/2026-12-24-growth-1-and-2.md), [outputs/advik/growth-1.png](outputs/advik/growth-1.png), [outputs/advik/growth-2.png](outputs/advik/growth-2.png)
+
+### 2026-12-24 — Sheldon — Claude (chat)
+- Asked: Resolve Claude Code's stop on the How it works prompt; review Advik's drawings.
+- Produced: Added step 0 to the prompt (slides only, what to keep and discard). Tested both drawings on slides 5 and 9 and approved them. Recorded 80/20 as agreed by both. Gave Advik the last five scenes with where each one goes.
+- Files: [prompts/2026-12-24-how-it-works.md](prompts/2026-12-24-how-it-works.md), [ADVIK_NOW.md](ADVIK_NOW.md), [STATUS.md](STATUS.md), [deck/scdc-plan.md](deck/scdc-plan.md)
