@@ -3,12 +3,13 @@
  *
  * Rules (from NORTH_STAR.md):
  * - Every number must be a verified row in research/sources.md, or our own stated terms.
- * - Cite in APA in-text form, e.g. (NCSES, 2026). Every source cited here must be in `bibliography`, and nothing else.
+ * - Cite in APA in-text form, e.g. (NCSES, 2026). `bibliography` holds every source cited on a slide or said out loud (deck/what-we-say.md), and nothing else.
  * - No "Illustrative example" tag (Sheldon, Dec 31). Slides 9 and 10 say Maya and Daniel stand for a group instead; slide 17 keeps "not a forecast".
- * - The thread: we are the gardeners. Plant = pair, water = fund, sustain = mentor. Say the plain meaning next to the garden word.
+ * - The thread: we are the gardeners. Seed = pair, Support = fund, Sustain = mentor (Sheldon, Dec 31). "Seed" only ever means pairing, never the expert's idea and never seed funding.
+ * - Slide 11 is the model for word count. Anything cut goes in deck/what-we-say.md, which is what we say out loud.
  * - Colons only in "Customer segment 1:" and "Key feature 2:". Rubric words like Scope and Urgency sit in the label above the headline (`topic`).
  * - `quote` is a real student's exact words, logged in research/quotes.md. Never reword it.
- * - `track` lights up the plant, water, sustain marker: 0, 1 or 2. Slide 13 shows all three itself.
+ * - `track` lights up the seed, support, sustain marker: 0, 1 or 2. Slide 13 shows all three itself.
  * - Speak to the judge in role: "your firm".
  * - Role-play credentials and recruiting pipelines are stated as fact, never cited.
  *
@@ -56,110 +57,97 @@ window.DECK = {
     /* 5 */ {
       type: "lean", kind: "pair", section: "I. Overview",
       headline: "We grow companies *from two people who rarely meet.*",
-      sub: "We take a share of each company. Your $2.0M starts the first 10.",
-      left: ["Experts", "know a problem worth solving"], right: ["AI builders", "are looking for one"],
-      punch: "We plant, water and sustain. *We pair, fund and mentor.*"
+      left: ["Experts", "know a problem worth solving"], right: ["AI builders", "are looking for one"]
     },
     /* 6 */ {
       type: "lean", kind: "sprouts", section: "II. Business Opportunity", topic: "Scope",
       headline: "Experts are everywhere. *Most skip academia.*",
-      sub: "Of 100 new U.S. PhDs with jobs lined up, 60 are outside academia, up from 44 twenty years ago.",
       outside: 60, inside: 40,
-      punch: "It's a wide field, *and it's getting wider.*",
-      src: "NCSES, 2026"
+      src: "Per 100 new U.S. PhDs with jobs lined up. NCSES, 2026"
     },
     /* 7 */ {
       type: "lean", kind: "bars", section: "II. Business Opportunity", topic: "Urgency",
       headline: "This is the season. *AI made builders faster.*",
-      sub: "One controlled experiment, same coding task.",
       bars: [["Without AI", 100, ""], ["With AI", 44, "55.8% faster"]],
-      punch: "For 57% of researchers, *a lack of training and guidelines is a main barrier to using AI.*",
-      src: "Peng et al., 2023; Research Information, 2025"
+      src: "One coding task in a controlled experiment. Peng et al., 2023"
     },
     /* 8 */ {
       type: "lean", kind: "roots", section: "II. Business Opportunity", topic: "Root cause and relevance",
       headline: "Mixed-skill teams last longer. *Fewer form.*",
-      sub: "Similar talent, different specialties.",
       left: "The expert", right: "The AI builder",
-      punch: "If the roots never meet, *your firm never funds the company.*",
+      punch: "If they never meet, *your firm never funds them.*",
       src: "Acabbi et al., 2026"
     },
     /* 9 */ {
       type: "lean", kind: "persona", section: "III. Customer Segments", icon: "expert",
       quote: ["We are taught for so many years how to conduct research, but nobody tells you how to make it an actual company.", "PhD student, UChicago, December 2026"],
       headline: "Customer segment 1: *Maya, the expert.*",
-      sub: "Maya studies soil. She stands for new PhDs and recent graduates in any field.",
       rows: [
-        ["Needs", "A builder and funding"],
-        ["Behaviors", "Uses AI chat, can't build software"],
-        ["Challenges", "Investors want a team"]
+        ["Needs", "A builder"],
+        ["Behaviors", "Asks AI"],
+        ["Challenges", "No team"]
       ],
-      punch: "Why experts? *They bring the seed, a problem they know firsthand.*"
+      punch: "Why experts? *They bring the idea.*"
     },
     /* 10 */ {
       type: "lean", kind: "persona", section: "III. Customer Segments", icon: "builder", mirror: true,
       quote: ["It's easy to find people who act like they know what's going on, it's hard to find someone who actually knows.", "Computer science student, UC Berkeley, December 2026"],
       headline: "Customer segment 2: *Daniel, the AI builder.*",
-      sub: "Daniel stands for recent computer science graduates and AI engineers.",
       rows: [
-        ["Needs", "A problem worth solving"],
-        ["Behaviors", "Builds side projects fast with AI"],
-        ["Challenges", "No idea worth years of work"]
+        ["Needs", "A problem"],
+        ["Behaviors", "Builds fast"],
+        ["Challenges", "No idea"]
       ],
-      punch: "Why builders? *They can grow it, fast.*"
+      punch: "Why builders? *They make it grow.*"
     },
     /* 11 */ {
       type: "lean", kind: "three", section: "IV. Unique Value Proposition",
-      headline: "Bring the seed. *We'll help you grow it.*",
-      sub: "Three promises to every expert.",
+      headline: "Bring the idea. *We'll help you grow it.*",
       items: [
-        ["Plant", "A partner, tested first", "icon-seed.svg"],
-        ["Water", "Funding in three steps", "icon-can.svg"],
+        ["Seed", "A partner, tested first", "icon-seed.svg"],
+        ["Support", "Funding in three steps", "icon-can.svg"],
         ["Sustain", "A mentor for hard calls", "icon-sprout.svg"]
       ], hi: 0
     },
     /* 12 */ {
-      type: "lean", kind: "table", section: "IV. Unique Value Proposition", topic: "Other options",
+      type: "lean", kind: "plots", section: "IV. Unique Value Proposition", topic: "Other options",
       headline: "What makes us different? *We start with the expert.*",
-      columns: ["", "Idea from", "Partner", "Money and guidance", "Share taken"],
-      rows: [
-        ["Y Combinator Co-Founder Matching", "Anyone", "You find one", "None, free", "None"],
-        ["Entrepreneur First", "Individuals", "Found in three months", "$125K, plus optional $125K", "8% for the first $125K"],
-        ["FreeFlow Venture Studio", "The studio", "Studio hires one", "No amounts listed", "Not listed"],
-        ["Common Ground", "The expert", "We test and pair", "Up to $250K, a mentor", "12–18% total"]
+      // [name, caption, drawing]. The last one is us. Facts: S30, S32, S15 in research/sources.md
+      plots: [
+        ["Y Combinator Co‑Founder Matching", "Search alone", "draw-seeds.svg"],
+        ["Entrepreneur First", "Join alone, pair up there", "draw-transplant.svg"],
+        ["FreeFlow Venture Studio", "The studio's idea", "draw-greenhouse.svg"],
+        ["Common Ground", "The expert's idea, a tested partner", "draw-roots-sprout.svg"]
       ],
-      src: "Y Combinator, n.d.; Entrepreneur First, n.d. (U.S. terms); FreeFlow Ventures, n.d."
+      src: "Y Combinator, n.d.; Entrepreneur First, n.d.; FreeFlow Ventures, n.d."
     },
     /* 13 */ {
       /* Website demo goes here later: swap the closing line for the link. */
       type: "lean", kind: "how", section: "V. Solution", topic: "How it works",
-      headline: "We plant. We water. *We sustain.*",
-      sub: "Key feature 1 is planting. We test every pair first.",
-      parts: [["Plant", "seed", 3], ["Water", "can", 1], ["Sustain", "sprout", 2]],
-      how: [["Apply", "One page"], ["Check", "Three checks"], ["Pair", "Five tests"], ["Fund", "Three steps"], ["Guide", "A mentor"], ["Return", "You're paid"]],
+      headline: "We seed. We support. *We sustain.*",
+      parts: [["Seed", "seed", 3], ["Support", "can", 1], ["Sustain", "sprout", 2]],
+      how: [["Apply"], ["Check"], ["Pair"], ["Fund"], ["Guide"], ["Return"]],
       punch: "One page in. *One company out.*"
     },
     /* 14 */ {
       type: "lean", kind: "ladder", section: "V. Solution", track: 1,
-      headline: "Key feature 2: *we water in three steps.*",
-      sub: "We fund the pair early. Later steps depend on results.",
+      headline: "Key feature 2: *we support in three steps.*",
       stages: [
-        { name: "Step 1", amount: "$50,000", goal: "First version", share: "We hold 2–6%", pic: "water-1.svg" },
-        { name: "Step 2", amount: "$75,000", goal: "Users who stay", share: "We hold 7–9%", pic: "water-2.svg" },
-        { name: "Step 3", amount: "$125,000", goal: "Paying customers", share: "We hold 12–18%", pic: "water-3.svg" }
+        { amount: "$50,000", share: "2–6%", pic: "water-1.svg" },
+        { amount: "$75,000", share: "7–9%", pic: "water-2.svg" },
+        { amount: "$125,000", share: "12–18%", pic: "water-3.svg" }
       ]
     },
     /* 15 */ {
       type: "lean", kind: "mentor", section: "V. Solution", track: 2,
       headline: "Key feature 3: *we sustain them with a mentor.*",
-      trio: [["The expert", "wants one county", "expert"], ["Their mentor", "has made this call before", "mentor"], ["The AI builder", "wants three", "builder"]],
+      trio: [["The expert", "", "expert"], ["Their mentor", "", "mentor"], ["The AI builder", "", "builder"]],
       note: "Research suggests people problems cause almost two-thirds of startup failures.",
       src: "Noam Wasserman, in CKGSB Knowledge, 2013"
     },
     /* 16 */ {
       type: "lean", kind: "loop", section: "V. Solution", topic: "Feasibility",
       headline: "Your money waters the garden. *You're paid first.*",
-      sub: "No new technology to invent. $50,000 at most on a first step.",
       nodes: [["Your firm", "$2.0M", "icon-tank.svg"], ["Common Ground", "up to $250K a pair", "icon-can.svg"], ["10 pairs", "build companies", "icon-sprout.svg"], ["A sale", "pays you back", "icon-harvest.svg"]],
       punch: "Your $2.0M back first, *then 80% of the profit.*"
     },
@@ -171,8 +159,7 @@ window.DECK = {
     },
     /* 18 */ {
       type: "lean", kind: "ask", section: "VI. Conclusion", topic: "The ask",
-      headline: "Help us plant *our first ten pairs.*",
-      sub: "By month 18, we aim for 4 pairs at Step 3, 2 with paying customers and 1 with outside money.",
+      headline: "Help us seed *our first ten pairs.*",
       big: "$2.0M", small: "10 pairs  ·  18 months  ·  first pick on next rounds",
       punch: "Patient with the people. *Strict with the money.*"
     },

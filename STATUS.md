@@ -1,6 +1,6 @@
 # Status
 
-Last updated: 2026-12-31, by Sheldon (Claude chat): 20% fewer words; rules rechecked
+Last updated: 2026-12-31, by Sheldon (Claude chat): Seed, Support, Sustain; another third of the words cut; spoken lines saved
 
 ## Deadlines
 
@@ -16,7 +16,13 @@ Last updated: 2026-12-31, by Sheldon (Claude chat): 20% fewer words; rules reche
 
 ## Current phase
 
-**Dec 31, latest: fewer words.** Slides 4 to 18 went from 997 to 800 words, headlines and labels included. The guidelines set no minimum. Every question in the outline is still answered on a slide; cut lines are in [deck/speaker-notes.md](deck/speaker-notes.md). Sheldon: use the two student quotes we have, no more outreach needed.
+**Dec 31, latest: Seed, Support, Sustain, and a second cut.** The three words changed from plant, water, sustain (Sheldon): Seed = pair, Support = fund, Sustain = mentor. Slides 4 to 18 went from 776 to 526 words, headlines and labels included (a stricter count than the 800 below). The line under the headline is gone everywhere, slide 12 is four pictures instead of a table, and slide 11 is the model for how little a slide should say. Everything cut is in [deck/what-we-say.md](deck/what-we-say.md).
+
+- **Some scored questions are now answered only out loud.** They are the bold lines in what-we-say.md: who the customers are in detail (9, 10), why it matters to the investor (12), key feature 1 (13), what each step of money buys and what the percentages mean (14), feasibility (16) and the month-18 goals (18). If anyone scores the deck without hearing us, those go back on a slide.
+- **"Seed" means pairing, not seed funding and not the idea.** Slide 11's headline is now "Bring the idea" and slide 9 says "They bring the idea," so the word has one meaning.
+- Slide 17 is unchanged (Sheldon: perfect).
+
+**Dec 31, earlier: fewer words.** Slides 4 to 18 went from 997 to 800 words, headlines and labels included. The guidelines set no minimum. Every question in the outline is still answered on a slide; cut lines are in [deck/speaker-notes.md](deck/speaker-notes.md). Sheldon: use the two student quotes we have, no more outreach needed.
 
 **Dec 31: first real student quotes are in the deck.** UChicago on slide 9, UC Berkeley on slide 10, logged in [research/quotes.md](research/quotes.md). They show the problem is real, not yet that students would sign up.
 
@@ -86,19 +92,19 @@ See [ADVIK_NOW.md](ADVIK_NOW.md). In short: (1) the eight growth drawings, by Ja
 | Task | Owner | By |
 |---|---|---|
 | Read the new wording on slides 1 to 18; mark every line you wouldn't say | Sheldon | Jan 2 |
-| Write the spoken thread, one or two sentences a slide | Advik | Jan 3 |
+| Edit the spoken lines in deck/what-we-say.md so they sound like us | Advik | Jan 3 |
 | Turn it into the full script, about 10 minutes, split between us | Sheldon | Jan 4 |
 | Test the thread on two people who have never heard of us | Advik | Jan 5 |
 | Evidence for 10 pairs, then 6, then 4 | Advik | Jan 7 |
 | One adult who doesn't know the idea reads the deck | Sheldon | Jan 7 |
-| Ask Mr. Goodman: (1) can we change the deck after Jan 11? (2) do we both need to sign the Statement of Assurances, and where does it go? | Sheldon | Jan 7 |
+| Ask Mr. Goodman: (1) can we change the deck after Jan 11? (2) do we both need to sign the Statement of Assurances, and where does it go? (3) does anyone score the deck before we present? | Sheldon | Jan 7 |
 | Submit | Sheldon | Jan 10 (due Mon Jan 11, 11:59pm) |
 
 ## Open decisions
 
 - [x] **Month-18 goals:** 4 pairs at Step 3, at least 2 with paying customers, at least 1 with outside money (Sheldon, Dec 31). On slide 18 as goals.
 - [x] **Investor terms:** your firm gets its $2.0M back first, then profit is split 80% to your firm and 20% to us (Sheldon and Advik, Dec 24).
-- [x] Garden thread in the words again, always with the plain meaning beside it (Sheldon, Dec 31). Replaces "plain words, garden pictures" (Dec 24). Advik's reader test on Jan 5 is the check.
+- [x] Garden thread in the words again (now Seed, Support, Sustain), always with the plain meaning beside it (Sheldon, Dec 31). Replaces "plain words, garden pictures" (Dec 24). Advik's reader test on Jan 5 is the check.
 - [ ] How we judge that an expert and a builder fit: Advik proposed five checks ([his file](outputs/advik/2026-12-24-scdc-rubric.md)). Sheldon to agree.
 - [ ] Why 10 pairs become 6 and then 4.
 - [ ] What mentors who don't invest get; what happens when a company fails; how long until Common Ground earns money.
@@ -107,7 +113,7 @@ See [ADVIK_NOW.md](ADVIK_NOW.md). In short: (1) the eight growth drawings, by Ja
 
 ## Proposed north-star changes
 
-- (Claude chat, 2026-12-31) Decided by Sheldon; Advik still to agree; not applied: (1) the pair no longer has to be "labeled illustrative everywhere"; slides 9 and 10 say Maya and Daniel "stand for" a group, and slide 17 keeps "an example, not a forecast"; (2) stage names are Step 1, 2, 3 instead of Seed, Sprout, Bloom; (3) the thread is plant (pair), water (fund), sustain (mentor); (4) the font is Poppins.
+- (Claude chat, 2026-12-31) Decided by Sheldon; Advik still to agree; not applied: (1) the pair no longer has to be "labeled illustrative everywhere"; slides 9 and 10 say Maya and Daniel "stand for" a group, and slide 17 keeps "an example, not a forecast"; (2) stage names are Step 1, 2, 3 instead of Seed, Sprout, Bloom; (3) the thread is Seed (pair), Support (fund), Sustain (mentor); (4) the font is Poppins.
 
 
 - (Claude Code, 2026-12-06) NORTH_STAR says body text is never red. The restyle prompt asked for red bold text on slide 5 (the ask row) and slide 12 (our row), so the self-check now allows red only when bold. Proposal: add "except bold red for the ask and our own row." Not applied.

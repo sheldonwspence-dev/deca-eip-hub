@@ -152,3 +152,12 @@ growth-1 and growth-2 are approved and set the style: real skin tones, dark gree
 - **People:** symbols only, no drawings of people anywhere (icon-expert.svg, icon-builder.svg, icon-mentor.svg and water-1 to 3.svg, all from tools/make_art.py). On 5, 8, 9, 10, 14 and 15; none on 4. The names Maya and Daniel appear only on 9 and 10; the Solution says "the expert" and "the AI builder".
 - **Font:** Poppins for everything. **Flower:** grows from 18 to 20.
 - **Quotes:** Sheldon and Advik are in touch with students at UC Berkeley and UChicago. The best expert quote goes on slide 9 and the best builder quote on slide 10, by the rules in [research/quotes.md](../research/quotes.md).
+
+## Seed, Support, Sustain (Sheldon, Dec 31, later)
+
+- **Replaces plant, water, sustain** above. Seed = we pair them. Support = we fund them. Sustain = we mentor them. The pictures (seed, watering can, sprout) stay.
+- **One meaning for "seed":** pairing. The expert brings "the idea," not "the seed," and our money is "support," so nobody confuses it with seed funding.
+- **Word count:** slide 11 is the model. No line under the headline. Bottom lines stay only on 4, 8, 9, 10, 13, 16 and 18.
+- **Slide 12:** four garden pictures. Scattered seeds (Y Combinator Co-Founder Matching), a plant moved to a pot (Entrepreneur First), a greenhouse (FreeFlow), two roots and one plant (us).
+- **Slide 14:** only the money and our share. Slide 14 no longer shows Step 1, 2, 3; the appendix (slide 20) still does.
+- **What we say:** [what-we-say.md](what-we-say.md).

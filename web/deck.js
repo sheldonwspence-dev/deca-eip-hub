@@ -26,13 +26,13 @@
 
   // ---------- lean look (slides 1, 4-18): one idea, one picture, a lot of empty space ----------
   const art = (f, h, cls) => `<img class="${cls || "pic"}" src="art/${f}" ${h ? `height="${h}"` : ""} alt="" aria-hidden="true">`;
-  // the thread: plant, water, sustain. t is the part this slide is about
-  const track = (t) => `<div class="track3">${[["Plant", "seed"], ["Water", "can"], ["Sustain", "sprout"]].map(([w, f], i) => `<span class="${t === i ? "on" : ""}">${art(`icon-${f}.svg`, 26, "ti")}${w}</span>`).join("")}</div>`;
+  // the thread: seed, support, sustain. t is the part this slide is about
+  const track = (t) => `<div class="track3">${[["Seed", "seed"], ["Support", "can"], ["Sustain", "sprout"]].map(([w, f], i) => `<span class="${t === i ? "on" : ""}">${art(`icon-${f}.svg`, 26, "ti")}${w}</span>`).join("")}</div>`;
   const lean = (s, body) => `
     <div class="sec">${rich(s.section)}${s.topic ? `<span>${rich(s.topic)}</span>` : ""}</div>${s.track == null ? "" : track(s.track)}
     <h2 class="lh">${rich(s.headline)}</h2>
     ${s.sub ? `<p class="lsub">${rich(s.sub)}</p>` : ""}
-    ${s.kind === "ask" ? '<div class="glow"></div>' : ""}<div class="lbody">${body}</div>
+    ${s.kind === "ask" ? '<div class="glow"></div>' : ""}<div class="lbody k-${s.kind}">${body}</div>
     ${s.punch ? `<p class="lpunch${s.punch.length > 70 ? " long" : ""}${s.kind === "ask" ? " end" : ""}">${rich(s.punch)}</p>` : ""}
     ${s.src ? `<p class="lsrc">${rich(s.src)}</p>` : ""}`;
   const sprout = (x, y, on) => {
@@ -41,29 +41,30 @@
   };
   const K = {
     team: (s) => `<div class="team2">${s.founders.map((f) => `<div class="fo"><h2>${rich(f.name)}</h2><div class="role">${rich(f.role)}</div><p>${rich(f.line)}</p></div>`).join('<div class="amp">&amp;</div>')}</div>`,
-    pair: (s) => `<div class="ov2"><div>${art("icon-expert.svg", 176, "who")}<h2>${rich(s.left[0])}</h2><p>${rich(s.left[1])}</p></div>${art("draw-roots-sprout.svg", 190, "mid")}<div>${art("icon-builder.svg", 176, "who")}<h2>${rich(s.right[0])}</h2><p>${rich(s.right[1])}</p></div></div>`,
+    pair: (s) => `<div class="ov2"><div>${art("icon-expert.svg", 216, "who")}<h2>${rich(s.left[0])}</h2><p>${rich(s.left[1])}</p></div>${art("draw-roots-sprout.svg", 236, "mid")}<div>${art("icon-builder.svg", 216, "who")}<h2>${rich(s.right[0])}</h2><p>${rich(s.right[1])}</p></div></div>`,
     sprouts: (s) => `<div class="key"><span><em style="background:#649c40"></em><b>${s.outside}</b> outside academia</span><span><em style="background:#d3c7aa"></em><b>${s.inside}</b> in academia</span></div>
-      <svg width="1010" height="270" viewBox="0 0 1010 270" role="img" aria-label="100 sprouts, ${s.outside} lit">${Array.from({ length: 100 }, (_, i) => sprout(30 + (i % 20) * 50, 44 + Math.floor(i / 20) * 52, i >= s.inside)).join("")}</svg>`,
+      <svg width="1150" height="307" viewBox="0 0 1010 270" role="img" aria-label="100 sprouts, ${s.outside} lit">${Array.from({ length: 100 }, (_, i) => sprout(30 + (i % 20) * 50, 44 + Math.floor(i / 20) * 52, i >= s.inside)).join("")}</svg>`,
     bars: (s) => `<div class="bars">${s.bars.map(([l, pct, c], i) => `<div class="brow"><div class="bl">${rich(l)}</div><div class="track"><div class="bar${i ? " on" : ""}" style="width:${pct}%"></div></div><div class="bc">${rich(c)}</div></div>`).join("")}</div>`,
-    roots: (s) => `<div class="gapv"><span class="l">${art("icon-expert.svg", 92, "gi")}${rich(s.left)}</span><svg width="760" height="300" viewBox="0 0 760 300" fill="none" stroke-linecap="round" role="img" aria-label="Two roots that do not meet">
+    roots: (s) => `<div class="gapv"><span class="l">${art("icon-expert.svg", 120, "gi")}${rich(s.left)}</span><svg width="760" height="300" viewBox="0 0 760 300" fill="none" stroke-linecap="round" role="img" aria-label="Two roots that do not meet">
       <g stroke="#84522f"><path d="M20,250 C90,235 130,200 190,170 C230,150 262,140 296,136" stroke-width="13"/><path d="M96,226 C104,250 118,262 136,272" stroke-width="7"/><path d="M190,170 C186,196 196,216 212,230" stroke-width="7"/>
       <path d="M740,250 C670,235 630,200 570,170 C530,150 498,140 464,136" stroke-width="13"/><path d="M664,226 C656,250 642,262 624,272" stroke-width="7"/><path d="M570,170 C574,196 564,216 548,230" stroke-width="7"/></g>
       <path d="M318,134 L442,134" stroke="#c9bb97" stroke-width="5" stroke-dasharray="2 16"/>
-      <g opacity=".45" transform="translate(380,128) scale(3)" stroke-linecap="round"><path d="M0,0 C0,-8 0,-12 0,-16" stroke="#c9bb97" stroke-width="2" stroke-dasharray="1 4"/><path d="M0,-14 C-4,-24 -15,-26 -20,-22 C-17,-13 -8,-10 0,-14 Z" stroke="#a99a74" stroke-width="1.4" stroke-dasharray="2 3"/><path d="M0,-15 C3,-28 14,-33 21,-29 C20,-18 10,-11 0,-15 Z" stroke="#a99a74" stroke-width="1.4" stroke-dasharray="2 3"/></g></svg><span class="r">${art("icon-builder.svg", 92, "gi")}${rich(s.right)}</span></div>`,
+      <g opacity=".45" transform="translate(380,128) scale(3)" stroke-linecap="round"><path d="M0,0 C0,-8 0,-12 0,-16" stroke="#c9bb97" stroke-width="2" stroke-dasharray="1 4"/><path d="M0,-14 C-4,-24 -15,-26 -20,-22 C-17,-13 -8,-10 0,-14 Z" stroke="#a99a74" stroke-width="1.4" stroke-dasharray="2 3"/><path d="M0,-15 C3,-28 14,-33 21,-29 C20,-18 10,-11 0,-15 Z" stroke="#a99a74" stroke-width="1.4" stroke-dasharray="2 3"/></g></svg><span class="r">${art("icon-builder.svg", 120, "gi")}${rich(s.right)}</span></div>`,
     persona: (s) => `<div class="pers${s.mirror ? " mirror" : ""}">${s.icon ? `<div class="face">${art(`icon-${s.icon}.svg`, 210, "")}${s.quote ? `<blockquote>“${rich(s.quote[0])}”</blockquote><cite>${rich(s.quote[1])}</cite>` : ""}</div>` : art(`pic-${s.stamp}.webp`, 340, "pic")}<div class="ptext">${s.rows ? s.rows.map(([h, t]) => `<div class="pr"><h3>${rich(h)}</h3><p>${rich(t)}</p></div>`).join("") : `<p class="big1">${rich(s.lines[0])}</p><p>${rich(s.lines[1])}</p>`}</div></div>`,
-    mentor: (s) => `<div class="trio">${s.trio.map(([h, t, f], i) => `<div class="${i === 1 ? "hi" : ""}">${art(`icon-${f}.svg`, 130, "ic")}<h2>${rich(h)}</h2><p>${rich(t)}</p></div>`).join("")}</div><p class="tnote">${rich(s.note)}</p>`,
-    three: (s) => `<div class="three3">${s.items.map(([h, t, f], i) => `<div class="${i === s.hi ? "hi" : ""}">${art(f, 130, "ic")}<h2>${rich(h)}</h2><p>${rich(t)}</p></div>`).join("")}</div>`,
+    mentor: (s) => `<div class="trio">${s.trio.map(([h, t, f], i) => `<div class="${i === 1 ? "hi" : ""}">${art(`icon-${f}.svg`, 184, "ic")}<h2>${rich(h)}</h2>${t ? `<p>${rich(t)}</p>` : ""}</div>`).join("")}</div><p class="tnote">${rich(s.note)}</p>`,
+    three: (s) => `<div class="three3">${s.items.map(([h, t, f], i) => `<div class="${i === s.hi ? "hi" : ""}">${art(f, 168, "ic")}<h2>${rich(h)}</h2><p>${rich(t)}</p></div>`).join("")}</div>`,
     table: (s) => `<table class="ltable"><thead><tr>${s.columns.map((c) => `<th>${rich(c)}</th>`).join("")}</tr></thead><tbody>${s.rows.map((r, i) => `<tr${i === s.rows.length - 1 ? ' class="mine"' : ""}>${r.map((c) => `<td>${rich(c)}</td>`).join("")}</tr>`).join("")}</tbody></table>`,
+    plots: (s) => `<div class="plots">${s.plots.map(([h, t, f], i) => `<div class="${i === s.plots.length - 1 ? "hi" : ""}"><div class="pd">${art(f, i === s.plots.length - 1 ? 190 : 142, "")}</div><h2>${rich(h)}</h2><p>${rich(t)}</p></div>`).join("")}</div>`,
     steps: (s) => `<div class="steps5">${s.steps.map((t, i) => `<div><b>${i + 1}</b><p>${rich(t)}</p></div>`).join("")}</div>${art(`pic-${s.stamp}.webp`, 250, "pic")}`,
     how: (s) => {
       const cx = (i) => 96 + i * 191, wave = "M0,92 C60,78 110,108 170,92 S280,76 340,94 S460,108 520,90 S650,76 710,94 S830,108 890,90 S1010,78 1070,94 S1130,100 1150,92";
       const sp = (i) => `<g transform="translate(${cx(i)},92)"><path d="M0,0 C-3,-18 3,-32 0,-46" class="hs"/><path d="M0,-40 C-6,-56 -26,-58 -34,-52 C-29,-36 -12,-32 0,-40 Z" class="hf1"/><path d="M0,-44 C4,-66 26,-74 38,-68 C36,-48 18,-36 0,-44 Z" class="hf2"/></g>`;
       const fl = `<g transform="translate(${cx(5)},92)"><path d="M0,0 C-4,-24 4,-44 0,-62" class="hs"/>${[0, 72, 144, 216, 288].map((a) => `<ellipse cx="0" cy="-92" rx="15" ry="26" transform="rotate(${a} 0 -62) translate(0 0)" class="hf3"/>`).join("")}<circle cx="0" cy="-62" r="12" class="hc"/></g>`;
-      return `<div class="how6"><div class="parts">${s.parts.map(([w, f, k]) => `<div style="width:${k * 191 - 14}px"><b>${art(`icon-${f}.svg`, 46, "pi")}${rich(w)}</b></div>`).join("")}</div><svg width="1150" height="182" viewBox="0 -64 1150 182" aria-hidden="true"><path d="${wave}" class="hroot"/>${[0, 1, 2, 3, 4].map(sp).join("")}${fl}</svg>
-        <div class="hrow">${s.how.map(([h, t], i) => `<div><b>${i + 1}</b><h3>${rich(h)}</h3><p>${rich(t)}</p></div>`).join("")}</div></div>`;
+      return `<div class="how6"><div class="parts">${s.parts.map(([w, f, k]) => `<div style="width:${k * 191 - 14}px"><b>${art(`icon-${f}.svg`, 40, "pi")}${rich(w)}</b></div>`).join("")}</div><svg width="1150" height="182" viewBox="0 -64 1150 182" aria-hidden="true"><path d="${wave}" class="hroot"/>${[0, 1, 2, 3, 4].map(sp).join("")}${fl}</svg>
+        <div class="hrow">${s.how.map(([h, t], i) => `<div><b>${i + 1}</b><h3>${rich(h)}</h3>${t ? `<p>${rich(t)}</p>` : ""}</div>`).join("")}</div></div>`;
     },
-    ladder: (s) => `<div class="lad">${s.stages.map((g) => `<div>${art(g.pic, 180, "wpic")}<h3>${rich(g.name)}</h3><div class="amt">${rich(g.amount)}</div><p>${rich(g.goal)}</p><p class="sh">${rich(g.share)}</p></div>`).join("")}</div>`,
-    loop: (s) => `<div class="loop"><div class="lflow">${s.nodes.map(([h, t, f], i) => `${i ? art("arrow-hand.svg", 30, "ar") : ""}<div>${art(f, 104, "ic")}<h2>${rich(h)}</h2><p>${rich(t)}</p></div>`).join("")}</div>
+    ladder: (s) => `<div class="lad">${s.stages.map((g) => `<div>${art(g.pic, 270, "wpic")}<div class="amt">${rich(g.amount)}</div><p class="sh">${rich(g.share)}</p></div>`).join("")}</div>`,
+    loop: (s) => `<div class="loop"><div class="lflow">${s.nodes.map(([h, t, f], i) => `${i ? art("arrow-hand.svg", 30, "ar") : ""}<div>${art(f, 128, "ic")}<h2>${rich(h)}</h2><p>${rich(t)}</p></div>`).join("")}</div>
       <svg class="back" width="1000" height="74" viewBox="0 0 1000 74" fill="none" stroke="#649c40" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M985,6 C960,66 820,62 500,62 C180,62 50,66 18,12"/><path d="M8,30 L17,9 L36,22"/></svg></div>`,
     twonum: (s) => `<div class="two2">${s.nums.map(([n, t], i) => `<div><div class="bignum${i ? " lf" : ""}">${rich(n)}</div><p>${rich(t)}</p></div>`).join("")}</div>`,
     ask: (s) => `<div class="leafask"><div class="bignum">${rich(s.big)}</div><p>${rich(s.small)}</p></div>`

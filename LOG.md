@@ -273,3 +273,8 @@ Format:
 - Asked: Recheck the guidelines; if nothing penalizes it, cut words. Use the quotes we have.
 - Produced: No rule against short slides. Slides 4 to 18 cut from 997 to 800 words and the remaining text enlarged; no claim made stronger, no numbers changed. Rules saved to deck/after-districts.md, cut lines to deck/speaker-notes.md. Export and self-check pass; all 20 slides viewed.
 - Files: [web/content.js](web/content.js), [web/deck.css](web/deck.css), [deck/speaker-notes.md](deck/speaker-notes.md), [deck/after-districts.md](deck/after-districts.md), [STATUS.md](STATUS.md), [ADVIK_NOW.md](ADVIK_NOW.md)
+
+### 2026-12-31 — Sheldon — Claude (chat)
+- Asked: Change the three words to Seed, Support, Sustain; cut most slides down to the level of slide 11; pictures instead of the table on slide 12; keep a running list of everything we still want to say.
+- Produced: All of it. Slides 4 to 18 went from 776 to 526 words. Slide 12 is four garden pictures. Also changed so "seed" has one meaning: slide 11 "Bring the idea" (was "Bring the seed") and slide 9 "They bring the idea." Also cut, beyond his list: the bottom lines on 6 and 7; shortened on 8, 9 and 10. New deck/what-we-say.md. No new claims, numbers or sources. Export and self-check pass; all 20 slides viewed.
+- Files: [web/content.js](web/content.js), [web/deck.js](web/deck.js), [web/deck.css](web/deck.css), [deck/what-we-say.md](deck/what-we-say.md), [deck/speaker-notes.md](deck/speaker-notes.md), [deck/scdc-plan.md](deck/scdc-plan.md), [STATUS.md](STATUS.md), [ADVIK_NOW.md](ADVIK_NOW.md)

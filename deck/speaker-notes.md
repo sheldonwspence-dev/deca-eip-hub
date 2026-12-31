@@ -534,3 +534,9 @@ Word for word, by slide. Say these out loud or keep them for questions.
 - Finding people, pairing, mentors, legal review of idea rights
 - About 10%, extra support for the strongest pairs
 - These are planning assumptions, not results. Later steps depend on goals and available money.
+
+---
+
+## Cut on Dec 31, second cut (Seed, Support, Sustain)
+
+The spoken version of everything cut here is in [what-we-say.md](what-we-say.md). The slides before this cut, word for word, are in commit 197910c (web/content.js), including the slide 12 table.

@@ -8,15 +8,21 @@ Last updated: 2026-12-31, by Sheldon (Claude chat). Full plan: [deck/scdc-plan.m
 
 ## Your tasks
 
-**The deck changed on Dec 31, and it now has about 20% fewer words,** so your spoken lines matter more. Lines we cut are in [deck/speaker-notes.md](deck/speaker-notes.md); use them. Look at it first: https://deca-eip-hub.vercel.app. What's new: one thread through the whole deck (we are the gardeners: **plant** = we pair them, **water** = we fund them, **sustain** = we mentor them), Poppins font, almost no colons, and two icons instead of Maya and Daniel's portraits on slides 5, 9 and 10. Slides 14 and 15 now use symbols too, so every slide matches; your drawings are safe in [outputs/advik/](outputs/advik/) if we want them for the website or a handout. The funding stages are now Step 1, 2 and 3, because Seed, Sprout and Bloom clashed with plant, water, sustain.
+**The deck changed again on Dec 31. It now has very few words, so what we say carries the pitch.** Look at it first: https://deca-eip-hub.vercel.app. What's new:
+
+- The three words are now **Seed** (we pair them), **Support** (we fund them) and **Sustain** (we mentor them). They replace plant, water, sustain.
+- "Seed" only means pairing. Never use it for the expert's idea or for seed funding.
+- Slide 12 is four pictures instead of a table.
+- Everything we took off the slides is in [deck/what-we-say.md](deck/what-we-say.md). The bold lines are must-says, because no slide says them anymore.
+- Poppins font, almost no colons, and symbols instead of drawings of people. Your drawings are safe in [outputs/advik/](outputs/advik/).
 
 **This repo's deck is the only deck.** Please don't edit or export your own copy.
 
 Your half of this round:
 
-1. **Write the spoken thread, by Jan 3.** One or two sentences to say out loud on each slide from 4 to 18. Rules: every garden word is followed by its plain meaning ("we water it, which means we fund them in three steps"); no numbers or claims that aren't on the slide or in [research/sources.md](research/sources.md); no reading the slide aloud. You speak on 4 (your half), 6, 8, 9, 11, 13, 15 and 17. Sheldon speaks on 4 (his half), 5, 7, 10, 12, 14, 16 and 18. Write both parts; he will edit his.
-2. **Test the thread on two people who have never heard of us, by Jan 5.** Show them the deck without explaining anything. Then ask: What does this company do? What do plant, water and sustain mean? Who are the two icons on slide 5? Write down their exact words, no names. If they can't say what the business does, the thread is getting in the way and we cut it back.
-3. **Say yes or push back** on the new thread, the font and the Step 1, 2, 3 names. One line is enough.
+1. **Edit the spoken lines, by Jan 3.** Start from [deck/what-we-say.md](deck/what-we-say.md), slides 4 to 18. Make them sound like us and keep every bold line. Rules: say the plain meaning after Seed, Support or Sustain; no numbers or claims that aren't there or in [research/sources.md](research/sources.md); no reading the slide aloud. You speak on 4 (your half), 6, 8, 9, 11, 13, 15 and 17. Sheldon speaks on 4 (his half), 5, 7, 10, 12, 14, 16 and 18. Edit both parts; he will edit his.
+2. **Test the thread on two people who have never heard of us, by Jan 5.** Show them the deck without explaining anything. Then ask: What does this company do? What do seed, support and sustain mean? Who are the two icons on slide 5? Write down their exact words, no names. If they can't say what the business does, the thread is getting in the way and we cut it back.
+3. **Say yes or push back** on Seed, Support, Sustain, the font and the four pictures on slide 12. One line is enough.
 
 Still open from last time (skip any you've finished, and send Sheldon what you have):
 
