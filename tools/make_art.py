@@ -153,8 +153,17 @@ def garden_icons():
     basket = (f'<path d="M8,34 L56,34 L50,58 L14,58 Z" fill="{ROOT}"/>' + line("M16,34 L19,58 M26,34 L27,58 M38,34 L37,58 M48,34 L45,58", CREAM, 1.6)
               + f'<circle cx="20" cy="30" r="8" fill="{LEAF}"/><circle cx="34" cy="26" r="9" fill="{FOREST}"/><circle cx="46" cy="30" r="7.5" fill="{LEAF}"/>'
               + leaf(34, 20, 14, 6, 10, LEAF, vein=False) + leaf(20, 24, 12, 5, -30, FOREST, vein=False))
-    for n, b in (("tank", tank), ("can", can), ("food", food), ("harvest", basket)):
-        (OUT / f"icon-{n}.svg").write_text(svg(64, 64, b))
+    # the two people (Dec 31): a magnifying glass over a sprout, and a laptop with code. They stand in for Maya and Daniel.
+    sprout = (f'<path d="M25,51 L25,40.5" fill="none" stroke="{FOREST}" stroke-width="2.6" stroke-linecap="round"/>'
+              f'<path d="M25,42.5 C22,34.8 14.5,33 10.8,35.8 C12.700,42.500 19.300,45.300 25,42.500 Z" fill="{LEAF}"/>'
+              f'<path d="M25,40.500 C27,32 35.500,29 40.200,32 C39.300,39.600 32.600,44.300 25,40.500 Z" fill="{FOREST}"/>')
+    expert = (f'<path d="M4,58 C12,49 38,49 46,58 Z" fill="{ROOT}"/>' + sprout
+              + f'<circle cx="26" cy="33" r="19" fill="none" stroke="{FOREST}" stroke-width="5"/>' + line("M40.5,47 L55,58", FOREST, 7))
+    builder = (f'<rect x="10" y="12" width="44" height="32" rx="4" fill="{FOREST}"/>'
+               f'<path d="M4,50 L60,50 Q59,56 54,56 L10,56 Q5,56 4,50 Z" fill="{ROOT}"/>'
+               + line("M25,21 L18,28 L25,35 M39,21 L46,28 L39,35", CREAM, 3.4) + line("M34.5,20 L29.5,36", "#a9d080", 3.4))
+    for n, b in (("tank", tank), ("can", can), ("food", food), ("harvest", basket), ("expert", expert), ("builder", builder)):
+        (OUT / f"icon-{n}.svg").write_text(svg(67 if n == "can" else 64, 64, b))   # the can is wider so its last drop isn't cut off
 
 
 if __name__ == "__main__":

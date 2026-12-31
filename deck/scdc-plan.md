@@ -142,3 +142,12 @@ Approved by Sheldon; built from prompts/2026-12-24-lean-look.md and deck/mock/le
 growth-1 and growth-2 are approved and set the style: real skin tones, dark green hair, our greens and browns, clear background. All seven are done and in the deck (slides 5, 9, 10, 14, 15). The handshake was dropped.
 
 - Dec 24 (Claude Code): investor terms (your firm paid back $2.0M first, then 80/20) added to NORTH_STAR.md. Slide 7, 14, 17, 18 small fixes applied; picture backgrounds made transparent.
+
+## The garden thread and new look (Sheldon, Dec 31)
+
+- **Thread:** we are the gardeners. Plant = we pair them. Water = we fund them. Sustain = we mentor them. These are key features 1, 2 and 3. The plain meaning always sits next to the garden word, because Advik's toddler test found that garden words alone hide the business.
+- **Where it runs:** 1 tagline, 4 two gardeners, 5 introduces the three parts, 6 the field, 7 the season, 8 the roots, 9 the seed, 10 growing it, 11 three promises, 13 six steps in three parts, 14 water, 15 sustain, 16 your money waters the garden, 17 the harvest, 18 plant the first ten.
+- **Stage names:** Step 1, 2, 3 (were Seed, Sprout, Bloom), so there is only one set of garden names.
+- **Colons:** only "Customer segment 1:", "Customer segment 2:", "Key feature 2:", "Key feature 3:". Scope, Urgency, Root cause and relevance, Feasibility and The ask are in the label above the headline, so the rubric words are still on the slide.
+- **People:** icons on 5, 9 and 10 (icon-expert.svg, icon-builder.svg, drawn in tools/make_art.py), and small on 4 and 8. Advik's drawings stay on 14 and 15.
+- **Font:** Poppins for everything. **Flower:** grows from 18 to 20.

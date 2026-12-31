@@ -412,3 +412,9 @@ Added here by hand (not from the old slides):
 ## Slide 1
 - We bring together people with great ideas and people who can build them.
 - We help them start a company with funding, guidance and the right partner.
+
+---
+
+## Changed on Dec 31
+
+The headlines and closing lines were reworded for the garden thread. The earlier wording of every slide is in commit 12c71f3 (web/content.js). In these notes, Seed, Sprout and Bloom now mean Step 1, Step 2 and Step 3.

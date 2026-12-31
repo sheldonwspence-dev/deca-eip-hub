@@ -825,3 +825,58 @@ table.cmp td { padding-top: 4px; padding-bottom: 4px; }
 .pers .pic { height: auto; max-height: 350px; max-width: 540px; border-radius: 0; }
 .lad .pic { height: 172px; object-fit: contain; object-position: center bottom; border-radius: 0; }
 .pr p, .ptext p, .ov .side p { text-wrap: balance; }
+
+/* ---------- Dec 31: Poppins, the garden thread, icons for the two people ---------- */
+.lean .lh { font-size: 38px; line-height: 1.2; letter-spacing: -.01em; }
+.lean .lsub { font-size: 22px; }
+.lean .lpunch { font-size: 26px; line-height: 1.3; }
+.lean .lpunch.long { font-size: 23px; top: 574px; text-wrap: balance; }
+.lean .sec span { margin-left: 14px; padding-left: 14px; border-left: 2px solid var(--line); color: var(--forest); }
+.track3 { position: absolute; right: 126px; top: 32px; display: flex; gap: 22px; }
+.track3 span { display: flex; align-items: center; gap: 7px; font-weight: 600; font-size: 19px; color: var(--muted); }
+.track3 span .ti { opacity: .4; }
+.track3 span.on { color: var(--forest); font-weight: 700; }
+.track3 span.on .ti { opacity: 1; }
+/* 4 */
+.team2 .fo h2 { font-size: 36px; } .team2 .role { font-size: 21px; } .team2 .fo p { font-size: 24px; } .fic { display: block; margin-bottom: 14px; }
+/* 5 */
+.ov2 { display: flex; align-items: center; gap: 46px; text-align: center; }
+.ov2 > div { width: 340px; } .ov2 .who { display: block; margin: 0 auto 16px; }
+.ov2 h2 { font: 700 32px/1.2 var(--font-display); color: var(--forest); } .ov2 p { font-size: 23px; line-height: 1.35; margin-top: 6px; text-wrap: balance; }
+/* 8 */
+.gapv span { font-size: 27px; } .gapv .gi { display: block; margin: 0 0 10px; } .gapv .l .gi { margin-left: auto; }
+/* 9, 10 */
+.face { width: 380px; height: 330px; flex: none; display: flex; align-items: center; justify-content: center; background: var(--tint); border-radius: 120px 10px 120px 10px; }
+.pers.mirror .face { border-radius: 10px 120px 10px 120px; }
+.pr h3 { font-size: 21px; } .pr p, .ptext p { font-size: 22px; } .ptext .big1 { font-size: 28px; }
+/* 11 */
+.three3 h2 { font-size: 29px; } .three3 p { font-size: 23px; }
+/* 12 */
+.ltable { font-size: 20px; }
+/* 13 */
+.parts { display: flex; justify-content: space-between; margin: 0 0 -46px; }
+.parts > div { height: 372px; background: var(--tint); border-radius: 60px 8px 60px 8px; padding: 14px 0 0; margin-bottom: -326px; }
+.parts b { display: flex; align-items: center; justify-content: center; gap: 10px; font: 700 27px/1.2 var(--font-display); color: var(--root); }
+.how6 { position: relative; } .how6 > svg, .hrow { position: relative; }
+.how6 > svg { margin-top: 62px; }
+.hrow h3 { font-size: 25px; } .hrow p { font-size: 19px; }
+/* 14 */
+.lad h3 { font-size: 25px; } .lad .amt { font-size: 46px; line-height: 1.2; } .lad p { font-size: 21px; }
+/* 16 */
+.lflow h2 { font-size: 23px; } .lflow p { font-size: 20px; }
+/* 17, 18 */
+.bignum { font-size: 128px; letter-spacing: -.03em; } .two2 p { font-size: 23px; } .leafask p { font-size: 23px; }
+.lean .lpunch.end { font-size: 34px; right: 40px; }
+/* cover and title */
+.lcover .nm { font-size: 80px; letter-spacing: -.02em; } .lcover .mid p { font-size: 28px; }
+.title .kicker { font-size: 52px; } .title .name { font-size: 40px; color: var(--forest); } .title .tline { font-size: 25px; font-weight: 600; margin-top: 4px; }
+.title .school, .title .people, .title .date { font-size: 24px; }
+.pers .face img { width: 230px; height: 230px; max-width: none; max-height: none; }
+.ov2 { align-items: flex-start; } .ov2 .mid { margin-top: 26px; }
+.gapv span, .gapv .l { text-align: center; } .gapv .gi, .gapv .l .gi { margin: 0 auto 10px; }
+.parts > div { height: 338px; margin-bottom: -292px; }
+.lean .lbody:has(.how6) { top: 166px; }
+.hrow > div { padding: 0 15px; } .hrow p { text-wrap: balance; }
+.three3 p { text-wrap: balance; }
+.bib { line-height: 1.05; column-gap: 24px; } .bib p { margin-bottom: 4px; }
+.money td { font-size: 20px; } .money td:first-child { width: 34%; white-space: nowrap; }

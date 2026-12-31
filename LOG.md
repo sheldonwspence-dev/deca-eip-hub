@@ -248,3 +248,8 @@ Format:
 - Produced: All seven drawings swapped in (tools/make_growth_art.py). Slides 14 and 15 resized so nothing is cropped or past the margins; "Our share so far" now fits on one line. No wording changed. Export and self-check pass. Tagged pre-new-art first. Recorded the month-18 goals and a conflict with slide 20. New tasks for both: interviews, evidence for 10-6-4, read aloud.
 - Files: [tools/make_growth_art.py](tools/make_growth_art.py), [web/deck.css](web/deck.css), [web/deck.js](web/deck.js), [deck/CommonGround-scdc-deck.pdf](deck/CommonGround-scdc-deck.pdf), [ADVIK_NOW.md](ADVIK_NOW.md), [STATUS.md](STATUS.md)
 - Correction: the pre-new-art tag could not be pushed. The version before the new art is commit ac25ccc.
+
+### 2026-12-31 — Sheldon — Claude (chat)
+- Asked: Fewer colons; drop the "Illustrative example" tags; make the flower end bigger; replace the pictures of Maya and Daniel with two simple icons; new font (chose Poppins); one garden thread (plant, water, sustain) through the whole deck; split the work with Advik.
+- Produced: All of it, in the deck. Export and self-check pass; all 20 slides viewed. New wording on slides 1, 4 to 11 and 13 to 18; no new claims, numbers or sources. Tasks split in STATUS.md and ADVIK_NOW.md. North-star changes proposed, not applied.
+- Files: [web/content.js](web/content.js), [web/theme.css](web/theme.css), [web/deck.css](web/deck.css), [web/deck.js](web/deck.js), [tools/make_art.py](tools/make_art.py), [deck/scdc-plan.md](deck/scdc-plan.md), [STATUS.md](STATUS.md), [ADVIK_NOW.md](ADVIK_NOW.md)

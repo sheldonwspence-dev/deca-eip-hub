@@ -10,7 +10,7 @@ This folder is the DECA district deck. It's plain HTML, CSS and JavaScript, with
 | `theme.css` | Every color, font and spacing value | Claude Code, from Advik's design notes |
 | `deck.css` | Layout for each slide type (uses `theme.css` values only) | Claude Code |
 | `deck.js` | Draws the slides, handles arrow keys and clicks, runs an overflow self-check | Claude Code |
-| `fonts/` | Source Sans 3 (SIL Open Font License, see `fonts/OFL.txt`) | — |
+| `fonts/` | Poppins (SIL Open Font License, see `fonts/OFL-poppins.txt`) | — |
 
 ## Preview locally
 

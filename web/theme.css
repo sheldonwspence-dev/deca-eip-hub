@@ -7,7 +7,7 @@
  * Look: the Common Ground growth look (locked in deck/scdc-plan.md): forest and leaf green,
  * and root brown on warm cream. No red anywhere. Original artwork only.
  *   - forest: headlines and main accents. leaf: big numbers and shapes, never body text.
- *   - root brown: section labels, "Their story" lines and the root line. The ask and the most
+ *   - root brown: section labels and the root line. The ask and the most
  *     important numbers are bold forest green, the darkest color on the slide.
  * Rules the deck's self-check enforces (deck.js ?check):
  *   - every text color has 4.5:1 contrast on its background (3:1 at 24 px and up);
@@ -16,26 +16,26 @@
  *   - nothing under --size-min (19px, about 14 pt).
  * The slide canvas is 1280 x 720 px (exactly 13.333 x 7.5 in at 96 px/in).
  */
-@font-face { font-family: "Deck Sans"; src: url("fonts/source-sans-3-400.woff2") format("woff2"); font-weight: 400; font-style: normal; }
-@font-face { font-family: "Deck Sans"; src: url("fonts/source-sans-3-600.woff2") format("woff2"); font-weight: 600; font-style: normal; }
-@font-face { font-family: "Deck Sans"; src: url("fonts/source-sans-3-700.woff2") format("woff2"); font-weight: 700; font-style: normal; }
-/* Headline display serif: Playfair Display (SIL OFL), upright for headlines, italic kept for "Their story" */
-@font-face { font-family: "Deck Display"; src: url("fonts/playfair-display-latin-800-normal.woff2") format("woff2"); font-weight: 800; font-style: normal; }
-@font-face { font-family: "Deck Display"; src: url("fonts/playfair-display-latin-900-normal.woff2") format("woff2"); font-weight: 900; font-style: normal; }
-@font-face { font-family: "Deck Display"; src: url("fonts/playfair-display-800-italic.woff2") format("woff2"); font-weight: 800; font-style: italic; }
-@font-face { font-family: "Deck Display"; src: url("fonts/playfair-display-900-italic.woff2") format("woff2"); font-weight: 900; font-style: italic; }
+/* Poppins everywhere (Sheldon, Dec 31; SIL Open Font License, see fonts/OFL-poppins.txt) */
+@font-face { font-family: "Deck Sans"; src: url("fonts/poppins-400.woff2") format("woff2"); font-weight: 400; font-style: normal; }
+@font-face { font-family: "Deck Sans"; src: url("fonts/poppins-400-italic.woff2") format("woff2"); font-weight: 400; font-style: italic; }
+@font-face { font-family: "Deck Sans"; src: url("fonts/poppins-600.woff2") format("woff2"); font-weight: 600; font-style: normal; }
+@font-face { font-family: "Deck Sans"; src: url("fonts/poppins-700.woff2") format("woff2"); font-weight: 700; font-style: normal; }
+@font-face { font-family: "Deck Sans"; src: url("fonts/poppins-700-italic.woff2") format("woff2"); font-weight: 700; font-style: italic; }
+@font-face { font-family: "Deck Display"; src: url("fonts/poppins-700.woff2") format("woff2"); font-weight: 700 900; font-style: normal; }
+@font-face { font-family: "Deck Display"; src: url("fonts/poppins-700-italic.woff2") format("woff2"); font-weight: 700 900; font-style: italic; }
 
 :root {
   /* Fonts */
   --font: "Deck Sans", sans-serif;            /* body */
-  --font-display: "Deck Display", serif;      /* headlines, big numbers */
+  --font-display: "Deck Display", sans-serif;      /* headlines, big numbers */
   --display-weight: 800;
 
   /* Colors */
   --cream: #fffaf0;        /* slide background (warm cream) */
   --forest: #126438;       /* headlines, main accents */
   --leaf: #649c40;         /* big numbers and shapes only, never body text */
-  --root: #84522f;         /* section labels, "Their story" lines, roots */
+  --root: #84522f;         /* section labels, roots */
   --ink: #2b211e;          /* dark warm ink: all body text */
   --muted: #5f5148;        /* secondary text (passes 4.5:1 on cream) */
   --tint: #eef2df;         /* the one highlighted leaf shape on a slide */

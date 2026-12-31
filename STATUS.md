@@ -1,6 +1,6 @@
 # Status
 
-Last updated: 2026-12-24, by Sheldon (Claude chat): all seven of Advik's drawings are in the deck
+Last updated: 2026-12-31, by Sheldon (Claude chat): garden thread, Poppins, icons, fewer colons
 
 ## Deadlines
 
@@ -15,6 +15,8 @@ Last updated: 2026-12-24, by Sheldon (Claude chat): all seven of Advik's drawing
 | **Feb 26-28, 2027** | **SCDC** |
 
 ## Current phase
+
+**Dec 31, latest: the garden thread runs through the whole deck.** We are the gardeners. Plant = pair, water = fund, sustain = mentor, with the plain meaning next to the garden word. Introduced on slide 5, promised on 11, shown step by step on 13, then one slide each. Also: Poppins font; no colons except "Customer segment 1:" and "Key feature 2:" (rubric words such as Scope and Urgency moved to the label above the headline); no "Illustrative example" tags; two icons (magnifying glass, laptop) replace Maya and Daniel's portraits on slides 5, 9 and 10; funding stages are Step 1, 2 and 3; the flower grows from slide 18 to 20. The deck before this is commit 12c71f3.
 
 **Dec 24, latest: Advik's art is in.** All seven drawings are on slides 5, 9, 10, 14 and 15 (made by tools/make_growth_art.py; restore point: commit ac25ccc). Slide 13 is "How it works." The design is settled; from here the work is evidence, the script and practice.
 
@@ -77,21 +79,24 @@ See [ADVIK_NOW.md](ADVIK_NOW.md). In short: (1) the eight growth drawings, by Ja
 
 ## In progress (with owner)
 
-| Task | Owner | Notes |
+| Task | Owner | By |
 |---|---|---|
-| Read the whole deck out loud once; note every stumble | Both | By Dec 31 |
-| Talk to 5 computer science students or new graduates (would you join a pair as a co-founder?) | Sheldon | By Jan 7; no names in the repo |
-| Talk to 5 PhD students or recent graduates (would you apply?) | Advik | By Jan 7; no names in the repo |
-| Evidence for 10 pairs, then 6, then 4 | Advik | By Jan 7 |
-| Script for the 15 minutes, split between us | Sheldon | Draft by Jan 3 |
-| One adult who doesn't know the idea reads the deck | Sheldon | By Jan 7 |
-| Ask Mr. Goodman: can we change the deck after Jan 11? | Sheldon | Before Jan 7 |
+| Read the new wording on slides 1 to 18; mark every line you wouldn't say | Sheldon | Jan 2 |
+| Write the spoken thread, one or two sentences a slide | Advik | Jan 3 |
+| Turn it into the full script, about 10 minutes, split between us | Sheldon | Jan 4 |
+| Test the thread on two people who have never heard of us | Advik | Jan 5 |
+| Talk to 5 computer science students or new graduates (would you join a pair?) | Sheldon | Jan 7; no names in the repo |
+| Talk to 5 PhD students or recent graduates (would you apply?) | Advik | Jan 7; no names in the repo |
+| Evidence for 10 pairs, then 6, then 4 | Advik | Jan 7 |
+| One adult who doesn't know the idea reads the deck | Sheldon | Jan 7 |
+| Ask Mr. Goodman: can we change the deck after Jan 11? | Sheldon | Jan 7 |
+| Submit | Sheldon | Jan 10 (due Mon Jan 11, 11:59pm) |
 
 ## Open decisions
 
-- [ ] **What we prove by month 18.** Sheldon agreed (Dec 24): 4 pairs with paying customers and at least 1 that has raised outside money. **One catch:** slide 20 has only 4 pairs reaching Bloom, and paying customers is Bloom's goal, so this needs every Bloom pair to succeed. Suggested instead: 4 pairs at Bloom, at least 2 with paying customers, at least 1 with outside money. Goes on slide 18 once settled.
+- [ ] **What we prove by month 18.** Sheldon agreed (Dec 24): 4 pairs with paying customers and at least 1 that has raised outside money. **One catch:** slide 20 has only 4 pairs reaching Step 3, and paying customers is Step 3's goal, so this needs every one of them to succeed. Suggested instead: 4 pairs at Step 3, at least 2 with paying customers, at least 1 with outside money. Goes on slide 18 once settled.
 - [x] **Investor terms:** your firm gets its $2.0M back first, then profit is split 80% to your firm and 20% to us (Sheldon and Advik, Dec 24).
-- [x] Plain words, garden pictures (Sheldon, Dec 24).
+- [x] Garden thread in the words again, always with the plain meaning beside it (Sheldon, Dec 31). Replaces "plain words, garden pictures" (Dec 24). Advik's reader test on Jan 5 is the check.
 - [ ] How we judge that an expert and a builder fit: Advik proposed five checks ([his file](outputs/advik/2026-12-24-scdc-rubric.md)). Sheldon to agree.
 - [ ] Why 10 pairs become 6 and then 4.
 - [ ] What mentors who don't invest get; what happens when a company fails; how long until Common Ground earns money.
@@ -99,6 +104,8 @@ See [ADVIK_NOW.md](ADVIK_NOW.md). In short: (1) the eight growth drawings, by Ja
 - [x] Final studio name: Common Ground (Sheldon, 2026-12-24). Replaces the ACSSpartners placeholder.
 
 ## Proposed north-star changes
+
+- (Claude chat, 2026-12-31) Decided by Sheldon; Advik still to agree; not applied: (1) the pair no longer has to be "labeled illustrative everywhere"; slides 9 and 10 say Maya and Daniel "stand for" a group, and slide 17 keeps "an example, not a forecast"; (2) stage names are Step 1, 2, 3 instead of Seed, Sprout, Bloom; (3) the thread is plant (pair), water (fund), sustain (mentor); (4) the font is Poppins.
 
 
 - (Claude Code, 2026-12-06) NORTH_STAR says body text is never red. The restyle prompt asked for red bold text on slide 5 (the ask row) and slide 12 (our row), so the self-check now allows red only when bold. Proposal: add "except bold red for the ask and our own row." Not applied.
