@@ -4,9 +4,9 @@
  * Rules (from NORTH_STAR.md):
  * - Every number must be a verified row in research/sources.md, or our own stated terms.
  * - Cite in APA in-text form, e.g. (NCSES, 2026). `bibliography` holds every source cited on a slide or said out loud (deck/what-we-say.md), and nothing else.
- * - No "Illustrative example" tag (Sheldon, Dec 31). Slides 9 and 10 say Maya and Daniel stand for a group instead; slide 17 keeps "not a forecast".
+ * - No "Illustrative example" tag (Sheldon, Dec 31). Slides 10 and 11 say Maya and Daniel stand for a group instead; slide 17 keeps "not a forecast".
  * - The thread: we are the gardeners. Seed = pair, Support = fund, Sustain = mentor (Sheldon, Dec 31). "Seed" only ever means pairing, never the expert's idea and never seed funding.
- * - Slide 11 is the model for word count. Anything cut goes in deck/what-we-say.md, which is what we say out loud.
+ * - Slide 5 (Seed, Support, Sustain) is the model for word count. Anything cut goes in deck/what-we-say.md, which is what we say out loud.
  * - Colons only in "Customer segment 1:" and "Key feature 2:". Rubric words like Scope and Urgency sit in the label above the headline (`topic`).
  * - `quote` is a real student's exact words, logged in research/quotes.md. Never reword it.
  * - `track` lights up the seed, support, sustain marker: 0, 1 or 2. Slide 13 shows all three itself.
@@ -37,10 +37,10 @@ window.DECK = {
       type: "toc",
       headline: "Table of Contents",
       items: [
-        ["I. Overview", 4, "The idea, our customers, the problem"],
-        ["II. Business Opportunity", 6, "Scope, urgency, root cause, relevance"],
-        ["III. Customer Segments", 9, "Needs, behaviors, challenges, why these segments"],
-        ["IV. Unique Value Proposition", 11, "What makes us different, why it matters, compared with other options"],
+        ["I. Overview", 4, "Who we are, what we do, the problem"],
+        ["II. Business Opportunity", 7, "Scope, urgency, root cause, relevance"],
+        ["III. Customer Segments", 10, "Needs, behaviors, challenges, why these segments"],
+        ["IV. Unique Value Proposition", 12, "What makes us different, why it matters, compared with other options"],
         ["V. Solution", 13, "Key features, how they solve the problem, feasibility"],
         ["VI. Conclusion", 17], ["VII. Bibliography", 19], ["VIII. Appendix", 20]
       ]
@@ -55,30 +55,39 @@ window.DECK = {
       punch: "Together, *we bring the investors.*"
     },
     /* 5 */ {
+      type: "lean", kind: "three", section: "I. Overview", topic: "What we do",
+      headline: "Here's how *we garden.*",
+      items: [
+        ["Seed", "We pair two people", "icon-seed.svg"],
+        ["Support", "We fund them in steps", "icon-can.svg"],
+        ["Sustain", "We give them a mentor", "icon-sprout.svg"]
+      ], hi: 0
+    },
+    /* 6 */ {
       type: "lean", kind: "pair", section: "I. Overview",
       headline: "We grow companies *from two people who rarely meet.*",
       left: ["Experts", "know a problem worth solving"], right: ["AI builders", "are looking for one"]
     },
-    /* 6 */ {
+    /* 7 */ {
       type: "lean", kind: "sprouts", section: "II. Business Opportunity", topic: "Scope",
       headline: "Experts are everywhere. *Most skip academia.*",
       outside: 60, inside: 40,
       src: "Per 100 new U.S. PhDs with jobs lined up. NCSES, 2026"
     },
-    /* 7 */ {
+    /* 8 */ {
       type: "lean", kind: "bars", section: "II. Business Opportunity", topic: "Urgency",
       headline: "This is the season. *AI made builders faster.*",
       bars: [["Without AI", 100, ""], ["With AI", 44, "55.8% faster"]],
       src: "One coding task in a controlled experiment. Peng et al., 2023"
     },
-    /* 8 */ {
+    /* 9 */ {
       type: "lean", kind: "roots", section: "II. Business Opportunity", topic: "Root cause and relevance",
       headline: "Mixed-skill teams last longer. *Fewer form.*",
       left: "The expert", right: "The AI builder",
       punch: "If they never meet, *your firm never funds them.*",
       src: "Acabbi et al., 2026"
     },
-    /* 9 */ {
+    /* 10 */ {
       type: "lean", kind: "persona", section: "III. Customer Segments", icon: "expert",
       quote: ["We are taught for so many years how to conduct research, but nobody tells you how to make it an actual company.", "PhD student, UChicago, December 2026"],
       headline: "Customer segment 1: *Maya, the expert.*",
@@ -89,7 +98,7 @@ window.DECK = {
       ],
       punch: "Why experts? *They bring the idea.*"
     },
-    /* 10 */ {
+    /* 11 */ {
       type: "lean", kind: "persona", section: "III. Customer Segments", icon: "builder", mirror: true,
       quote: ["It's easy to find people who act like they know what's going on, it's hard to find someone who actually knows.", "Computer science student, UC Berkeley, December 2026"],
       headline: "Customer segment 2: *Daniel, the AI builder.*",
@@ -99,15 +108,6 @@ window.DECK = {
         ["Challenges", "No idea"]
       ],
       punch: "Why builders? *They make it grow.*"
-    },
-    /* 11 */ {
-      type: "lean", kind: "three", section: "IV. Unique Value Proposition",
-      headline: "Bring the idea. *We'll help you grow it.*",
-      items: [
-        ["Seed", "A partner, tested first", "icon-seed.svg"],
-        ["Support", "Funding in three steps", "icon-can.svg"],
-        ["Sustain", "A mentor for hard calls", "icon-sprout.svg"]
-      ], hi: 0
     },
     /* 12 */ {
       type: "lean", kind: "plots", section: "IV. Unique Value Proposition", topic: "Other options",

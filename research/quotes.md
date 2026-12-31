@@ -26,8 +26,8 @@ Real answers from real students. This is our only first-hand proof that people w
 
 ## Where the best ones go
 
-- Best expert quote: slide 9, in the leaf under the symbol. Best builder quote: slide 10, same place. About 20 words at most.
-- The count ("we talked to 10 students, 7 would apply"): say it out loud on slide 8, or use it in Q&A.
+- Best expert quote: slide 10, in the leaf under the symbol. Best builder quote: slide 11, same place. About 20 words at most.
+- The count ("we talked to 10 students, 7 would apply"): say it out loud on slide 9, or use it in Q&A.
 
 ## Answers
 
@@ -36,6 +36,6 @@ Real answers from real students. This is our only first-hand proof that people w
 | 1 | Computer science student, UC Berkeley | December 2026 | Not recorded yet | "I've had so much trouble to finding somebody who really knows the technicality of a given issue. It's easy to find people who act like they know what's going on, its hard to find someone who actually knows." | Yes (Sheldon confirmed Dec 31) |
 | 2 | PhD student, UChicago | December 2026 | Not recorded yet | "We are taught for so many years how to conduct research, but nobody tells you how to make it an actual company." | Yes (Sheldon confirmed Dec 31) |
 
-**On slides:** #2 is on slide 9, whole. #1 is on slide 10, second sentence only, with the missing apostrophe in "its" added; nothing else changed.
+**On slides:** #2 is on slide 10, whole. #1 is on slide 11, second sentence only, with the missing apostrophe in "its" added; nothing else changed.
 
 **What these show:** both describe the problem. Neither says they would apply or join, so don't use them as proof of demand.

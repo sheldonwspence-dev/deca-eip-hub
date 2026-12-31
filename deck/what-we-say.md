@@ -12,35 +12,39 @@ Everything we took off the slides but still want the judge to hear, slide by sli
 - Advik: "I worked in a university innovation office, helping PhD researchers see the business in their research. I find the experts."
 - "One of us brings the builders. One brings the experts. Both of us bring the investors."
 
-**Slide 5: What we do**
+**Slide 5: Seed, support, sustain**
 
-- **"We seed, support and sustain. That means we pair them, fund them and mentor them."**
+- "We're gardeners for companies. We seed, we support, we sustain."
+- **"When we say seed, we mean pairing two people. The money comes in support."** Investors hear "seed" and think of seed funding, so say this early.
+
+**Slide 6: Two people who rarely meet**
+
 - **"We take a share of each company, so we earn when it succeeds."**
 - **"Your $2.0M starts the first 10 pairs."**
 - "Experts know the problem. Builders can build the answer. They rarely meet, so good ideas go unbuilt."
 
 ## Business opportunity
 
-**Slide 6: Scope**
+**Slide 7: Scope**
 
 - **"Of 100 new U.S. PhDs with jobs lined up, 60 are outside academia. Twenty years ago it was 44."** (NCSES, 2026)
 - "It's a wide field, and it's getting wider."
 - "Any field works, as long as the company would be mostly software."
 
-**Slide 7: Urgency**
+**Slide 8: Urgency**
 
 - **"In one controlled experiment, developers with AI finished the same coding task 55.8% faster."** (Peng et al., 2023)
 - **"But for 57% of researchers, a lack of training and guidelines is a main barrier to using AI."** (Research Information, 2025)
 - "So builders just got faster, and experts need one more than ever."
 
-**Slide 8: Root cause and relevance**
+**Slide 9: Root cause and relevance**
 
 - **"Teams with similar talent but different specialties build longer-lasting companies. Yet those founders are less likely to team up."** (Acabbi et al., 2026)
 - "If the roots never meet, your firm never gets the chance to fund the company."
 
 ## Customers
 
-**Slide 9: Maya, the expert**
+**Slide 10: Maya, the expert**
 
 - **"Maya studies soil. She stands for new PhDs and recent graduates in any field."**
 - **Needs:** "She needs a builder and funding."
@@ -49,7 +53,7 @@ Everything we took off the slides but still want the judge to hear, slide by sli
 - **"We chose experts because they bring a problem they know firsthand."**
 - "She grew up around farms that lost harvests to worn-out soil."
 
-**Slide 10: Daniel, the AI builder**
+**Slide 11: Daniel, the AI builder**
 
 - **"Daniel stands for recent computer science graduates and AI engineers."**
 - **Needs:** "He needs a problem worth solving."
@@ -60,13 +64,11 @@ Everything we took off the slides but still want the judge to hear, slide by sli
 
 ## What makes us different
 
-**Slide 11: Our value proposition**
+**Slide 12: Other options**
 
-- "We make three promises to every expert: we seed, we support, we sustain."
-- **"When we say seed, we mean finding the right partner. The money comes in support."** Investors hear "seed" and think of seed funding, so say this early.
-- "The expert brings the idea, and keeps it."
+- **"To the expert, we say: bring the idea, and we'll help you grow it. You keep the idea."**
 
-**Slide 12: Other options.** Point at each picture and say one line.
+Then point at each picture and say one line.
 
 - **Y Combinator Co-Founder Matching:** "It's free, but you search for a partner yourself. No money, no mentor." (Y Combinator, n.d.)
 - **Entrepreneur First:** "You join alone and find a partner during a three-month program. They invest $125K for 8%, plus an optional $125K." (Entrepreneur First, n.d., U.S. terms)

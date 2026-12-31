@@ -278,3 +278,8 @@ Format:
 - Asked: Change the three words to Seed, Support, Sustain; cut most slides down to the level of slide 11; pictures instead of the table on slide 12; keep a running list of everything we still want to say.
 - Produced: All of it. Slides 4 to 18 went from 776 to 526 words. Slide 12 is four garden pictures. Also changed so "seed" has one meaning: slide 11 "Bring the idea" (was "Bring the seed") and slide 9 "They bring the idea." Also cut, beyond his list: the bottom lines on 6 and 7; shortened on 8, 9 and 10. New deck/what-we-say.md. No new claims, numbers or sources. Export and self-check pass; all 20 slides viewed.
 - Files: [web/content.js](web/content.js), [web/deck.js](web/deck.js), [web/deck.css](web/deck.css), [deck/what-we-say.md](deck/what-we-say.md), [deck/speaker-notes.md](deck/speaker-notes.md), [deck/scdc-plan.md](deck/scdc-plan.md), [STATUS.md](STATUS.md), [ADVIK_NOW.md](ADVIK_NOW.md)
+
+### 2026-12-31 — Sheldon — Claude (chat)
+- Asked: Put Seed, Support, Sustain right after our names instead of on page 11.
+- Produced: It is slide 5 now, with the headline "Here's how we garden." and captions that work before the judge has met the expert ("We pair two people," "We fund them in steps," "We give them a mentor"). Slides renumbered, table of contents, spoken lines, source and quote slide numbers updated. Speaking parts follow the slides they were on. Export and self-check pass; changed slides viewed.
+- Files: [web/content.js](web/content.js), [deck/what-we-say.md](deck/what-we-say.md), [deck/scdc-plan.md](deck/scdc-plan.md), [deck/speaker-notes.md](deck/speaker-notes.md), [research/sources.md](research/sources.md), [research/quotes.md](research/quotes.md), [STATUS.md](STATUS.md), [ADVIK_NOW.md](ADVIK_NOW.md)

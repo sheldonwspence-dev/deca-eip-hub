@@ -12,6 +12,7 @@ Last updated: 2026-12-31, by Sheldon (Claude chat). Full plan: [deck/scdc-plan.m
 
 - The three words are now **Seed** (we pair them), **Support** (we fund them) and **Sustain** (we mentor them). They replace plant, water, sustain.
 - "Seed" only means pairing. Never use it for the expert's idea or for seed funding.
+- Seed, Support, Sustain is now slide 5, right after our names. The old slides 5 to 10 each moved back one.
 - Slide 12 is four pictures instead of a table.
 - Everything we took off the slides is in [deck/what-we-say.md](deck/what-we-say.md). The bold lines are must-says, because no slide says them anymore.
 - Poppins font, almost no colons, and symbols instead of drawings of people. Your drawings are safe in [outputs/advik/](outputs/advik/).
@@ -20,13 +21,13 @@ Last updated: 2026-12-31, by Sheldon (Claude chat). Full plan: [deck/scdc-plan.m
 
 Your half of this round:
 
-1. **Edit the spoken lines, by Jan 3.** Start from [deck/what-we-say.md](deck/what-we-say.md), slides 4 to 18. Make them sound like us and keep every bold line. Rules: say the plain meaning after Seed, Support or Sustain; no numbers or claims that aren't there or in [research/sources.md](research/sources.md); no reading the slide aloud. You speak on 4 (your half), 6, 8, 9, 11, 13, 15 and 17. Sheldon speaks on 4 (his half), 5, 7, 10, 12, 14, 16 and 18. Edit both parts; he will edit his.
-2. **Test the thread on two people who have never heard of us, by Jan 5.** Show them the deck without explaining anything. Then ask: What does this company do? What do seed, support and sustain mean? Who are the two icons on slide 5? Write down their exact words, no names. If they can't say what the business does, the thread is getting in the way and we cut it back.
+1. **Edit the spoken lines, by Jan 3.** Start from [deck/what-we-say.md](deck/what-we-say.md), slides 4 to 18. Make them sound like us and keep every bold line. Rules: say the plain meaning after Seed, Support or Sustain; no numbers or claims that aren't there or in [research/sources.md](research/sources.md); no reading the slide aloud. You speak on 4 (your half), 5, 7, 9, 10, 13, 15 and 17. Sheldon speaks on 4 (his half), 6, 8, 11, 12, 14, 16 and 18. Edit both parts; he will edit his.
+2. **Test the thread on two people who have never heard of us, by Jan 5.** Show them the deck without explaining anything. Then ask: What does this company do? What do seed, support and sustain mean? Who are the two icons on slide 6? Write down their exact words, no names. If they can't say what the business does, the thread is getting in the way and we cut it back.
 3. **Say yes or push back** on Seed, Support, Sustain, the font and the four pictures on slide 12. One line is enough.
 
 Still open from last time (skip any you've finished, and send Sheldon what you have):
 
-4. **Student quotes: done.** We have two good ones, on slides 9 and 10. No more outreach needed.
+4. **Student quotes: done.** We have two good ones, on slides 10 and 11. No more outreach needed.
 5. **Evidence for our 10 to 6 to 4 plan, by Jan 7.** One or two real sources on how many very early startups make it from one stage to the next. Exact wording, who was counted, and the year. If the real numbers are worse than ours, say so.
 
 ## Rules for ChatGPT

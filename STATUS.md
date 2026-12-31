@@ -1,6 +1,6 @@
 # Status
 
-Last updated: 2026-12-31, by Sheldon (Claude chat): Seed, Support, Sustain; another third of the words cut; spoken lines saved
+Last updated: 2026-12-31, by Sheldon (Claude chat): Seed, Support, Sustain is now slide 5
 
 ## Deadlines
 
@@ -16,7 +16,9 @@ Last updated: 2026-12-31, by Sheldon (Claude chat): Seed, Support, Sustain; anot
 
 ## Current phase
 
-**Dec 31, latest: Seed, Support, Sustain, and a second cut.** The three words changed from plant, water, sustain (Sheldon): Seed = pair, Support = fund, Sustain = mentor. Slides 4 to 18 went from 776 to 526 words, headlines and labels included (a stricter count than the 800 below). The line under the headline is gone everywhere, slide 12 is four pictures instead of a table, and slide 11 is the model for how little a slide should say. Everything cut is in [deck/what-we-say.md](deck/what-we-say.md).
+**Dec 31, latest: Seed, Support, Sustain is slide 5,** right after our names (it was slide 11). Old slides 5 to 10 are now 6 to 11; 12 to 20 did not move. Overview 4, Business Opportunity 7, Customer Segments 10, Unique Value Proposition 12. Its headline is "Here's how we garden." because "Bring the idea. We'll help you grow it." talks to the expert, whom the judge has not met yet; that line is now said out loud on 12. **Notes below this line use the old numbers.**
+
+**Dec 31, earlier: Seed, Support, Sustain, and a second cut.** The three words changed from plant, water, sustain (Sheldon): Seed = pair, Support = fund, Sustain = mentor. Slides 4 to 18 went from 776 to 526 words, headlines and labels included (a stricter count than the 800 below). The line under the headline is gone everywhere, slide 12 is four pictures instead of a table, and slide 11 is the model for how little a slide should say. Everything cut is in [deck/what-we-say.md](deck/what-we-say.md).
 
 - **Some scored questions are now answered only out loud.** They are the bold lines in what-we-say.md: who the customers are in detail (9, 10), why it matters to the investor (12), key feature 1 (13), what each step of money buys and what the percentages mean (14), feasibility (16) and the month-18 goals (18). If anyone scores the deck without hearing us, those go back on a slide.
 - **"Seed" means pairing, not seed funding and not the idea.** Slide 11's headline is now "Bring the idea" and slide 9 says "They bring the idea," so the word has one meaning.

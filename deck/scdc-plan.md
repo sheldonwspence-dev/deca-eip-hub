@@ -161,3 +161,4 @@ growth-1 and growth-2 are approved and set the style: real skin tones, dark gree
 - **Slide 12:** four garden pictures. Scattered seeds (Y Combinator Co-Founder Matching), a plant moved to a pot (Entrepreneur First), a greenhouse (FreeFlow), two roots and one plant (us).
 - **Slide 14:** only the money and our share. Slide 14 no longer shows Step 1, 2, 3; the appendix (slide 20) still does.
 - **What we say:** [what-we-say.md](what-we-say.md).
+- **Slide order (Sheldon, Dec 31, latest):** Seed, Support, Sustain is slide 5, right after our names. Old 5 to 10 are now 6 to 11. Slide numbers above this line are the old ones.

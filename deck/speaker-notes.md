@@ -540,3 +540,5 @@ Word for word, by slide. Say these out loud or keep them for questions.
 ## Cut on Dec 31, second cut (Seed, Support, Sustain)
 
 The spoken version of everything cut here is in [what-we-say.md](what-we-say.md). The slides before this cut, word for word, are in commit 197910c (web/content.js), including the slide 12 table.
+
+**Slide numbers in this file are from before Seed, Support, Sustain moved to slide 5 (Dec 31).** Old 5 to 10 are now 6 to 11, and old 11 is now 5. Old slide 11 wording: "Bring the idea. We'll help you grow it."; "A partner, tested first"; "Funding in three steps"; "A mentor for hard calls".
