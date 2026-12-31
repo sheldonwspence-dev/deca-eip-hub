@@ -1,6 +1,6 @@
 # Status
 
-Last updated: 2026-12-31, by Sheldon (Claude chat): garden thread, Poppins, icons, fewer colons
+Last updated: 2026-12-31, by Sheldon (Claude chat): 20% fewer words; rules rechecked
 
 ## Deadlines
 
@@ -16,7 +16,9 @@ Last updated: 2026-12-31, by Sheldon (Claude chat): garden thread, Poppins, icon
 
 ## Current phase
 
-**Dec 31, latest: first real student quotes are in the deck.** UChicago on slide 9, UC Berkeley on slide 10, logged in [research/quotes.md](research/quotes.md). They show the problem is real, not yet that students would sign up.
+**Dec 31, latest: fewer words.** Slides 4 to 18 went from 997 to 800 words, headlines and labels included. The guidelines set no minimum. Every question in the outline is still answered on a slide; cut lines are in [deck/speaker-notes.md](deck/speaker-notes.md). Sheldon: use the two student quotes we have, no more outreach needed.
+
+**Dec 31: first real student quotes are in the deck.** UChicago on slide 9, UC Berkeley on slide 10, logged in [research/quotes.md](research/quotes.md). They show the problem is real, not yet that students would sign up.
 
 **Dec 31: the garden thread runs through the whole deck.** We are the gardeners. Plant = pair, water = fund, sustain = mentor, with the plain meaning next to the garden word. Introduced on slide 5, promised on 11, shown step by step on 13, then one slide each. Also: Poppins font; no colons except "Customer segment 1:" and "Key feature 2:" (rubric words such as Scope and Urgency moved to the label above the headline); no "Illustrative example" tags; symbols replace every drawing of people (5, 9, 10, 14, 15), and slide 4 has no pictures. The names Maya and Daniel are only on slides 9 and 10; funding stages are Step 1, 2 and 3; the flower grows from slide 18 to 20. The deck before this is commit 12c71f3.
 
@@ -83,16 +85,13 @@ See [ADVIK_NOW.md](ADVIK_NOW.md). In short: (1) the eight growth drawings, by Ja
 
 | Task | Owner | By |
 |---|---|---|
-| Ask both quoted students: would you apply or join, and why or why not? ([log](research/quotes.md)) | Sheldon | Jan 3 |
 | Read the new wording on slides 1 to 18; mark every line you wouldn't say | Sheldon | Jan 2 |
 | Write the spoken thread, one or two sentences a slide | Advik | Jan 3 |
 | Turn it into the full script, about 10 minutes, split between us | Sheldon | Jan 4 |
 | Test the thread on two people who have never heard of us | Advik | Jan 5 |
-| Quotes from 5 computer science students ([questions and rules](research/quotes.md)) | Sheldon | Jan 7; no names in the repo |
-| Quotes from 5 PhD students ([questions and rules](research/quotes.md)) | Advik | Jan 7; no names in the repo |
 | Evidence for 10 pairs, then 6, then 4 | Advik | Jan 7 |
 | One adult who doesn't know the idea reads the deck | Sheldon | Jan 7 |
-| Ask Mr. Goodman: can we change the deck after Jan 11? | Sheldon | Jan 7 |
+| Ask Mr. Goodman: (1) can we change the deck after Jan 11? (2) do we both need to sign the Statement of Assurances, and where does it go? | Sheldon | Jan 7 |
 | Submit | Sheldon | Jan 10 (due Mon Jan 11, 11:59pm) |
 
 ## Open decisions

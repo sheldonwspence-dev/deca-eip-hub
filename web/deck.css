@@ -893,3 +893,14 @@ table.cmp td { padding-top: 4px; padding-bottom: 4px; }
 .face cite { font-style: normal; font-size: 19px; color: var(--muted); margin-top: 12px; }
 .pers:has(blockquote) { gap: 48px; }
 .pers:has(blockquote) .ptext { width: 560px; }
+/* Dec 31: fewer words, so the ones left can be bigger */
+.pr { margin-bottom: 26px; } .pr h3 { font-size: 25px; } .pr p { font-size: 26px; }
+.team2 .fo p { font-size: 25px; }
+.three3 p { font-size: 25px; }
+.ltable { font-size: 22px; } .ltable td { padding: 15px 14px; }
+.hrow h3 { font-size: 27px; } .hrow p { font-size: 22px; }
+.lad h3 { font-size: 26px; } .lad p { font-size: 23px; }
+.trio p { font-size: 24px; } .tnote { font-size: 24px; }
+.lflow p { font-size: 21px; } .two2 p { font-size: 25px; }
+.team2 { align-items: flex-start; } .team2 .amp { margin-top: -14px; }
+.ltable { font-size: 21px; } .ltable td:first-child { width: 290px; } .ltable td:nth-child(2) { white-space: nowrap; }

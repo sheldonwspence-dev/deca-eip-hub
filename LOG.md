@@ -268,3 +268,8 @@ Format:
 - Asked: Confirmed both students agreed to be quoted; one is a computer science student, the other a PhD student.
 - Produced: Updated both labels on slides 9 and 10 and the quote log. Still open: would they apply or join?
 - Files: [web/content.js](web/content.js), [research/quotes.md](research/quotes.md), [STATUS.md](STATUS.md)
+
+### 2026-12-31 — Sheldon — Claude (chat)
+- Asked: Recheck the guidelines; if nothing penalizes it, cut words. Use the quotes we have.
+- Produced: No rule against short slides. Slides 4 to 18 cut from 997 to 800 words and the remaining text enlarged; no claim made stronger, no numbers changed. Rules saved to deck/after-districts.md, cut lines to deck/speaker-notes.md. Export and self-check pass; all 20 slides viewed.
+- Files: [web/content.js](web/content.js), [web/deck.css](web/deck.css), [deck/speaker-notes.md](deck/speaker-notes.md), [deck/after-districts.md](deck/after-districts.md), [STATUS.md](STATUS.md), [ADVIK_NOW.md](ADVIK_NOW.md)

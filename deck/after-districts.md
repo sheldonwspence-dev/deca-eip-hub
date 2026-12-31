@@ -85,3 +85,12 @@ Other questions from Advik's toddler test that the deck doesn't answer: how we j
 - The judge may refer to the pitch deck during the presentation, so assume they have it.
 - The guidelines don't mention laptops or showing something that isn't in the submitted deck. **Ask Mr. Goodman.**
 - Source: https://cdn.prod.website-files.com/635c470cc81318fc3e9c1e0e/6a3c727b824720be717aa59f_HS_EIP_Guidelines.pdf
+
+## Rules check (official 2026-27 EIP guidelines and DECA Direct, read Dec 31)
+
+- **No rule on how much text a slide needs, and no penalty for too little.** The guidelines set no word, bullet or font-size limits. (This year's one-page penalty checklist PDF could not be opened; the guidelines and DECA's advisor guide on penalties were read.)
+- **The judge sees the deck, before and during.** DECA says the score is based on the presentation and the pitch deck together; there is no separate deck score. So each question in the outline still needs an answer on a slide.
+- **What each section must answer:** Overview: the idea, the market need, the value it creates. Business Opportunity: the need, why it matters, root causes, scope, urgency. Customer Segments: who, their needs, behaviors and challenges, why these segments. Unique Value Proposition: one clear proposition, why it's innovative, how it compares. Solution: key features, how they meet the need, feasibility. Conclusion: takeaways on feasibility and impact.
+- **Things that do cost points:** each slide over 20 (5 points); missing or out-of-order sections; a section without a title; numbering that isn't continuous; not 16:9; no signed Statement of Assurances and Academic Integrity (15 points at ICDC; ask Mr. Goodman how state handles it).
+- **Showing a website is allowed at ICDC:** members may use any visual aid that meets the presentation guidelines, not only the submitted deck. Confirm for state.
+- Sources: https://cdn.prod.website-files.com/635c470cc81318fc3e9c1e0e/6a3c727b824720be717aa59f_HS_EIP_Guidelines.pdf ; https://www.decadirect.org/articles/pitch-decks-your-questions-answered ; https://www.decadirect.org/articles/helping-your-deca-members-avoid-penalty-points-a-guide-for-advisors

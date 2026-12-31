@@ -418,3 +418,119 @@ Added here by hand (not from the old slides):
 ## Changed on Dec 31
 
 The headlines and closing lines were reworded for the garden thread. The earlier wording of every slide is in commit 12c71f3 (web/content.js). In these notes, Seed, Sprout and Bloom now mean Step 1, Step 2 and Step 3.
+
+---
+
+## Cut on Dec 31 (fewer words on the slides)
+
+Word for word, by slide. Say these out loud or keep them for questions.
+
+**Slide 4**
+
+- Former AI engineer. Finds and tests the builders.
+- Worked in a university innovation office. Finds the experts.
+
+**Slide 5**
+
+- We plant, water and sustain. That means we pair them, fund them and mentor them.
+
+**Slide 7**
+
+- In one controlled experiment, developers with AI finished a coding task in 44% of the time.
+- Same task
+- Experts need one. 57% of researchers name a lack of guidelines and training as a main barrier to using AI.
+
+**Slide 8**
+
+- Teams with similar talent and different specialties last longer. Those founders team up less.
+
+**Slide 9**
+
+- Maya stands for new PhDs and recent graduates in any field, with mostly software ideas.
+- Why she cares
+- She grew up around farms that lost harvests to worn-out soil.
+- A builder, funding, AI skills.
+- Uses AI chat tools. Can't build software.
+- Investors want a team.
+- We chose experts because they bring the seed, a real problem they know from the inside.
+
+**Slide 10**
+
+- Daniel stands for recent computer science graduates and AI engineers who want to co-found.
+- Why he cares
+- Wants to build and own a company that solves a meaningful problem.
+- A problem worth solving.
+- Builds side projects fast with AI.
+- Nothing he'd want to spend years building.
+- We chose builders because they can grow it, fast, once they have a problem worth solving.
+
+**Slide 11**
+
+- Three promises to every expert, kept until investors can back the company.
+- We find and test the right partner.
+- We fund the pair in three steps.
+- A mentor helps with the hard calls.
+
+**Slide 12**
+
+- Who brings the idea?
+- Who finds the partner?
+- Who gives money and guidance?
+- What share do they take?
+- Anyone who joins
+- You, with a tool
+- No one. Free.
+- Entrepreneur First, in three months
+- $125K, plus optional second $125K (U.S.)
+- The studio hires a founder
+- We find tested builders
+- Up to $250K, plus mentors
+- 12–18% in total
+- Y Combinator, n.d.; Entrepreneur First, n.d.; FreeFlow Ventures, n.d.
+
+**Slide 13**
+
+- Planting is key feature 1. We test every pair first, because the right people rarely meet.
+- An expert sends one page
+- Need, software, rights
+- Five tests, then two yeses
+- $50K, $75K, $125K
+- A mentor for hard calls
+- You're paid first
+
+**Slide 14**
+
+- Investors want a team first. We fund the pair early, and later steps depend on results.
+- to build a first version
+- to win users who stay
+- We now hold 7–9%
+- to win paying customers
+- We now hold 12–18%
+
+**Slide 15**
+
+- People problems sink startups. A mentor helps the pair through them.
+- wants to launch in one county
+- wants to launch in three
+- Harvard Business School's Noam Wasserman has said research suggests people problems cause almost two-thirds of startup failures.
+- CKGSB Knowledge, 2013
+
+**Slide 16**
+
+- No new technology to invent, and no more than $50,000 on any first step.
+- Your $2.0M back first, then 80% of the profit to you and 20% to us.
+
+**Slide 17**
+
+- What one pair could be part of.
+- to your firm if one company sells for $50M and we own 15%. You put in $2.0M.
+
+**Slide 18**
+
+- 10 pairs  ·  18 months  ·  first pick on every next round
+
+**Slide 20**
+
+- Finding people, pairing, mentors, legal review of idea rights
+- About 10%, extra support for the strongest pairs
+- These are planning assumptions, not results. Later steps depend on goals and available money.
