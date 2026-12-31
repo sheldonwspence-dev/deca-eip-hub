@@ -83,7 +83,7 @@ See [ADVIK_NOW.md](ADVIK_NOW.md). In short: (1) the eight growth drawings, by Ja
 
 | Task | Owner | By |
 |---|---|---|
-| Confirm for the two quotes on slides 9 and 10: OK to quote, their field, and would they apply or join? ([log](research/quotes.md)) | Sheldon | Jan 3; pull the quote if it's a no |
+| Ask both quoted students: would you apply or join, and why or why not? ([log](research/quotes.md)) | Sheldon | Jan 3 |
 | Read the new wording on slides 1 to 18; mark every line you wouldn't say | Sheldon | Jan 2 |
 | Write the spoken thread, one or two sentences a slide | Advik | Jan 3 |
 | Turn it into the full script, about 10 minutes, split between us | Sheldon | Jan 4 |

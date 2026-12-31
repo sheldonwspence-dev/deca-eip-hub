@@ -33,8 +33,8 @@ Real answers from real students. This is our only first-hand proof that people w
 
 | # | Role and school | Date | Would they apply or join? | Exact words | OK to quote? |
 |---|---|---|---|---|---|
-| 1 | Student, UC Berkeley (field to confirm) | December 2026 | Not recorded yet | "I've had so much trouble to finding somebody who really knows the technicality of a given issue. It's easy to find people who act like they know what's going on, its hard to find someone who actually knows." | To confirm |
-| 2 | Student, UChicago (field to confirm) | December 2026 | Not recorded yet | "We are taught for so many years how to conduct research, but nobody tells you how to make it an actual company." | To confirm |
+| 1 | Computer science student, UC Berkeley | December 2026 | Not recorded yet | "I've had so much trouble to finding somebody who really knows the technicality of a given issue. It's easy to find people who act like they know what's going on, its hard to find someone who actually knows." | Yes (Sheldon confirmed Dec 31) |
+| 2 | PhD student, UChicago | December 2026 | Not recorded yet | "We are taught for so many years how to conduct research, but nobody tells you how to make it an actual company." | Yes (Sheldon confirmed Dec 31) |
 
 **On slides:** #2 is on slide 9, whole. #1 is on slide 10, second sentence only, with the missing apostrophe in "its" added; nothing else changed.
 

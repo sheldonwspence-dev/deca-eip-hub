@@ -86,7 +86,7 @@ window.DECK = {
     },
     /* 9 */ {
       type: "lean", kind: "persona", section: "III. Customer Segments", icon: "expert",
-      quote: ["We are taught for so many years how to conduct research, but nobody tells you how to make it an actual company.", "UChicago student, December 2026"],
+      quote: ["We are taught for so many years how to conduct research, but nobody tells you how to make it an actual company.", "PhD student, UChicago, December 2026"],
       headline: "Customer segment 1: *Maya, the expert.*",
       sub: "Maya stands for new PhDs and recent graduates in any field, with mostly software ideas.",
       rows: [
@@ -99,7 +99,7 @@ window.DECK = {
     },
     /* 10 */ {
       type: "lean", kind: "persona", section: "III. Customer Segments", icon: "builder", mirror: true,
-      quote: ["It's easy to find people who act like they know what's going on, it's hard to find someone who actually knows.", "UC Berkeley student, December 2026"],
+      quote: ["It's easy to find people who act like they know what's going on, it's hard to find someone who actually knows.", "Computer science student, UC Berkeley, December 2026"],
       headline: "Customer segment 2: *Daniel, the AI builder.*",
       sub: "Daniel stands for recent computer science graduates and AI engineers who want to co-found.",
       rows: [

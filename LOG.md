@@ -263,3 +263,8 @@ Format:
 - Asked: Use two student quotes (UC Berkeley and UChicago).
 - Produced: Logged both word for word. UChicago quote on slide 9, second sentence of the UC Berkeley quote on slide 10. Permission, field, and whether they would apply are still to confirm. Export and self-check pass.
 - Files: [research/quotes.md](research/quotes.md), [web/content.js](web/content.js), [web/deck.css](web/deck.css), [web/deck.js](web/deck.js), [STATUS.md](STATUS.md)
+
+### 2026-12-31 — Sheldon — Claude (chat)
+- Asked: Confirmed both students agreed to be quoted; one is a computer science student, the other a PhD student.
+- Produced: Updated both labels on slides 9 and 10 and the quote log. Still open: would they apply or join?
+- Files: [web/content.js](web/content.js), [research/quotes.md](research/quotes.md), [STATUS.md](STATUS.md)
