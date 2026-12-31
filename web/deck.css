@@ -880,3 +880,9 @@ table.cmp td { padding-top: 4px; padding-bottom: 4px; }
 .three3 p { text-wrap: balance; }
 .bib { line-height: 1.05; column-gap: 24px; } .bib p { margin-bottom: 4px; }
 .money td { font-size: 20px; } .money td:first-child { width: 34%; white-space: nowrap; }
+/* 14: the can waters a bigger plant each time. 15: expert, mentor, builder */
+.lad > div { text-align: center; } .lad h3 { justify-content: center; } .wpic { display: block; height: 212px; margin: 0 auto 10px; }
+.trio { display: flex; gap: 34px; } .trio > div { width: 340px; height: 282px; padding: 24px 22px 0; text-align: center; }
+.trio .hi { background: var(--tint); border-radius: 90px 10px 90px 10px; } .trio .ic { display: block; margin: 0 auto 12px; }
+.trio h2 { font: 700 26px/1.2 var(--font-display); color: var(--forest); } .trio p { font-size: 21px; line-height: 1.35; margin-top: 4px; text-wrap: balance; }
+.tnote { font-size: 21px; line-height: 1.4; text-align: center; width: 900px; margin-top: 26px !important; text-wrap: balance; }

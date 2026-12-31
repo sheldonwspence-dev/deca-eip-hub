@@ -253,3 +253,8 @@ Format:
 - Asked: Fewer colons; drop the "Illustrative example" tags; make the flower end bigger; replace the pictures of Maya and Daniel with two simple icons; new font (chose Poppins); one garden thread (plant, water, sustain) through the whole deck; split the work with Advik.
 - Produced: All of it, in the deck. Export and self-check pass; all 20 slides viewed. New wording on slides 1, 4 to 11 and 13 to 18; no new claims, numbers or sources. Tasks split in STATUS.md and ADVIK_NOW.md. North-star changes proposed, not applied.
 - Files: [web/content.js](web/content.js), [web/theme.css](web/theme.css), [web/deck.css](web/deck.css), [web/deck.js](web/deck.js), [tools/make_art.py](tools/make_art.py), [deck/scdc-plan.md](deck/scdc-plan.md), [STATUS.md](STATUS.md), [ADVIK_NOW.md](ADVIK_NOW.md)
+
+### 2026-12-31 — Sheldon — Claude (chat)
+- Asked: No drawings of Maya and Daniel anywhere, symbols instead; none on slide 4; center the magnifying glass; month-18 goals approved; use quotes from the UC Berkeley and UChicago students they just reached.
+- Produced: Slides 14 and 15 now use symbols (a can watering a bigger plant each step; expert, mentor, builder). Slide 4 has no pictures. Lens centered. Goals on slide 18. Solution slides say "the expert" and "the AI builder". New research/quotes.md with questions, rules and a log. Export and self-check pass.
+- Files: [web/content.js](web/content.js), [web/deck.js](web/deck.js), [web/deck.css](web/deck.css), [tools/make_art.py](tools/make_art.py), [research/quotes.md](research/quotes.md), [STATUS.md](STATUS.md), [ADVIK_NOW.md](ADVIK_NOW.md)

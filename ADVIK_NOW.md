@@ -8,7 +8,7 @@ Last updated: 2026-12-31, by Sheldon (Claude chat). Full plan: [deck/scdc-plan.m
 
 ## Your tasks
 
-**The deck changed on Dec 31.** Look at it first: https://deca-eip-hub.vercel.app. What's new: one thread through the whole deck (we are the gardeners: **plant** = we pair them, **water** = we fund them, **sustain** = we mentor them), Poppins font, almost no colons, and two icons instead of Maya and Daniel's portraits on slides 5, 9 and 10. Your drawings stay on slides 14 and 15. The funding stages are now Step 1, 2 and 3, because Seed, Sprout and Bloom clashed with plant, water, sustain.
+**The deck changed on Dec 31.** Look at it first: https://deca-eip-hub.vercel.app. What's new: one thread through the whole deck (we are the gardeners: **plant** = we pair them, **water** = we fund them, **sustain** = we mentor them), Poppins font, almost no colons, and two icons instead of Maya and Daniel's portraits on slides 5, 9 and 10. Slides 14 and 15 now use symbols too, so every slide matches; your drawings are safe in [outputs/advik/](outputs/advik/) if we want them for the website or a handout. The funding stages are now Step 1, 2 and 3, because Seed, Sprout and Bloom clashed with plant, water, sustain.
 
 **This repo's deck is the only deck.** Please don't edit or export your own copy.
 
@@ -20,7 +20,7 @@ Your half of this round:
 
 Still open from last time (skip any you've finished, and send Sheldon what you have):
 
-4. **Talk to 5 PhD students or recent PhD graduates, by Jan 7.** Ask: Have you had a research idea that could become a company? What stopped you? Would you apply for this offer (a tested AI builder as co-founder, up to $250K in three steps, a mentor, and we own 12-18% by the last step)? What would have to change for a yes? Say it's for a school DECA project. No names, emails or universities in this repo.
+4. **Collect quotes from the PhD students you two just reached, by Jan 7.** Aim for 5. The questions and rules are in [research/quotes.md](research/quotes.md). Send Sheldon each answer in their exact words, including the no's, with whether they said yes to being quoted. No names.
 5. **Evidence for our 10 to 6 to 4 plan, by Jan 7.** One or two real sources on how many very early startups make it from one stage to the next. Exact wording, who was counted, and the year. If the real numbers are worse than ours, say so.
 
 ## Rules for ChatGPT

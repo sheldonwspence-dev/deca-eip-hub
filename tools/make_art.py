@@ -5,6 +5,7 @@ All shapes are drawn here from scratch (no template artwork, no photos).
 The palette is the locked Common Ground palette (deck/scdc-plan.md); keep it
 in step with web/theme.css. Illustrations (pic-*.webp) come from make_photos.py.
 """
+import re
 import math
 import random
 from pathlib import Path
@@ -157,12 +158,23 @@ def garden_icons():
     sprout = (f'<path d="M25,51 L25,40.5" fill="none" stroke="{FOREST}" stroke-width="2.6" stroke-linecap="round"/>'
               f'<path d="M25,42.5 C22,34.8 14.5,33 10.8,35.8 C12.700,42.500 19.300,45.300 25,42.500 Z" fill="{LEAF}"/>'
               f'<path d="M25,40.500 C27,32 35.500,29 40.200,32 C39.300,39.600 32.600,44.300 25,40.500 Z" fill="{FOREST}"/>')
-    expert = (f'<path d="M4,58 C12,49 38,49 46,58 Z" fill="{ROOT}"/>' + sprout
-              + f'<circle cx="26" cy="33" r="19" fill="none" stroke="{FOREST}" stroke-width="5"/>' + line("M40.5,47 L55,58", FOREST, 7))
+    expert = ('<g transform="translate(4.5,-4)">' + f'<path d="M4,58 C12,49 38,49 46,58 Z" fill="{ROOT}"/>' + sprout
+              + f'<circle cx="26" cy="33" r="19" fill="none" stroke="{FOREST}" stroke-width="5"/>' + line("M40.5,47 L55,58", FOREST, 7) + "</g>")   # shifted so the lens, not the handle, sits near the middle
     builder = (f'<rect x="10" y="12" width="44" height="32" rx="4" fill="{FOREST}"/>'
                f'<path d="M4,50 L60,50 Q59,56 54,56 L10,56 Q5,56 4,50 Z" fill="{ROOT}"/>'
                + line("M25,21 L18,28 L25,35 M39,21 L46,28 L39,35", CREAM, 3.4) + line("M34.5,20 L29.5,36", "#a9d080", 3.4))
-    for n, b in (("tank", tank), ("can", can), ("food", food), ("harvest", basket), ("expert", expert), ("builder", builder)):
+    mentor = (f'<path d="M8,60 C16,51 48,51 56,60 Z" fill="{ROOT}"/>' + line("M40,56 L40,6", ROOT, 5) + line("M28,54 C27,44 30,36 29,22", FOREST, 4)
+              + leaf(29, 40, 17, 8, -62, LEAF, vein=False) + leaf(29, 24, 18, 8, -28, FOREST, vein=False) + leaf(29.5, 31, 15, 7, -80, FOREST, vein=False)
+              + leaf(29, 24, 14, 6.5, 24, LEAF, vein=False) + line("M27,45 C31,49 38,48 43,44 M27,30 C31,34 38,33 43,29", LEAF, 3))
+    # slide 14: the same can watering a seed, a sprout and a bloom
+    icon = lambda n: re.sub(r"</?svg[^>]*>", "", (OUT / f"icon-{n}.svg").read_text())
+    drop = lambda x, y: f'<path d="M{x},{y} c-3,4.5 -3,8 0,8.500 c3,-0.500 3,-4 0,-8.500 Z" fill="{LEAF}"/>'
+    for i, (n, k, drops) in enumerate((("seed", 1.0, 2), ("sprout", 1.25, 4), ("bloom", 1.5, 6)), 1):
+        rain = "".join(drop(94 + (j % 2) * 9 + (j // 2) * 3, 37 + (j // 2) * 13 + (j % 2) * 6) for j in range(drops))   # from the spout's tip, down onto the plant
+        plant = f'<g transform="translate({114 - 28 * k},{148 - 50 * k}) scale({k})">{icon(n)}</g>'
+        tilted = re.sub(r'<circle[^>]*/>', "", can)
+        (OUT / f"water-{i}.svg").write_text(svg(178, 150, f'<g transform="translate(20,-4) rotate(16 32 32) scale(1.08)">{tilted}</g>{plant}{rain}'))
+    for n, b in (("tank", tank), ("can", can), ("food", food), ("harvest", basket), ("expert", expert), ("builder", builder), ("mentor", mentor)):
         (OUT / f"icon-{n}.svg").write_text(svg(67 if n == "can" else 64, 64, b))   # the can is wider so its last drop isn't cut off
 
 

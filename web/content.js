@@ -47,8 +47,8 @@ window.DECK = {
       type: "lean", kind: "team", section: "I. Overview", topic: "Who we are",
       headline: "Two gardeners, *one for each side.*",
       founders: [
-        { name: "Sheldon Spence", role: "Co-founder, AI Builders", line: "Former AI engineer. Finds and tests the builders.", icon: "builder" },
-        { name: "Advik Chaudhary", role: "Co-founder, Research & Experts", line: "Worked in a university innovation office. Finds the experts.", icon: "expert" }
+        { name: "Sheldon Spence", role: "Co-founder, AI Builders", line: "Former AI engineer. Finds and tests the builders." },
+        { name: "Advik Chaudhary", role: "Co-founder, Research & Experts", line: "Worked in a university innovation office. Finds the experts." }
       ],
       punch: "Together, *we bring the investors.*"
     },
@@ -135,7 +135,7 @@ window.DECK = {
       headline: "We plant. We water. *We sustain.*",
       sub: "Planting is key feature 1. We test every pair first, because the right people rarely meet.",
       parts: [["Plant", "seed", 3], ["Water", "can", 1], ["Sustain", "sprout", 2]],
-      how: [["Apply", "Maya sends one page"], ["Check", "Need, software, rights"], ["Pair", "Five tests, then two yeses"], ["Fund", "$50K, $75K, $125K"], ["Guide", "A mentor for hard calls"], ["Return", "You're paid first"]],
+      how: [["Apply", "An expert sends one page"], ["Check", "Need, software, rights"], ["Pair", "Five tests, then two yeses"], ["Fund", "$50K, $75K, $125K"], ["Guide", "A mentor for hard calls"], ["Return", "You're paid first"]],
       punch: "One page in. *One company out.*"
     },
     /* 14 */ {
@@ -143,16 +143,17 @@ window.DECK = {
       headline: "Key feature 2: *we water in three steps.*",
       sub: "Investors want a team first. We fund the pair early, and later steps depend on results.",
       stages: [
-        { name: "Step 1", amount: "$50,000", goal: "to build a first version", share: "We hold 2–6%", pic: "whiteboard", icon: "seed" },
-        { name: "Step 2", amount: "$75,000", goal: "to win users who stay", share: "We now hold 7–9%", pic: "farmer", icon: "sprout" },
-        { name: "Step 3", amount: "$125,000", goal: "to win paying customers", share: "We now hold 12–18%", pic: "party", icon: "bloom" }
+        { name: "Step 1", amount: "$50,000", goal: "to build a first version", share: "We hold 2–6%", pic: "water-1.svg" },
+        { name: "Step 2", amount: "$75,000", goal: "to win users who stay", share: "We now hold 7–9%", pic: "water-2.svg" },
+        { name: "Step 3", amount: "$125,000", goal: "to win paying customers", share: "We now hold 12–18%", pic: "water-3.svg" }
       ]
     },
     /* 15 */ {
-      type: "lean", kind: "persona", section: "V. Solution", stamp: "mentor", plain: true, track: 2,
+      type: "lean", kind: "mentor", section: "V. Solution", track: 2,
       headline: "Key feature 3: *we sustain them with a mentor.*",
       sub: "People problems sink startups. A mentor helps the pair through them.",
-      lines: ["Maya wants one county. Daniel wants three. Their mentor has been there.", "Harvard Business School's Noam Wasserman has said research suggests people problems cause almost two-thirds of startup failures."],
+      trio: [["The expert", "wants to launch in one county", "expert"], ["Their mentor", "has made this call before", "mentor"], ["The AI builder", "wants to launch in three", "builder"]],
+      note: "Harvard Business School's Noam Wasserman has said research suggests people problems cause almost two-thirds of startup failures.",
       src: "CKGSB Knowledge, 2013"
     },
     /* 16 */ {
@@ -172,6 +173,7 @@ window.DECK = {
     /* 18 */ {
       type: "lean", kind: "ask", section: "VI. Conclusion", topic: "The ask",
       headline: "Help us plant *our first ten pairs.*",
+      sub: "By month 18, we aim for 4 pairs at Step 3, 2 with paying customers and 1 with outside money.",
       big: "$2.0M", small: "10 pairs  ·  18 months  ·  first pick on every next round",
       punch: "Patient with the people. *Strict with the money.*"
     },

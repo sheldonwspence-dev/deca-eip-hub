@@ -1,4 +1,6 @@
-"""Turn Advik's approved drawings (outputs/advik/growth-*.png) into the pictures the deck uses.
+"""NOT USED since Dec 31: the deck has symbols instead of drawings of people. Kept in case the drawings come back.
+
+Turn Advik's approved drawings (outputs/advik/growth-*.png) into the pictures the deck uses.
 
 Run: python3 tools/make_growth_art.py     (needs Pillow)
 This replaces make_photos.py and make_transparent.mjs, which made the older all-green pictures.
