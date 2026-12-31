@@ -7,6 +7,7 @@
  * - No "Illustrative example" tag (Sheldon, Dec 31). Slides 9 and 10 say Maya and Daniel stand for a group instead; slide 17 keeps "not a forecast".
  * - The thread: we are the gardeners. Plant = pair, water = fund, sustain = mentor. Say the plain meaning next to the garden word.
  * - Colons only in "Customer segment 1:" and "Key feature 2:". Rubric words like Scope and Urgency sit in the label above the headline (`topic`).
+ * - `quote` is a real student's exact words, logged in research/quotes.md. Never reword it.
  * - `track` lights up the plant, water, sustain marker: 0, 1 or 2. Slide 13 shows all three itself.
  * - Speak to the judge in role: "your firm".
  * - Role-play credentials and recruiting pipelines are stated as fact, never cited.
@@ -85,6 +86,7 @@ window.DECK = {
     },
     /* 9 */ {
       type: "lean", kind: "persona", section: "III. Customer Segments", icon: "expert",
+      quote: ["We are taught for so many years how to conduct research, but nobody tells you how to make it an actual company.", "UChicago student, December 2026"],
       headline: "Customer segment 1: *Maya, the expert.*",
       sub: "Maya stands for new PhDs and recent graduates in any field, with mostly software ideas.",
       rows: [
@@ -97,6 +99,7 @@ window.DECK = {
     },
     /* 10 */ {
       type: "lean", kind: "persona", section: "III. Customer Segments", icon: "builder", mirror: true,
+      quote: ["It's easy to find people who act like they know what's going on, it's hard to find someone who actually knows.", "UC Berkeley student, December 2026"],
       headline: "Customer segment 2: *Daniel, the AI builder.*",
       sub: "Daniel stands for recent computer science graduates and AI engineers who want to co-found.",
       rows: [

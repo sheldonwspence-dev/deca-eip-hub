@@ -26,11 +26,16 @@ Real answers from real students. This is our only first-hand proof that people w
 
 ## Where the best ones go
 
-- Best expert quote: closing line of slide 9. Best builder quote: closing line of slide 10. One line each, 15 words or fewer.
+- Best expert quote: slide 9, in the leaf under the symbol. Best builder quote: slide 10, same place. About 20 words at most.
 - The count ("we talked to 10 students, 7 would apply"): say it out loud on slide 8, or use it in Q&A.
 
 ## Answers
 
 | # | Role and school | Date | Would they apply or join? | Exact words | OK to quote? |
 |---|---|---|---|---|---|
-| | | | | | |
+| 1 | Student, UC Berkeley (field to confirm) | December 2026 | Not recorded yet | "I've had so much trouble to finding somebody who really knows the technicality of a given issue. It's easy to find people who act like they know what's going on, its hard to find someone who actually knows." | To confirm |
+| 2 | Student, UChicago (field to confirm) | December 2026 | Not recorded yet | "We are taught for so many years how to conduct research, but nobody tells you how to make it an actual company." | To confirm |
+
+**On slides:** #2 is on slide 9, whole. #1 is on slide 10, second sentence only, with the missing apostrophe in "its" added; nothing else changed.
+
+**What these show:** both describe the problem. Neither says they would apply or join, so don't use them as proof of demand.

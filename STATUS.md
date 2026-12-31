@@ -16,7 +16,9 @@ Last updated: 2026-12-31, by Sheldon (Claude chat): garden thread, Poppins, icon
 
 ## Current phase
 
-**Dec 31, latest: the garden thread runs through the whole deck.** We are the gardeners. Plant = pair, water = fund, sustain = mentor, with the plain meaning next to the garden word. Introduced on slide 5, promised on 11, shown step by step on 13, then one slide each. Also: Poppins font; no colons except "Customer segment 1:" and "Key feature 2:" (rubric words such as Scope and Urgency moved to the label above the headline); no "Illustrative example" tags; symbols replace every drawing of people (5, 9, 10, 14, 15), and slide 4 has no pictures. The names Maya and Daniel are only on slides 9 and 10; funding stages are Step 1, 2 and 3; the flower grows from slide 18 to 20. The deck before this is commit 12c71f3.
+**Dec 31, latest: first real student quotes are in the deck.** UChicago on slide 9, UC Berkeley on slide 10, logged in [research/quotes.md](research/quotes.md). They show the problem is real, not yet that students would sign up.
+
+**Dec 31: the garden thread runs through the whole deck.** We are the gardeners. Plant = pair, water = fund, sustain = mentor, with the plain meaning next to the garden word. Introduced on slide 5, promised on 11, shown step by step on 13, then one slide each. Also: Poppins font; no colons except "Customer segment 1:" and "Key feature 2:" (rubric words such as Scope and Urgency moved to the label above the headline); no "Illustrative example" tags; symbols replace every drawing of people (5, 9, 10, 14, 15), and slide 4 has no pictures. The names Maya and Daniel are only on slides 9 and 10; funding stages are Step 1, 2 and 3; the flower grows from slide 18 to 20. The deck before this is commit 12c71f3.
 
 **Dec 24, latest: Advik's art is in.** All seven drawings are on slides 5, 9, 10, 14 and 15 (made by tools/make_growth_art.py; restore point: commit ac25ccc). Slide 13 is "How it works." The design is settled; from here the work is evidence, the script and practice.
 
@@ -81,6 +83,7 @@ See [ADVIK_NOW.md](ADVIK_NOW.md). In short: (1) the eight growth drawings, by Ja
 
 | Task | Owner | By |
 |---|---|---|
+| Confirm for the two quotes on slides 9 and 10: OK to quote, their field, and would they apply or join? ([log](research/quotes.md)) | Sheldon | Jan 3; pull the quote if it's a no |
 | Read the new wording on slides 1 to 18; mark every line you wouldn't say | Sheldon | Jan 2 |
 | Write the spoken thread, one or two sentences a slide | Advik | Jan 3 |
 | Turn it into the full script, about 10 minutes, split between us | Sheldon | Jan 4 |

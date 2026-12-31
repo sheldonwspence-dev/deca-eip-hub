@@ -258,3 +258,8 @@ Format:
 - Asked: No drawings of Maya and Daniel anywhere, symbols instead; none on slide 4; center the magnifying glass; month-18 goals approved; use quotes from the UC Berkeley and UChicago students they just reached.
 - Produced: Slides 14 and 15 now use symbols (a can watering a bigger plant each step; expert, mentor, builder). Slide 4 has no pictures. Lens centered. Goals on slide 18. Solution slides say "the expert" and "the AI builder". New research/quotes.md with questions, rules and a log. Export and self-check pass.
 - Files: [web/content.js](web/content.js), [web/deck.js](web/deck.js), [web/deck.css](web/deck.css), [tools/make_art.py](tools/make_art.py), [research/quotes.md](research/quotes.md), [STATUS.md](STATUS.md), [ADVIK_NOW.md](ADVIK_NOW.md)
+
+### 2026-12-31 — Sheldon — Claude (chat)
+- Asked: Use two student quotes (UC Berkeley and UChicago).
+- Produced: Logged both word for word. UChicago quote on slide 9, second sentence of the UC Berkeley quote on slide 10. Permission, field, and whether they would apply are still to confirm. Export and self-check pass.
+- Files: [research/quotes.md](research/quotes.md), [web/content.js](web/content.js), [web/deck.css](web/deck.css), [web/deck.js](web/deck.js), [STATUS.md](STATUS.md)

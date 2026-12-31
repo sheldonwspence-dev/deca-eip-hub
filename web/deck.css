@@ -886,3 +886,10 @@ table.cmp td { padding-top: 4px; padding-bottom: 4px; }
 .trio .hi { background: var(--tint); border-radius: 90px 10px 90px 10px; } .trio .ic { display: block; margin: 0 auto 12px; }
 .trio h2 { font: 700 26px/1.2 var(--font-display); color: var(--forest); } .trio p { font-size: 21px; line-height: 1.35; margin-top: 4px; text-wrap: balance; }
 .tnote { font-size: 21px; line-height: 1.4; text-align: center; width: 900px; margin-top: 26px !important; text-wrap: balance; }
+/* 9, 10: a real student's words under the symbol */
+.face:has(blockquote) { width: 470px; height: 366px; flex-direction: column; padding: 14px 40px 18px; text-align: center; }
+.pers .face:has(blockquote) img { width: 104px; height: 104px; }
+.face blockquote { margin: 10px 0 0; font-weight: 600; font-size: 22px; line-height: 1.38; color: var(--forest); text-wrap: balance; }
+.face cite { font-style: normal; font-size: 19px; color: var(--muted); margin-top: 12px; }
+.pers:has(blockquote) { gap: 48px; }
+.pers:has(blockquote) .ptext { width: 560px; }
